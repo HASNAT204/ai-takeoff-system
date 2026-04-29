@@ -1,0 +1,105 @@
+{
+  "project_id": "TAKEOFF-55",
+  "trade_scope": "Roofing",
+  "input_files_used": [
+    "2144 N. Bell Coachhouse Set 8.12.25.pdf",
+    "Project Description.txt"
+  ],
+  "ai_run": {
+    "run_id": "6c248c9d-ba19-4b4c-8c6e-1545b5db45fc",
+    "tools_or_models_used": [
+      "claude-sonnet-4-6",
+      "pdfplumber",
+      "PyMuPDF",
+      "Pillow"
+    ],
+    "assumptions": [
+      "Roof area of 829 SF is the actual sloped surface area (already accounts for 10.5:12 pitch factor applied to 620 SF footprint), as explicitly stated in Project Description.txt.",
+      "GAF Timberline Shingles refers to the standard 3-tab or architectural shingle product line; specific product tier (HDZ, etc.) not specified.",
+      "Underlayment, ice-and-water shield, drip edge, and ridge cap are assumed to be included in the roofing scope as standard components but are not explicitly called out in the project description or readable drawing content.",
+      "Waste factor for shingles not applied to base quantity — estimator should add 10-15% waste for 10.5:12 steep pitch per manufacturer guidelines.",
+      "Drawing PDF pages were not readable in usable graphical/text format beyond sheet titles; all quantities derived from Project Description.txt authoritative scope.",
+      "Project is located in Chicago, IL — local code typically requires ice-and-water shield at eaves minimum 24 inches inside warm wall line."
+    ],
+    "warnings": [
+      "PDF drawing content was not extractable in readable form — all sheet pages (G0, G0.1, A0.0, A1.0, A2.0, A2.1, S1.0, S2.0, etc.) showed only garbled/mirrored text and symbol characters. No dimensional data, roof plan, or detail information could be extracted.",
+      "Ridge length, valley length, eave length, and rake length are unknown — critical for accurate flashing, drip edge, ridge cap, and ice-and-water shield quantities.",
+      "Number of roof penetrations (vents, pipes, skylights) is unknown — flashing quantities cannot be determined.",
+      "Specific underlayment type (synthetic vs. felt, single vs. double layer) not specified.",
+      "No existing roof material type identified for tear-off — disposal weight/tonnage estimate not possible.",
+      "Waste factor for steep-slope (10.5:12) shingle installation should be confirmed with contractor; recommend 15% overage."
+    ]
+  },
+  "line_items": [
+    {
+      "description": "Tear-off existing roofing (complete removal of existing roof assembly)",
+      "quantity": 829.0,
+      "unit": "SF",
+      "confidence": 0.92,
+      "source_reference": "Project Description.txt — 829 SF roof area stated; 10.5:12 pitch confirmed"
+    },
+    {
+      "description": "GAF Timberline Shingles — new asphalt shingle installation",
+      "quantity": 829.0,
+      "unit": "SF",
+      "confidence": 0.92,
+      "source_reference": "Project Description.txt — GAF Timberline Shingles specified over 829 SF roof area"
+    },
+    {
+      "description": "GAF Timberline Shingles — roofing squares (converted from SF)",
+      "quantity": 8.29,
+      "unit": "SQ",
+      "confidence": 0.92,
+      "source_reference": "Project Description.txt — 829 SF / 100 = 8.29 squares; includes waste allowance should be verified"
+    },
+    {
+      "description": "Roofing underlayment / felt paper (synthetic or #30 felt) — sloped roof 10.5:12 pitch",
+      "quantity": 829.0,
+      "unit": "SF",
+      "confidence": 0.5,
+      "source_reference": "Project Description.txt — standard roofing practice; product not explicitly called out in documents"
+    },
+    {
+      "description": "Ice and water shield — eaves and valleys (estimated at perimeter eave and valley areas)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Not explicitly specified in project documents; typical requirement for Chicago climate — quantity not determinable without roof plan detail"
+    },
+    {
+      "description": "Ridge cap shingles — GAF Timberline or compatible ridge cap at roof ridge",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.1,
+      "source_reference": "Not explicitly specified; ridge length not readable from available document pages — sheet A1.0 framing plan not extractable from PDF content"
+    },
+    {
+      "description": "Drip edge metal flashing — eaves and rakes",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.1,
+      "source_reference": "Not explicitly specified; perimeter LF not determinable from available document pages — estimated from 620 SF footprint but rake/eave lengths unknown without readable plan"
+    },
+    {
+      "description": "Roofing nails / fasteners for shingle installation",
+      "quantity": 829.0,
+      "unit": "SF",
+      "confidence": 0.85,
+      "source_reference": "Project Description.txt — standard material for shingle installation over 829 SF"
+    },
+    {
+      "description": "Debris disposal / haul-away for tear-off roofing material",
+      "quantity": 829.0,
+      "unit": "SF",
+      "confidence": 0.88,
+      "source_reference": "Project Description.txt — tear-off scope stated; disposal assumed as part of demolition work"
+    }
+  ],
+  "evaluation_when_gold_available": {
+    "matched_items": 0,
+    "missing_items": [],
+    "extra_items": [],
+    "quantity_differences": [],
+    "overall_notes": "No gold output available for this challenge project."
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "project_id": "TAKEOFF-55",
+  "run_id": "6c248c9d-ba19-4b4c-8c6e-1545b5db45fc",
+  "instructions": "Review each line item below. Set action='edit' and change fields to correct them. Set action='delete' to remove an incorrect item. Add new items in the 'additions' list. Leave action='keep' for correct items.",
+  "line_items": [
+    {
+      "line_item_id": 1006,
+      "action": "keep",
+      "description": "Tear-off existing roofing (complete removal of existing roof assembly)",
+      "quantity": 829.0,
+      "unit": "SF",
+      "confidence": 0.92,
+      "source_reference": "Project Description.txt \u2014 829 SF roof area stated; 10.5:12 pitch confirmed",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1007,
+      "action": "keep",
+      "description": "GAF Timberline Shingles \u2014 new asphalt shingle installation",
+      "quantity": 829.0,
+      "unit": "SF",
+      "confidence": 0.92,
+      "source_reference": "Project Description.txt \u2014 GAF Timberline Shingles specified over 829 SF roof area",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1008,
+      "action": "keep",
+      "description": "GAF Timberline Shingles \u2014 roofing squares (converted from SF)",
+      "quantity": 8.29,
+      "unit": "SQ",
+      "confidence": 0.92,
+      "source_reference": "Project Description.txt \u2014 829 SF / 100 = 8.29 squares; includes waste allowance should be verified",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1009,
+      "action": "keep",
+      "description": "Roofing underlayment / felt paper (synthetic or #30 felt) \u2014 sloped roof 10.5:12 pitch",
+      "quantity": 829.0,
+      "unit": "SF",
+      "confidence": 0.5,
+      "source_reference": "Project Description.txt \u2014 standard roofing practice; product not explicitly called out in documents",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1010,
+      "action": "keep",
+      "description": "Ice and water shield \u2014 eaves and valleys (estimated at perimeter eave and valley areas)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Not explicitly specified in project documents; typical requirement for Chicago climate \u2014 quantity not determinable without roof plan detail",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1011,
+      "action": "keep",
+      "description": "Ridge cap shingles \u2014 GAF Timberline or compatible ridge cap at roof ridge",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.1,
+      "source_reference": "Not explicitly specified; ridge length not readable from available document pages \u2014 sheet A1.0 framing plan not extractable from PDF content",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1012,
+      "action": "keep",
+      "description": "Drip edge metal flashing \u2014 eaves and rakes",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.1,
+      "source_reference": "Not explicitly specified; perimeter LF not determinable from available document pages \u2014 estimated from 620 SF footprint but rake/eave lengths unknown without readable plan",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1013,
+      "action": "keep",
+      "description": "Roofing nails / fasteners for shingle installation",
+      "quantity": 829.0,
+      "unit": "SF",
+      "confidence": 0.85,
+      "source_reference": "Project Description.txt \u2014 standard material for shingle installation over 829 SF",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1014,
+      "action": "keep",
+      "description": "Debris disposal / haul-away for tear-off roofing material",
+      "quantity": 829.0,
+      "unit": "SF",
+      "confidence": 0.88,
+      "source_reference": "Project Description.txt \u2014 tear-off scope stated; disposal assumed as part of demolition work",
+      "reviewer_note": ""
+    }
+  ],
+  "additions": []
+}

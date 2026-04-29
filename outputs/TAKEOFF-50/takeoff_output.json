@@ -1,0 +1,1410 @@
+{
+  "project_id": "TAKEOFF-50",
+  "trade_scope": "Ceramic; Tile",
+  "input_files_used": [
+    "Amendment 1 - 36C77625B0017 0001 7-10-25.pdf",
+    "Amendment 2 - 36C77625B0017 0001 7-21-25.pdf",
+    "Amendment 3 - 36C77625B0017 0001 7-30-25.pdf",
+    "Amendment 4 - 36C77625B0017 0001 8-7-25.pdf",
+    "Amendment 5 - 36C77625B0017 0001 8-11-25.pdf",
+    "Amendment 6 - 36C77625B0017 0001 8-12-25.pdf",
+    "Attachment 11 - Brand Name Justification - Portland_Redacted.pdf",
+    "Attachment 13 - PreConstruction Risk Assessment - PCRA 648-349.pdf",
+    "Attachment 14 - Infection Control Risk Assessement - ICRA 648-349.pdf",
+    "VAPHCS - Architectural Drawings.pdf",
+    "VAPHCS - Electrical Drawings.pdf",
+    "VAPHCS - Fire Alarm Drawings.pdf",
+    "VAPHCS - Mechanical Drawings.pdf",
+    "VAPHCS - Plumbing Drawings.pdf",
+    "VAPHCS - Structural Drawings.pdf",
+    "VAPHCS Specs 100Pct BID Set REV 3.pdf",
+    "VAPHCS - General Information Drawings.pdf",
+    "Wage rates Multnomah 7-4-2025.pdf"
+  ],
+  "ai_run": {
+    "run_id": "cfaf1fdc-8f27-4ab4-b2be-a174763c4c32",
+    "tools_or_models_used": [
+      "claude-sonnet-4-6",
+      "pdfplumber",
+      "PyMuPDF",
+      "Pillow"
+    ],
+    "assumptions": [
+      "Only chunk 1 of 60 was provided; no architectural drawings, specifications, or room finish schedules containing ceramic/tile quantities were present in this chunk.",
+      "The wage determination data (Tile Setter and Tile Finisher rates) confirms ceramic/tile work is within scope but provides no quantity information.",
+      "Subsequent chunks are expected to contain the architectural drawings, finish schedules, and specifications relevant to ceramic/tile takeoff quantities.",
+      "Trade scope is Ceramic/Porcelain Tile as stated; extracted only tile-related items (PT-01, PT-02, PT-03, QT-01) from the finish schedule on sheet AE-800 and related addendum sheets.",
+      "Floor areas listed in the Finish Schedule (Renovation) on sheet AE-800 are taken as the room floor SF; tile floor quantities assume full room coverage with no deductions unless noted.",
+      "Wall tile quantities cannot be calculated from this chunk because room dimensions (height and perimeter) are not provided in the document content; only room areas are listed.",
+      "QT-01 in Room 3C-171 is classified as a ceramic/quarry tile product and is included in scope.",
+      "PT-02 shown on the 3rd Floor Department Finish Plan near Bay 15 and Alcove 3C-169 appears to be wall tile wainscot; exact extent is not dimensioned in this chunk.",
+      "This is Chunk 2 of 60; additional tile quantities (wall heights, additional rooms, detail sheets) are likely present in other chunks.",
+      "Solid Vinyl Tile (SVT-01), VCT, and resilient flooring products are excluded as they are not ceramic/tile trade scope items.",
+      "Rigid Vinyl Wall Covering (RWC-01, RWC-02) and Wall Protection System (WPS-1) are excluded as they are not ceramic tile.",
+      "Tile and ceramic scope is limited to what is explicitly referenced in this document chunk (chunk 3 of 60); full finish schedules, floor plans, and interior elevations are not present in this chunk and would contain the majority of tile quantities.",
+      "Cementitious backer units are a direct substrate/preparatory item for tile installation and are included as a ceramic/tile trade item.",
+      "The ceramic veneer wall panel referenced in the parapet detail (AE-907) may be an exterior architectural cladding item; it has been included due to explicit 'ceramic' notation but may fall under a different trade scope.",
+      "No room finish schedules, interior elevations, or tile layout plans were present in this chunk to allow quantity measurement.",
+      "Quantities cannot be determined from framing/detail drawings alone without accompanying floor plans and finish schedules.",
+      "Document chunk 4 of 60 appears to contain wage rate tables (Davis-Bacon or prevailing wage classifications) and associated labor rate data for Multnomah County, Oregon.",
+      "The content is heavily encoded with CID font substitution characters, making direct text extraction unreliable.",
+      "No ceramic or tile material quantities, room schedules, floor/wall tile layouts, or tile specification line items are visible in this chunk.",
+      "The readable portions reference labor classifications, wage rates, fringe benefits, and paid sick leave requirements — none of which constitute ceramic/tile takeoff quantities.",
+      "Chunk 5 of 60 contains wage rate determination administrative content, amendment cover pages, and RFI/Q&A tracking sheets.",
+      "No ceramic or tile quantities, specifications, room finish schedules, or tile-related drawing content appears in this chunk.",
+      "Tile/ceramic scope may appear in other chunks of the architectural drawings or specifications (e.g., VAPHCS - Architectural Drawings.pdf or VAPHCS Specs 100Pct BID Set REV 3.pdf).",
+      "Trade scope is Ceramic Tile as stated.",
+      "All pages of this chunk (Amendment 5 - RFI tracking sheet and wage rate pages) were reviewed for ceramic/tile content.",
+      "The document content in this chunk consists entirely of: (1) Amendment 5 cover page, (2) RFI/technical Q&A tracking sheet (Questions 56-71), and (3) prevailing wage rate determination pages.",
+      "The RFI responses reference architectural sheets (AE-331A, AE-905, AE-231, AE-801), structural sheets, and mechanical/electrical topics — none involve ceramic or tile work.",
+      "Wage rate pages (pages 5-12) contain encoded/garbled text representing Davis-Bacon wage determinations for Multnomah County, but no ceramic tile quantities or scope descriptions are extractable.",
+      "No ceramic tile quantities, specifications, room finish schedules, or tile-related scope items appear anywhere in this chunk.",
+      "Chunk 7 of 60 was reviewed for ceramic and tile takeoff items relevant to the trade scope.",
+      "The document content in this chunk appears to be wage rate determination pages (Multnomah County prevailing wage rates) and associated labor classification data, not architectural drawings or specifications containing tile quantities.",
+      "No ceramic or tile material quantities, room schedules, finish schedules, or tile installation details were present in this chunk.",
+      "Chunk 8 of 60 was reviewed for ceramic and tile scope items.",
+      "Documents in this chunk include Amendment 6 (Q&A response about lightweight concrete/gypcrete), Brand Name Justification (HVAC, fire alarm, nurse call, access control), Pre-Construction Risk Assessment (PCRA template), and Infection Control Risk Assessment reference.",
+      "None of these documents contain ceramic or tile material quantities, specifications, or installation scope.",
+      "Trade scope is Ceramic Tile installation as stated.",
+      "Architectural drawing pages (VAPHCS - Architectural Drawings.pdf) rendered only as stamp/signature blocks with no readable drawing content in this chunk.",
+      "General Information drawing pages (VAPHCS - General Information Drawings.pdf) rendered only as stamp/signature blocks with no readable drawing content in this chunk.",
+      "ICRA and PCRA documents are procedural/safety documents only and contain no ceramic tile quantities or material specifications.",
+      "No tile finish schedules, floor plans with room finish tags, or tile specifications were extractable from this chunk (Chunk 9 of 60).",
+      "Chunk 10 of 60 covers only the Table of Contents, List of Drawings, and General Requirements (Sections 00 01 10 through 01 00 00). No tile-specific quantities, schedules, or drawing details are present in this chunk.",
+      "Section 09 30 13 Ceramic/Porcelain Tiling is confirmed to exist in the specification set and is the primary relevant section for this trade scope.",
+      "Drawing AE-401 (Typical Toilet Room Elevations) and AE-800 (Finish Schedules) are expected to contain ceramic/tile quantities and locations but were not included in this chunk.",
+      "The project involves construction of approximately 3,750 SF surgical suite expansion on the 3rd floor of the VA Portland Healthcare System.",
+      "Tile quantities will appear in later chunks covering Section 09 30 13, the finish schedule (AE-800), and toilet room elevation drawings (AE-401).",
+      "Chunk 11 of 60 contains only General Requirements sections (01 00 00, 01 32 16.15, 01 33 23) covering temporary utilities, project scheduling, and submittal procedures.",
+      "No ceramic or tile material quantities, installation areas, or tile-specific specifications appear in this chunk.",
+      "Tile/ceramic scope items are expected to appear in finish schedule sheets, architectural drawings, or Division 09 specification sections not present in this chunk.",
+      "This chunk (12 of 60) contains primarily administrative/procedural specifications (submittals, safety requirements) and a submittal register. No drawings or quantity schedules with tile dimensions or areas are present in this chunk.",
+      "Ceramic/Porcelain Tile work is confirmed to be in scope under Spec Section 09 30 13 as identified in the Submittal Register.",
+      "Subsurface preparation (09 05 16) is included as it directly supports ceramic/tile flooring installation.",
+      "Actual quantities (SF of tile, LF of tile trim, etc.) are not present in this chunk and must be obtained from architectural drawings and tile specifications in other chunks.",
+      "Submittal items listed are administrative requirements, not quantifiable takeoff items, but are included to document scope confirmation.",
+      "Chunk 13 of 60 contains only general project safety requirements (Section 01 35 26), reference standards (Section 01 42 19), and quality control requirements (Section 01 45 00).",
+      "No ceramic or tile work items, quantities, dimensions, or specifications appear in this chunk.",
+      "Tile/ceramic scope information is expected to appear in other chunks containing architectural drawings, finish schedules, or Division 09 tile specifications.",
+      "Chunk 14 of 60 contains only Quality Control (Section 01 45 00), Testing Laboratory Services (Section 01 45 29), and Special Inspections (Section 01 45 35) specification sections.",
+      "None of these sections contain ceramic or tile material quantities, installation areas, or tile-related work items.",
+      "Tile and ceramic takeoff quantities are expected to appear in architectural drawings or finish schedule sections not present in this chunk.",
+      "Document chunk 15 of 60 contains only general construction requirements sections: Special Inspections (01 45 35), Temporary Environmental Controls (01 57 19), Temporary Interior Signage (01 58 16), Construction Waste Management (01 74 19), and General Commissioning Requirements (01 91 00).",
+      "None of the content in this chunk pertains to Ceramic or Tile trade scope.",
+      "Tile and ceramic work is expected to appear in architectural drawing sheets and finish specification sections (typically Division 09) which are not present in this chunk.",
+      "Trade scope is Ceramic Tile installation.",
+      "All document content in this chunk (pages 192-223 of 1544) was reviewed for ceramic/tile-related takeoff items.",
+      "This chunk covers General Commissioning Requirements specification section 01 91 00 only.",
+      "The document chunk (17 of 60) contains only General Commissioning Requirements (Spec Section 01 91 00) covering DDC trending, alarms, systems functional performance testing, and O&M training procedures.",
+      "No ceramic or tile work, materials, quantities, or installation references are present in this chunk.",
+      "Ceramic/tile takeoff items may appear in other chunks of the architectural drawings or finish specifications not present in this chunk.",
+      "Chunk 18 of 60 was reviewed in its entirety for ceramic and tile-related content.",
+      "The document content in this chunk covers Sections 01 91 00 (Commissioning), 02 41 00 (Demolition), 03 30 53 (Cast-in-Place Concrete), 05 12 00 (Structural Steel Framing), 05 31 00 (Steel Decking), and the beginning of 05 36 00 (Composite Metal Decking).",
+      "None of these sections contain ceramic or tile materials, installation, or quantities.",
+      "Trade scope is Ceramic/Tile as stated.",
+      "All document content in this chunk (pages 291-323) was reviewed for ceramic or tile-related items.",
+      "Sections reviewed cover Composite Metal Decking (05 36 00), Cold-Formed Metal Framing (05 40 00), Metal Fabrications (05 50 00), and Rough Carpentry (06 10 00).",
+      "All document content in this chunk (pages 324-356) was reviewed for ceramic and tile work.",
+      "Sections present in this chunk include: Rough Carpentry (06 10 00), Modified Bituminous Sheet Waterproofing (07 13 52), Thermal Insulation (07 21 13), Roof and Deck Insulation (07 22 00), and Formed Metal Wall Panels (07 42 13).",
+      "One minor reference to 'shims of slate, tile or similar approved material' in Section 06 10 00 was noted but refers to leveling shims for wood members, not ceramic or finish tile work.",
+      "Trade scope is Ceramic Tile. All document content in this chunk (pages 357-388) covers Sections 07 54 19 (Formed Metal Wall Panels closing), 07 54 19 (PVC Roofing), and 07 60 00 (Flashing and Sheet Metal), none of which are relevant to ceramic or tile work.",
+      "No ceramic tile, porcelain tile, quarry tile, mosaic tile, tile setting materials, tile grout, tile trim, or related tile accessories appear anywhere in this document chunk.",
+      "Reviewed all document content in chunk 22 of 60 for ceramic and tile trade scope items.",
+      "Document content in this chunk covers Sections 07 60 00 (Flashing and Sheet Metal), 07 72 00 (Roof Accessories), 07 81 00 (Applied Fireproofing), and 07 84 00 (Firestopping) — none of which are relevant to Ceramic/Tile trade scope.",
+      "No ceramic tile, porcelain tile, quarry tile, mosaic tile, tile setting materials, tile grout, tile backer board, or related tile work items were found in this chunk.",
+      "This document chunk (23 of 60) contains primarily firestopping, joint sealants, hollow metal doors/frames, and ICU sliding glass door specifications — none of which are direct ceramic/tile work items.",
+      "The only ceramic/tile-relevant content found in this chunk relates to sealant joint locations at ceramic tile interfaces (Section 07 92 00), which are indirect references to tile scope.",
+      "Actual ceramic tile material quantities (SF of tile, LF of tile base, EA of tile pieces) are not present in this chunk; they would appear in the architectural drawings or a dedicated tile specification section.",
+      "Sealant at tile joints is included as a tile trade interface item since the tile contractor typically provides and installs these sealants per standard practice.",
+      "Quantities cannot be determined from specification text alone; architectural drawings (not in this chunk) would be required.",
+      "Trade scope is Ceramic Tile. The document chunk reviewed (pages 453-483 of 1544) contains specifications for ICU Sliding Glass Doors (Section 08 32 13), Aluminum Windows (Section 08 51 13), and Door Hardware (Section 08 71 00). None of these sections contain ceramic or tile work.",
+      "No tile-related content (floor tile, wall tile, ceramic, porcelain, grout, setting materials, etc.) was present in this chunk.",
+      "This is chunk 24 of 60; tile specifications and quantities may appear in other chunks, likely in Division 09 (Finishes) sections.",
+      "Trade scope is Ceramic and Tile work.",
+      "Reviewed all pages in this chunk (pp. 484–518) for ceramic tile or tile-related work items.",
+      "Section 09 05 16 (Subsurface Preparation for Floor Finishes) was reviewed as it relates to substrate preparation that may precede tile installation, but it does not specify ceramic tile quantities.",
+      "No ceramic tile installation sections (e.g., 09 30 00 Tiling) appear in this chunk.",
+      "Hardware, door operator, glazing, and subsurface preparation sections do not contain ceramic or tile line items.",
+      "Trade scope is Ceramic/Porcelain Tile (Section 09 30 13) as explicitly provided.",
+      "This chunk (26 of 60) contains the specification text for Section 09 30 13 CERAMIC/PORCELAIN TILING (Products and General requirements) but does not include architectural drawings or room finish schedules that would provide actual quantities.",
+      "Quantities for all tile line items must be taken from architectural drawings, room finish schedules, and floor plans not included in this chunk.",
+      "Subsurface preparation items from Section 09 05 16 are included only insofar as they are directly relevant to tile substrate preparation.",
+      "Non-structural metal framing (09 22 16) and gypsum board (09 29 00) sections in this chunk are NOT relevant to ceramic/tile trade scope and have been excluded.",
+      "Marble thresholds and window stools are included as they are explicitly listed in Section 09 30 13 scope.",
+      "Factory-applied protective wax coating and factory blending are included as part of tile material procurement requirements.",
+      "Furan resin setting material (ANSI A118.5) not listed separately as a line item since no specific locations are identified in this chunk; epoxy is listed as primary chemical-resistant option.",
+      "Tile abrasion classifications (Class IV vs Class V) are noted as separate potential line items pending location quantities from drawings.",
+      "This chunk (27 of 60) contains specification text only (Section 09 30 13 Ceramic/Porcelain Tiling); no architectural floor plans, finish schedules, or room data sheets with actual quantities are included.",
+      "Quantities for all tile, setting materials, grout, membranes, and accessories must be derived from architectural drawings (floor plans, wall elevations, finish schedules) in other chunks/files.",
+      "All line items are extracted from the specification requirements as material/labor categories that will need to be quantified against the drawings.",
+      "Sections 09 51 00 (Acoustical Ceilings), 09 65 13 (Resilient Base), and 09 65 16 (Resilient Sheet Flooring) appearing in this chunk are NOT within the Ceramic/Tile trade scope and have been excluded.",
+      "Tile installation includes surgical service spaces as indicated by project description (648-349 Construct Space for Surgical Service).",
+      "Water-cleanable epoxy grout and standard epoxy grout are treated as separate line items given differing application locations per spec.",
+      "Coloring pigments for grout are considered included in grout unit costs and not broken out separately.",
+      "Trade scope is Ceramic Tile. The document chunk (pages 585-615) covers Section 09 65 16 Resilient Sheet Flooring, Section 09 65 19 Resilient Tile Flooring (solid vinyl tile), and Section 09 91 00 Painting.",
+      "None of the content in this chunk pertains to ceramic tile installation, ceramic tile materials, tile setting mortar, grout, or related ceramic/porcelain tile work.",
+      "Solid vinyl tile (SVT) specified in Section 09 65 19 is a resilient flooring product, not a ceramic tile product, and is therefore excluded from the Ceramic/Tile trade scope.",
+      "No architectural floor finish plans or room finish schedules were present in this chunk to extract ceramic tile quantities.",
+      "Trade scope is Ceramic Tile work only.",
+      "All document content in this chunk (pages 616-646) was reviewed for ceramic or tile references.",
+      "Chunk 29 of 60 covers Painting (Section 09 91 00), Signage (Section 10 14 00), Cubicle Curtain Tracks (Section 10 21 23), and Patient Bed Service Walls (Section 10 25 13) — none of which contain ceramic or tile scope.",
+      "Trade scope is Ceramic/Tile work as stated in project scope.",
+      "This document chunk (chunk 30 of 60) covers specification sections 10 25 13 (Patient Bed Service Walls), 10 28 00 (Toilet Bath and Laundry Accessories), 10 44 13 (Fire Extinguisher Cabinets), 12 32 00 (Manufactured Wood Casework), and partial 12 36 00 (Countertops) — none of which are primary tile specification sections.",
+      "Section 09 30 13 (Ceramic/Porcelain Tiling) is referenced in Section 10 28 00 as related work but the actual tile specification and quantities are not present in this chunk.",
+      "Ceramic tile quantities, layouts, room schedules, and tile specifications are expected to appear in Section 09 30 13 which is not included in this chunk.",
+      "The reference to ceramic tile wainscots in the mirror installation section (10 28 00) confirms tile wainscoting is present in the project but no areas or linear footage are quantifiable from this chunk.",
+      "Reviewed all document content in this chunk (pages 681-711 of 1544) for ceramic or tile-related work items.",
+      "Content in this chunk covers Spec Sections 12 36 00 (Countertops), 13 05 41 (Seismic Restraint), and 21 13 13 (Wet-Pipe Sprinkler Systems) — none of which contain ceramic tile scope.",
+      "One brief mention of 'ceramic tile' appears in Section 12 36 00, Part 3.1.C.1 regarding rubber moldings: 'where ceramic tile occurs omit molding' — this is a reference to ceramic tile work by others, not a quantifiable tile takeoff item in itself.",
+      "All document content in this chunk (pages 712-740) pertains to fire suppression system testing/instructions (Section 21 13 13) and common plumbing work results (Section 22 05 11), including plumbing abbreviations, submittals, quality assurance, materials, pipe supports, pipe penetrations, and equipment installation requirements.",
+      "One indirect reference to ceramic tile floors was found in Section 22 05 11 paragraph 2.10.H: 'Brass Pipe Sleeves will be provided for pipe passing through quarry tile, terrazzo or ceramic tile floors.' However, this is a plumbing sleeve specification, not a ceramic/tile installation line item.",
+      "No ceramic or tile installation quantities, areas, types, or specifications are present in this chunk.",
+      "All document content in this chunk (pages 741–770) pertains exclusively to Plumbing specifications: Sections 22 05 11, 22 05 19, 22 05 23, and 22 07 11.",
+      "No ceramic or tile work, floor/wall tile, tile setting materials, grout, backer board, or related ceramic/tile items appear anywhere in this chunk.",
+      "All document content in this chunk (pages 771–800) relates exclusively to Plumbing Insulation (Section 22 07 11), Commissioning of Plumbing Systems (Section 22 08 00), and Facility Water Distribution (Section 22 11 00).",
+      "No ceramic or tile work items, quantities, or specifications appear anywhere in this chunk.",
+      "Trade scope is Ceramic Tile only; all content in this chunk pertains exclusively to plumbing systems (water distribution, sanitary/vent piping, floor drains, cleanouts, traps, pipe hangers, etc.).",
+      "No ceramic or tile work, tile installation, tile setting materials, grout, mortar beds, or related ceramic/tile items appear anywhere in this document chunk.",
+      "Floor drain specifications mentioning 'ceramic tile floors' (Section 22 13 00, 2.4.B) reference only that cleanout covers shall be recessed for tile insertion — this is a plumbing item, not a ceramic/tile takeoff item.",
+      "This document chunk (36 of 60) covers Sections 22 13 00, 22 14 00, and 22 40 00 — Facility Sanitary and Vent Piping, Facility Storm Drainage, and Plumbing Fixtures respectively.",
+      "No ceramic or tile work items are present in this chunk.",
+      "A brief mention of 'ceramic tile floors' appears in Section 22 14 00 (cleanouts) only as a reference to existing or adjacent finishes for cleanout cover compatibility, not as a tile installation scope item.",
+      "All document content in this chunk (pages 858–885) was reviewed for ceramic or tile-related work items.",
+      "Chunk 37 of 60 covers Plumbing Fixtures (Section 22 40 00), Vacuum Systems (Section 22 62 00), and Gas Systems for Laboratory and Healthcare Facilities (Section 22 63 00) — none of which contain ceramic or tile content.",
+      "Trade scope is Ceramic/Tile work only.",
+      "All document content in this chunk (pages 886-914) relates exclusively to medical gas systems (Section 22 63 00) and HVAC common work results (Section 23 05 11).",
+      "No ceramic or tile materials, installation, or related work items are referenced anywhere in this chunk.",
+      "Trade scope is Ceramic/Tile as specified.",
+      "All document content in this chunk (pages 915-942) pertains exclusively to HVAC Common Work Results (Section 23 05 11) and Noise and Vibration Control for HVAC (Section 23 05 41).",
+      "The only mention of ceramic or tile in this chunk is an incidental reference in Section 23 05 11 paragraph 2.10.G noting that brass pipe sleeves are required for pipes passing through 'quarry tile, terrazzo or ceramic tile floors' — this is an HVAC sleeve requirement, not a tile installation takeoff item.",
+      "No ceramic or tile installation quantities, areas, or specifications are present in this chunk.",
+      "All document content in this chunk (pages 943-972) relates exclusively to HVAC mechanical specifications: noise/vibration control, testing/adjusting/balancing, HVAC commissioning, and direct-digital control systems.",
+      "No ceramic or tile work items, quantities, or references appear anywhere in the provided chunk.",
+      "The document chunk (41 of 60) contains specification section 23 09 23 - Direct-Digital Control System for HVAC, which covers DDC/BAS controls, sensors, controllers, communication systems, and related HVAC controls equipment.",
+      "No ceramic tile or finish flooring content was present in this document chunk.",
+      "All 60 chunks would need to be reviewed to locate ceramic/tile scope items; this chunk contains no relevant content for the Ceramic/Tile trade scope.",
+      "All document content in this chunk (pages 1001–1029 of 1544) was reviewed for ceramic or tile-related items.",
+      "The chunk covers HVAC DDC controls (Section 23 09 23) and Hydronic Piping (Section 23 21 13) specifications only.",
+      "No ceramic or tile materials, installation, or related work items appear anywhere in this chunk.",
+      "All document content in this chunk (pages 1030-1058) pertains exclusively to mechanical/HVAC specifications: Hydronic Piping (Section 23 21 13), HVAC Ducts and Casings (Section 23 31 00), HVAC Fans (Section 23 34 00), and Air Terminal Units (Section 23 36 00).",
+      "No ceramic or tile-related content appears anywhere in this chunk.",
+      "All document content in this chunk (pages 1059-1089) relates exclusively to HVAC Air Terminal Units, Air Outlets/Inlets, and Electrical Systems (Divisions 23 and 26).",
+      "No ceramic or tile-related content, specifications, drawings, or quantities were present in this chunk.",
+      "All document content in this chunk (pages 1090-1121) pertains exclusively to electrical systems: grounding/bonding (Section 26 05 26), raceway and boxes (Section 26 05 33), overcurrent protective device coordination study (Section 26 05 73), and panelboards (Section 26 24 16).",
+      "No ceramic or tile work is referenced anywhere in this chunk.",
+      "All document content in this chunk (pages 1122-1155) pertains exclusively to electrical specifications: Panelboards, Busways, Wiring Devices, Enclosed Switches and Circuit Breakers, Surge Protective Devices, and Interior Lighting.",
+      "No ceramic or tile work items, schedules, room finish schedules, floor/wall tile details, or related takeoff data appear in this chunk.",
+      "All document content in this chunk (pages 1156-1187) pertains exclusively to Interior Lighting (Section 26 51 00) and Requirements for Communications Installations (Section 27 05 11).",
+      "No ceramic or tile specifications, schedules, drawings, or quantities appear anywhere in this chunk.",
+      "Trade scope is Ceramic Tile as stated in the project.",
+      "All pages reviewed (Pages 1188-1218) cover Division 27 Communications specifications including Requirements for Communications Installations (27 05 11), Grounding and Bonding for Communications Systems (27 05 26), and Raceways and Boxes for Communications Systems (27 05 33).",
+      "No ceramic or tile work items, quantities, or references appear anywhere in this document chunk.",
+      "All document content in this chunk (pages 1219-1249) pertains exclusively to electrical/communications specifications: Raceways and Boxes for Communications Systems (27 05 33), Commissioning of Communications Systems (27 08 00), Control Communication and Signal Wiring (27 10 00), and Public Address and Mass Notification Systems (27 51 16).",
+      "No ceramic or tile work, materials, or installations are referenced anywhere in this chunk.",
+      "Document chunk 50 of 60 contains specifications for Public Address and Mass Notification Systems (Spec Section 27 51 16) — no ceramic or tile content is present in this chunk.",
+      "All content reviewed pertains to telecommunications, audio/visual, PA system equipment, speakers, amplifiers, wiring, and related low-voltage systems.",
+      "Document content reviewed covers Specification Section 27 51 16 (Public Address and Mass Notification Systems) and beginning of Section 27 52 23 (Nurse Call and Code Blue Systems), pages 1281-1309 of 1544.",
+      "The document chunk provided (pages 1310-1339 of 1544) covers Specification Section 27 52 23 - Nurse Call and Code Blue Systems, which is entirely within the Electrical/Low Voltage/Communications trade scope.",
+      "No ceramic or tile content is present in this document chunk.",
+      "The trade scope requested is Ceramic; Tile, which has no relevance to the Nurse Call and Code Blue Systems specification content in this chunk.",
+      "Trade scope is Ceramic Tile work including floor tile, wall tile, base tile, setting materials, grout, and related ceramic/tile installation.",
+      "Document chunk 53 of 60 was reviewed in full for any ceramic or tile-related content.",
+      "All other chunks may contain tile-related information not visible in this chunk.",
+      "All document content in this chunk (pages 1368-1393) was reviewed for ceramic/tile-related items.",
+      "No ceramic or tile content was found in this chunk; content is entirely related to Nurse Call and Code Blue Systems specifications, software licensing, warranty, training, and FCC/OSHA regulatory documents.",
+      "All document content in this chunk (pages 1394-1423) was reviewed for ceramic/tile takeoff items.",
+      "Chunk 55 of 60 contains Nurse Call/Code Blue Systems spec section 27 52 23 and Electronic Safety and Security spec section 28 05 00 — neither contains ceramic or tile content.",
+      "Document chunk 56 of 60 contains specification content exclusively related to Electronic Safety and Security Systems (Section 28 05 00 - Common Work Results for Electronic Safety and Security).",
+      "No ceramic or tile work items, quantities, dimensions, or related materials appear anywhere in this document chunk.",
+      "The content covers security system submittals, data packages, maintenance requirements, grounding, enclosures, and related electronic security topics — none of which are relevant to the Ceramic/Tile trade scope.",
+      "Document chunk 57 of 60 contains specifications for Electronic Safety and Security systems (Section 28 05 00), fiber optic equipment, surge suppression, and security console requirements.",
+      "All content reviewed for any ceramic or tile references.",
+      "All document content in this chunk (pages 1483-1544) pertains exclusively to Electronic Safety and Security systems (Division 28), including conductors/cables, grounding/bonding, and conduit/backboxes.",
+      "No ceramic or tile work, materials, quantities, or specifications appear anywhere in this chunk.",
+      "Trade scope is Ceramic/Tile as stated in the project input.",
+      "This chunk (59 of 60) contains only electrical/fire alarm specification content from Sections 28 05 28.33, 28 08 00, and 28 31 00.",
+      "Chunk 60 of 60 contains only Fire Detection & Alarm specification sections (28 31 00) and Davis-Bacon wage rate determination for Multnomah County, Oregon.",
+      "No ceramic or tile work items, quantities, dimensions, or installation details appear in this document chunk.",
+      "Tile-related wage rates (Tile Setter $41.31/hr, Tile Finisher $30.75/hr) are present in the wage determination but represent labor cost data only, not takeoff quantities.",
+      "All ceramic/tile takeoff quantities would be found in the Architectural Drawings and/or specifications sections not present in this chunk.",
+      "Trade scope is Ceramic Tile as stated in the project input.",
+      "All five pages shown are from VAPHCS - Electrical Drawings.pdf (sheets E-000 through E-004), containing general notes/abbreviations, single line diagrams (critical branch, life-safety/equipment branch, normal branch), and electrical panel schedules.",
+      "No ceramic or tile materials, dimensions, room finish schedules, or tile-related callouts appear anywhere in these electrical drawing pages.",
+      "Trade scope is Ceramic/Tile as stated in the project brief.",
+      "All five pages provided are electrical drawings (ED-100, ED-101, EP-200, EP-201, EP-202) for the Third and Fourth Floor of VA Portland Health Care System Building 100.",
+      "No ceramic or tile work, finishes schedules, floor finish plans, or tile material callouts are present in any of the electrical drawing pages shown.",
+      "Trade scope is Ceramic Tile as stated in the project description.",
+      "Pages shown are exclusively electrical drawings (EL-300, EY-500, E-600) and fire protection drawings (FA001, FX001) for the 3rd floor of VA Portland Healthcare System project 648-349.",
+      "No ceramic or tile information, room finish schedules, tile legends, floor/wall finish callouts, or related dimensions are present in any of the five pages reviewed in this batch.",
+      "Ceramic tile takeoff items may appear in architectural drawing pages (finish schedules, floor plans with finish tags, detail sheets) not included in this batch.",
+      "Trade scope is Ceramic Tile as stated in the project takeoff request.",
+      "The five pages provided are all from VAPHCS - Mechanical Drawings.pdf (sheets M-001 through M-103): Mechanical Legend & Abbreviations, Mechanical General Notes, Mechanical Third Floor Existing Zoning Plan, Mechanical Third Floor Zoning Plan, and Mechanical Third Floor Air Balance Plan.",
+      "No ceramic or tile-related information, room finish schedules, floor/wall tile callouts, or material legends appear on any of the mechanical drawing pages shown in this batch.",
+      "Trade scope is Ceramic/Tile as stated in the project parameters.",
+      "All five pages shown (MD-101, MD-102, MH-101, MH-102, MH-103) are mechanical drawings covering Third Floor Demolition Plan, Third Floor Interstitial Demolition Plan, Third Floor Renovation Plan, Third Floor Interstitial Renovation Ductwork Plan, and Fourth Floor Renovation Plan.",
+      "No ceramic or tile materials, dimensions, room finish schedules, or tile-related callouts are present in any of the mechanical drawing pages provided.",
+      "All five pages shown (MH-201, M-501, M-601, M-602, M-701) are mechanical drawings covering third-floor interstitial renovation piping plan, mechanical details, mechanical schedules, and mechanical controls.",
+      "No ceramic or tile work, room finish schedules, floor/wall finish callouts, or tile-related annotations appear anywhere in the provided drawing pages.",
+      "Trade scope is Ceramic Tile as stated in the project brief.",
+      "All five pages provided are from VAPHCS - Plumbing Drawings.pdf (sheets P-001, P-002, PD-101, PD-102, PD-103).",
+      "These pages contain plumbing legend/abbreviations, general plumbing notes, and plumbing demolition plans only.",
+      "No ceramic or tile material callouts, room finish schedules, tile dimensions, or tile-related annotations appear anywhere in the provided pages.",
+      "Trade scope is Ceramic Tile as explicitly stated in the project parameters.",
+      "All five pages shown (PD-104, PD-105, PL-201, PL-202, PL-203) are Plumbing drawings for the VA Portland Healthcare System - Construct Space for Surgical Service project.",
+      "No ceramic or tile work is depicted or referenced on any of the plumbing drawings shown in this batch.",
+      "Trade scope is Ceramic/Tile work.",
+      "Only pages from VAPHCS - Plumbing Drawings (p11-p12) and VAPHCS - Structural Drawings (p1-p3) were provided in this batch.",
+      "No ceramic or tile-specific information (floor tile, wall tile, ceramic finishes, tile schedules, finish plans) is visible on any of the five pages shown.",
+      "Plumbing drawings (PL-204, P-501) show fixture locations, roof drains, pipe sizing charts, and cleanout details — no tile substrate or finish callouts relevant to ceramic/tile scope.",
+      "Structural drawings (S-001, S-002, SD-101) show framing plans, demolition plans, snow load plan, and QA notes — no ceramic or tile content.",
+      "Ceramic/tile takeoff items would typically be found on architectural finish plans, finish schedules, interior elevation sheets, and specification sections (e.g., Division 09 30 00) which are not included in this batch.",
+      "Trade scope is Ceramic Tile per project instructions.",
+      "All five pages shown are from VAPHCS - Structural Drawings.pdf (S-101, S-102, S-501, S-502, S-503).",
+      "Structural drawings were reviewed in full for any ceramic/tile callouts, finish schedules, or tile-related notes.",
+      "Trade scope is Ceramic Tile as specified in the project context.",
+      "The image provided is sheet S-541 from VAPHCS - Structural Drawings.pdf, page 9, which contains cold-formed steel framing details, connection requirements, and wall section details.",
+      "No ceramic or tile-related content, dimensions, room schedules, finish legends, or tile callouts are present on this structural drawing sheet."
+    ],
+    "warnings": [
+      "Chunk 1 of 60 contains only administrative amendment documents and Davis-Bacon wage rate determinations — no drawings, finish schedules, tile plans, or specifications with quantifiable ceramic/tile scope were present.",
+      "Tile Setter rate ($41.31/hr) and Tile Finisher rate ($30.75/hr) are listed in the wage determination (BROR0001-008), confirming tile work exists on the project, but no quantities can be extracted from this chunk.",
+      "All ceramic/tile takeoff quantities must be deferred until architectural drawing sheets, room finish schedules, and specification sections (likely Division 09 — Tiling, e.g., Section 09 30 00) are reviewed in subsequent chunks.",
+      "No scope of work description was provided to further define tile areas or locations at this stage.",
+      "Wall tile SF quantities cannot be determined from this chunk; room heights and perimeter dimensions are not provided in the document content.",
+      "PT-02 appears on the floor finish plan near Bay 15 and Alcove areas but exact wall area extent is ambiguous without section/detail drawings.",
+      "PT-03 appears on the floor plan near Entry 3C-175B and Hallway 3C-169A but the extent is not clearly dimensioned.",
+      "The Finish Schedule lists PT-02 as wainscot in Room 3C-170 (Staff Toilet) in addition to all four walls, but wainscot height is not specified in this chunk.",
+      "Section 09 30 13 Ceramic/Porcelain Tiling is referenced in the Table of Contents but the specification content itself is not included in this chunk - full scope, installation requirements, and grout/setting material requirements are unknown.",
+      "This is only Chunk 2 of 60; significant tile takeoff information is likely in architectural drawing sheets (floor plans, toilet room details, tile layouts) not yet reviewed.",
+      "No grout, setting mortar, backer board, or waterproofing membrane quantities can be extracted from this chunk.",
+      "Addendum 001 revised sheet AE-800 (removed dashed line from back wall gridline 14 to 11) - verify final finish schedule is current.",
+      "This is chunk 3 of 60 — the primary tile-related content (finish schedules, interior elevations, room data sheets, and tile specifications) is almost certainly contained in other chunks. This chunk is dominated by structural framing details, electrical plans, mechanical airflow data, and wage rate documents with minimal ceramic/tile content.",
+      "No finish schedule was included in this chunk; all tile area quantities (SF) are null due to lack of measurable data.",
+      "The wallboard schedule on AE-900 references tile finishes in toilet/shower rooms but does not quantify the tile itself — only the substrate (cementitious backer units).",
+      "The 'ceramic veneer wall panel' on AE-907 (parapet detail) appears to be an exterior wall panel system — confirm with specifications whether this is a glazed ceramic tile system or a prefabricated panel product.",
+      "Pages 31-37 contain HVAC airflow (ORCAview) data with no tile/ceramic relevance.",
+      "Pages 39-40 contain wage rate/labor compliance text (encoded) with no tile/ceramic relevance.",
+      "Specification section for tile (likely MasterFormat Division 09 30 00 - Tiling) was not present in this chunk.",
+      "Entire chunk 4 content is rendered in CID-encoded font characters; meaningful text extraction is not possible for most lines.",
+      "No ceramic tile, porcelain tile, mosaic tile, grout, setting mortar, tile backer board, or related material quantities were identifiable in this chunk.",
+      "The document appears to be the Wage Rates - Multnomah 7-4-2025 file, which contains prevailing wage classifications only — not architectural or specification content relevant to tile takeoff.",
+      "Tile takeoff quantities are expected to be found in the Architectural Drawings (VAPHCS - Architectural Drawings.pdf) and Specifications (VAPHCS Specs 100Pct BID Set REV 3.pdf) in other chunks.",
+      "No line items generated for this chunk; estimator should review architectural finish schedules and specification Section 09300 or 09310 (Ceramic/Porcelain Tile) in other chunks.",
+      "This chunk (5 of 60) contains only wage rate classification text, Amendment 4 administrative/cover pages, and an RFI tracking sheet for Project 648-349 Surgical Service Space Construction - Portland VAMC. No ceramic or tile takeoff data is present.",
+      "RFI Q&A in this chunk references ceiling diffusers (AE-331A, detail 15/AE-905), GWB ceilings, acoustical ceilings, structured cabling, nurse call, and partition demolition — none of which are within the Ceramic/Tile trade scope.",
+      "Tile and ceramic quantities must be extracted from architectural finish schedules, floor/wall finish plans, and specification sections (likely Section 09 30 00 or similar) in other chunks.",
+      "No quantity data of any kind relevant to ceramic or tile work was found in this chunk.",
+      "Chunk 6 of 60 contains no ceramic or tile takeoff data. All content is amendment administration, RFI responses for non-tile trades (structural, HVAC, electrical, curtain wall, fire alarm, nurse call, access control), and wage rate tables.",
+      "The wage rate pages (pages 5-12) are heavily encoded with Unicode private-use characters and are not human-readable; however, no tile-related labor classifications were identifiable.",
+      "Ceramic tile takeoff quantities are expected to appear in other chunks — likely those containing architectural drawings (VAPHCS - Architectural Drawings.pdf), room finish schedules, or specification section 09 30 00 (Ceramic Tile) in the project specifications.",
+      "Tile setter wage rates may appear in the wage determination pages but could not be confirmed due to encoding issues in the source text.",
+      "The content of this chunk (Chunk 7 of 60) consists entirely of prevailing wage rate determination tables and labor classification information for Multnomah County. No ceramic or tile takeoff data is present.",
+      "The text is heavily encoded with CID (character ID) font substitution artifacts, making precise reading difficult, but the structure is clearly wage/labor rate tables, not construction drawings or tile specifications.",
+      "Ceramic and tile quantities, finish schedules, and installation details are expected to be found in other chunks — particularly those covering the Architectural Drawings (VAPHCS - Architectural Drawings.pdf) and Specifications (VAPHCS Specs 100Pct BID Set REV 3.pdf).",
+      "No line items can be extracted from this chunk without inventing data, which is prohibited per the extraction rules.",
+      "No ceramic or tile takeoff data found in this chunk (Chunk 8 of 60). This chunk covers administrative/contracting documents (Amendment 6 Q&A, Brand Name Justification, PCRA template) with no tile or ceramic content.",
+      "Amendment 6 Q&A addresses gypcrete/lightweight concrete on structural sheet S-502 and S-102, which is not within the ceramic/tile trade scope.",
+      "Brand Name Justification covers HVAC controls, fire alarm, nurse call, and access control systems only — no tile relevance.",
+      "PCRA is a blank template with no project-specific tile or ceramic information.",
+      "Ceramic and tile quantities are expected to appear in the Architectural Drawings (VAPHCS - Architectural Drawings.pdf) and Specifications (VAPHCS Specs 100Pct BID Set REV 3.pdf), which may appear in other chunks.",
+      "All architectural drawing pages in this chunk (VAPHCS - Architectural Drawings.pdf, pages 1-35) contain only title block/stamp text ('Issue for Construction', expiration date, signature date) — no drawing content, room finish schedules, or tile quantities were rendered in the text extraction.",
+      "All general information drawing pages (VAPHCS - General Information Drawings.pdf, pages 1-18) similarly contain only title block/stamp text with no extractable ceramic tile data.",
+      "The ICRA document (Attachment 14) is an infection control procedural template and contains no ceramic or tile takeoff information.",
+      "No ceramic tile line items can be produced from this chunk due to absence of readable drawing or specification content. Tile quantities may appear in other chunks (e.g., specification sections, finish schedules, or floor plan drawings).",
+      "Recommend reviewing chunks containing VAPHCS Specs 100Pct BID Set REV 3 (likely CSI Division 09 30 00 Tiling) and any architectural finish schedule sheets for tile takeoff data.",
+      "No tile quantities, room schedules, or tile-specific specifications are present in this document chunk (Chunk 10 of 60). This chunk contains only front matter, table of contents, list of drawings, and general administrative requirements.",
+      "All ceramic/porcelain tile takeoff quantities must be deferred to chunks containing Section 09 30 13, drawing sheets AE-231/AE-231A (floor plans), AE-401 (toilet room elevations), and AE-800 (finish schedules).",
+      "The project scope references 3,750 SF of new construction but does not specify how much of that area will receive ceramic tile in this chunk.",
+      "Amendments 1-6 may modify tile specifications or quantities and should be reviewed in later chunks.",
+      "This document chunk (pages 34–60 of 1544) contains only General Requirements and administrative sections with no ceramic or tile trade content.",
+      "No tile quantities, room finish schedules, tile types, or installation areas are referenced in this chunk.",
+      "Relevant tile takeoff data should be sought in architectural drawing sheets (floor/finish plans, room finish schedules) and Division 09 (Finishes) specification sections from the source files.",
+      "No tile quantities, areas, room schedules, or finish plans are present in this document chunk. All quantity fields are null.",
+      "Architectural drawings (VAPHCS - Architectural Drawings.pdf) and tile specification Section 09 30 13 in the specs file are required to extract actual takeoff quantities.",
+      "This chunk is predominantly general requirements (Sections 01 33 23 and 01 35 26) and a submittal register — very limited tile-specific content.",
+      "Tile type, color, size, pattern, and location data are not available in this chunk.",
+      "Installer qualifications and certification requirements for tile work should be noted as procurement/compliance items.",
+      "This document chunk (pages 95–128 of 1544) contains no ceramic or tile trade information. It covers safety requirements, reference standards, and quality control procedures only.",
+      "No takeoff line items can be extracted for Ceramic/Tile trade scope from this chunk.",
+      "Tile-related content should be found in architectural drawing sheets (finish plans, floor/wall tile schedules) and Division 09 specifications, which are not present in this chunk.",
+      "TCNA (Tile Council of North America) is listed in the reference standards section (page 121), confirming tile work exists on the project, but no quantities or descriptions are provided here.",
+      "No ceramic or tile trade scope content found in this document chunk (Chunk 14 of 60). This chunk covers general QC procedures, testing laboratory requirements, and special inspection protocols only.",
+      "Relevant tile takeoff data (room finish schedules, tile areas, tile types, installation specs such as Section 09 30 00 or similar) must be located in other chunks — likely architectural drawing sheets or finish specification sections.",
+      "No quantities, unit prices, or material descriptions related to ceramic or tile work appear anywhere in pages 129–160 of the source document.",
+      "Chunk 15 of 60 contains no ceramic or tile-related content. No takeoff line items can be extracted for the Ceramic/Tile trade scope from this document segment.",
+      "Relevant tile/ceramic information is likely contained in other chunks — specifically architectural drawings (finish plans, floor finish schedules, wall finish schedules) and Division 09 specifications (e.g., Section 09 30 00 Tiling or similar).",
+      "Reviewers should ensure other chunks covering architectural drawings and Division 09 specifications are processed to capture all ceramic/tile takeoff items.",
+      "Chunk 16 of 60 contains exclusively General Commissioning Requirements (spec section 01 91 00) — definitions, roles, responsibilities, procedures, and documentation requirements for the commissioning process.",
+      "No ceramic tile, tile setting materials, tile substrates, grout, mortar, or any finish flooring/wall tile information is present in this chunk.",
+      "No quantities, areas, locations, or material specifications relevant to Ceramic/Tile trade scope were found in this document chunk.",
+      "Tile takeoff data may be present in architectural drawing sheets or finish schedule sections not included in this chunk — recommend reviewing architectural drawing sheets and specification sections 09 30 00 (Ceramic Tiling) or similar in other chunks.",
+      "This document chunk (pages 224-257 of 1544) contains exclusively mechanical/controls commissioning specification content (Section 01 91 00) with no relevance to the Ceramic/Tile trade scope.",
+      "No tile or ceramic material quantities, room finish schedules, floor/wall tile layouts, or related installation notes were found in this chunk.",
+      "Relevant ceramic/tile information is expected to be found in the architectural drawings (finish schedules, floor plans, detail sheets) and Division 09 specifications, which are not present in this chunk.",
+      "Estimator should review architectural drawing sheets and Division 09 specification sections in other chunks for ceramic/tile takeoff data.",
+      "Chunk 18 of 60 contains no content relevant to the Ceramic/Tile trade scope. All content pertains to commissioning requirements, demolition, concrete, structural steel, and steel decking.",
+      "Tile and ceramic-related specifications are likely in other chunks (e.g., Division 09 finish specifications). Review remaining chunks for sections such as 09 30 00 (Tiling) or similar.",
+      "No quantities, materials, or work items related to ceramic or tile were found in this chunk.",
+      "Chunk 19 of 60 contains no ceramic or tile content. All content relates to structural/framing trades: composite metal decking, cold-formed metal framing, metal fabrications, and rough carpentry.",
+      "No tile, ceramic, mortar bed, grout, tile setting materials, or related finish flooring/wall tile items appear anywhere in this chunk.",
+      "Ceramic/tile takeoff items may appear in other chunks — particularly those covering finish schedules, architectural drawings, or specifications sections in the 09 00 00 range (e.g., 09 30 00 Tiling).",
+      "No ceramic or finish tile content was found in this chunk (pages 324-356/1544). This chunk covers Rough Carpentry, Waterproofing, Thermal Insulation, Roof Insulation, and Metal Wall Panels — none of which are within the Ceramic/Tile trade scope.",
+      "The reference to 'tile' in Section 06 10 00 (page 325) refers to slate, tile, or similar material as leveling shims under wood members on concrete/masonry — this is not a finish tile or ceramic tile work item and is excluded.",
+      "Ceramic and tile takeoff items are likely located in other chunks of the project documents, particularly in architectural drawings and finish specifications (e.g., Section 09 30 00 or similar).",
+      "Chunk 20 of 60 — tile-relevant content should be sought in other chunks.",
+      "Chunk 21 of 60 contains only roofing and sheet metal specifications (Sections 07 54 19 and 07 60 00). No ceramic or tile trade items are present in this chunk.",
+      "Ceramic and tile items may appear in other chunks, particularly in architectural drawings, finish schedules (Section 09 06 00 referenced in spec), or Division 09 tile specification sections not present in this chunk.",
+      "Section 09 06 00 (Schedule for Finishes) is referenced as basis of design for roofing products — this section may also contain tile finish schedules and should be reviewed in other chunks.",
+      "Chunk 22 of 60 contains no ceramic or tile trade scope content. All content pertains to roofing, flashing, sheet metal, roof accessories, applied fireproofing, and firestopping — trades outside the stated scope.",
+      "Tile-related specifications (if any) are likely located in other chunks of the project documents (e.g., Division 09 sections such as 09 30 00 Tiling). Recommend reviewing those chunks for ceramic/tile takeoff items.",
+      "Architectural drawings (VAPHCS - Architectural Drawings.pdf) would be the primary source for tile quantities (room finish schedules, floor plans), but that content is not present in this chunk.",
+      "No dedicated ceramic tile specification section (e.g., 09 30 00 Tiling) appears in this chunk — it is chunk 23 of 60 and tile specs likely appear in a different chunk.",
+      "No tile quantities (SF, LF, EA) are stated anywhere in this document chunk.",
+      "All line items extracted are null-quantity sealant interface items only; primary tile takeoff items are not present in this chunk.",
+      "Architectural drawings (VAPHCS - Architectural Drawings.pdf) referenced in the source files would contain room finish schedules and tile layouts necessary for a complete takeoff but were not provided in this chunk.",
+      "Confirm with other chunks whether Section 09 30 00 or equivalent tile specification is included in the project documents.",
+      "Chunk 24 of 60 contains no ceramic or tile trade content. All content pertains to Door Hardware, ICU Sliding Glass Doors, and Aluminum Windows — unrelated to the Ceramic/Tile trade scope.",
+      "Tile takeoff items should be sought in other chunks, particularly those covering Division 09 (Finishes), architectural floor/wall finish schedules, and room finish schedules in the architectural drawings.",
+      "No quantities, materials, or work items relevant to Ceramic/Tile were found in this document chunk.",
+      "No ceramic or tile takeoff items found in this chunk (pages 484–518). Content covers Door Hardware (08 71 00), Automatic Door Operators (08 71 13), Glazing (08 80 00), and Subsurface Preparation for Floor Finishes (09 05 16).",
+      "Section 09 05 16 references tile generically in the context of moisture remediation compatibility ('For use under resinous products, VCT, tile and carpet') but provides no ceramic tile quantities or specifications.",
+      "Ceramic tile specifications and quantities are likely in a separate chunk covering Division 09 30 00 or similar tile section — not present in this chunk.",
+      "Door hardware section (08 71 00) references 'ceramic or quarry floor tile' only in the context of hardware fastening into such substrates — no tile quantities provided.",
+      "No quantities are available in this specification chunk (26 of 60); all tile quantities must come from architectural drawings (VAPHCS - Architectural Drawings.pdf), room finish schedules, and floor plans.",
+      "Section 09 30 13 Part 3 (Execution/Installation) is not included in this chunk — installation method details may affect labor pricing.",
+      "Specific tile types, colors, patterns, and sizes are not defined in this chunk; these must be obtained from finish schedules and/or approved submittals.",
+      "Waterproofing membrane quantities are critical for wet areas (likely OR/surgical suites) but cannot be determined without floor plans.",
+      "The project involves construction of space for Surgical Service (Project 648-349), suggesting significant wet/sterile area tile requirements, but specific room counts and areas are unknown from this chunk alone.",
+      "Therapeutic pool tile is referenced in submittals (Section 09 30 13 Part 1.3B.8) — if a pool exists, this is a significant specialty tile item requiring separate pricing.",
+      "Amendment documents (1-6) may modify tile specifications or quantities — these should be reviewed for any changes to Section 09 30 13.",
+      "ICRA/PCRA requirements (Attachments 13 & 14) may affect installation sequencing and cost but are not detailed in this chunk.",
+      "Brand name justification (Attachment 11) may specify proprietary tile or setting material products — should be reviewed for cost implications.",
+      "Wage rates (Multnomah County, 7-4-2025) should be applied to tile installer labor — tile/terrazzo setter prevailing wage classification applies.",
+      "No quantities are available in this chunk — all quantity fields are null. Floor plans, finish schedules, and room data sheets from VAPHCS Architectural Drawings.pdf are required to produce actual SF/LF/EA quantities.",
+      "Ceramic tile areas for surgical service spaces (ORs, sterile corridors, scrub areas, etc.) will require careful review of ICRA/PCRA documents and finish schedules as infection control requirements may affect tile type selection.",
+      "Amendment documents (1–6) may modify tile specifications, product selections, or scheduled areas — these must be reviewed against the base spec for scope changes.",
+      "Brand Name Justification (Attachment 11) may specify a proprietary tile product requiring Brand Name or Equal compliance — verify against finish schedule.",
+      "Movement joint locations require coordination with structural drawings for slab joint locations.",
+      "Furan resin grout requirements for kitchen/oven adjacency areas must be confirmed against room layout — may not apply if no kitchen is included in surgical service scope.",
+      "Marble window stools quantity is entirely dependent on window count from architectural drawings not present in this chunk.",
+      "Therapeutic pool and walk-in refrigerator references in the spec may not be applicable to this surgical service project — confirm with finish schedule.",
+      "This chunk ends mid-specification; tile finish schedule, room finish matrix, and drawing quantities are expected in other chunks.",
+      "This document chunk contains no ceramic tile content. All flooring content references resilient sheet flooring (Section 09 65 16) and solid vinyl tile (Section 09 65 19), which are outside the Ceramic/Tile trade scope.",
+      "Section 09 91 00 Painting is entirely outside the Ceramic/Tile trade scope.",
+      "Ceramic tile specifications (likely Division 09 30 00 or similar) and architectural finish plans/schedules were not present in this chunk. Quantities cannot be determined from this chunk.",
+      "To perform a complete ceramic tile takeoff, the architectural drawings (floor finish plans, wall finish schedules, tile layout drawings) and ceramic tile specification sections must be reviewed in other chunks of the document set.",
+      "No ceramic or tile content found in this chunk (pages 616-646 of 1544). This chunk covers Painting, Signage, Cubicle Curtain Tracks, and Patient Bed Service Walls specifications only.",
+      "Tile and ceramic takeoff items may appear in other chunks — particularly architectural drawings and finish schedule sections. Review all 60 chunks for tile-related content.",
+      "Section 09 30 00 (Tiling) is not present in this chunk and should be located in another chunk of the specification set.",
+      "No ceramic or tile specification section (09 30 13) is present in this chunk — all tile quantities and specifications are absent from chunk 30.",
+      "Section 09 30 13 is only cross-referenced, not included; actual tile takeoff quantities cannot be determined from this chunk.",
+      "No tile schedules, room finish schedules, or architectural floor/wall plans with tile designations appear in this chunk.",
+      "Tile accessories (soap dishes, toothbrush holders, etc. set in ceramic tile) referenced in Section 10 28 00 Section 1.2A have no quantities stated in this chunk.",
+      "This chunk contains primarily casework, accessories, and patient bed service wall specifications — minimal relevance to ceramic/tile trade scope.",
+      "No ceramic or tile installation line items were found in this document chunk (Chunk 31 of 60).",
+      "The single reference to ceramic tile in Section 12 36 00 (page 692) is incidental — it instructs that rubber moldings be omitted where ceramic tile occurs, but provides no tile quantities, room locations, or dimensions.",
+      "Ceramic tile quantities, room schedules, and finish plans are expected to appear in the Architectural Drawings (VAPHCS - Architectural Drawings.pdf) and/or finish specification sections not yet reviewed in this chunk.",
+      "Estimator should review architectural finish schedule sheets and tile specification sections (likely Division 09, e.g., 09 30 00 Ceramic Tiling) in other chunks for actual tile takeoff data.",
+      "Chunk 32 of 60 contains no ceramic or tile takeoff information. Content is entirely fire suppression and plumbing specifications (Sections 21 13 13 and 22 05 11).",
+      "The only mention of ceramic tile in this chunk is an incidental reference in the plumbing pipe sleeve section (Section 22 05 11, 2.10.H, page 736) indicating brass sleeves are required where pipes pass through ceramic tile floors — this is not a tile installation scope item.",
+      "Ceramic/tile quantities, room schedules, tile specifications, setting materials, grout types, substrate requirements, and layout drawings are not present in this chunk. These items may appear in the architectural drawings (VAPHCS - Architectural Drawings.pdf) or finish schedule sections not included in this chunk.",
+      "Estimator should review architectural drawing sheets and finish specification sections (Division 09) in other chunks for tile takeoff data.",
+      "Chunk 33 of 60 contains zero content relevant to Ceramic/Tile trade scope. All content is plumbing-related (common work results for plumbing, meters and gauges, general-duty valves, plumbing insulation).",
+      "Ceramic and tile takeoff items may appear in other chunks, particularly within the Architectural Drawings (VAPHCS - Architectural Drawings.pdf) and finish specification sections (e.g., Division 09) not present in this chunk.",
+      "Reviewers should check chunks containing Division 09 specifications and architectural floor/wall finish drawings for tile quantities.",
+      "Chunk 34 of 60 contains zero content relevant to Ceramic/Tile trade scope. All content is plumbing/mechanical specifications.",
+      "No tile types, tile quantities, tile installation areas, grout, mortar, setting materials, or related ceramic/tile items are mentioned in this chunk.",
+      "Ceramic and tile takeoff items may appear in other chunks — particularly in Architectural Drawings (VAPHCS - Architectural Drawings.pdf) and finish specifications within the project spec set. Those chunks should be reviewed.",
+      "Chunk 35 of 60 contains only plumbing specification sections (22 11 00 Facility Water Distribution and 22 13 00 Facility Sanitary and Vent Piping). No ceramic or tile scope items are present.",
+      "A brief reference to 'ceramic tile floors' appears in Section 22 13 00-8 (cleanout covers recessed for tile insertion), but this is a plumbing accessory requirement, not a ceramic/tile quantity takeoff item.",
+      "Ceramic and tile takeoff quantities will need to be sourced from architectural drawing sheets and finish schedule sections, not from mechanical/plumbing specification sections.",
+      "No quantities, dimensions, or area calculations relevant to ceramic/tile work are present in this chunk.",
+      "Chunk 36 of 60 contains only plumbing specification sections (22 13 00, 22 14 00, 22 40 00). No ceramic tile or tile installation scope items are present.",
+      "Section 22 14 00 paragraph 2.4 references 'quarry tile and ceramic tile floors' in the context of cleanout cover recessing, but this is a plumbing accessory requirement and not a tile takeoff item.",
+      "All ceramic and tile takeoff quantities must be sourced from architectural drawing sheets and finish specification sections (e.g., Section 09 30 00 or similar) in other chunks of this document set.",
+      "No ceramic or tile takeoff items found in this chunk. The entire chunk pertains to plumbing fixtures, medical vacuum systems, and medical gas systems, which are outside the Ceramic/Tile trade scope.",
+      "Ceramic and tile work items may appear in other chunks (architectural drawings, finish schedules, or specification sections such as 09 30 00 Tiling). Review remaining chunks for tile-related content.",
+      "No floor finish, wall finish, or tile installation details were referenced in this chunk.",
+      "Chunk 38 of 60 contains zero content relevant to Ceramic/Tile trade scope. All content pertains to laboratory/healthcare gas piping systems and HVAC specifications.",
+      "Tile and ceramic takeoff items may appear in architectural drawing sheets or finish schedule sections not present in this chunk. Review architectural drawing sheets (VAPHCS - Architectural Drawings.pdf) and finish specification sections (typically Division 09) for tile-related content.",
+      "No quantities, areas, or locations for ceramic or tile work can be extracted from this chunk.",
+      "Chunk 39 of 60 contains no ceramic or tile takeoff items relevant to the stated trade scope.",
+      "The sole reference to ceramic tile (Section 23 05 11, page 926, paragraph 2.10.G) is a pipe sleeve specification for HVAC penetrations through existing tile floors — it does not provide any tile quantities or installation scope.",
+      "All ceramic/tile takeoff items must be sourced from architectural drawings and tile specification sections (e.g., Division 09 sections such as 09 30 00), which are not present in this chunk.",
+      "Estimator should review architectural drawing sheets and Division 09 specifications in other chunks for tile quantities, types, and locations.",
+      "Chunk 40 of 60 contains only HVAC mechanical specifications (Sections 23 05 41, 23 05 93, 23 08 00, and 23 09 23) — none of which are relevant to the Ceramic/Tile trade scope.",
+      "No tile, ceramic, porcelain, grout, setting material, substrate, or related finishes content was found in this chunk.",
+      "Ceramic/Tile takeoff items may be present in other chunks, particularly those referencing architectural drawings or finish specifications — those chunks should be reviewed separately.",
+      "This document chunk (41 of 60) contains HVAC Direct-Digital Control System specifications only — no ceramic tile, floor tile, wall tile, grout, mortar, tile setting materials, or any related ceramic/tile trade items were found.",
+      "The trade scope is Ceramic/Tile, but the extracted content is entirely from specification section 23 09 23 (HVAC DDC Controls). Zero line items can be extracted for the Ceramic/Tile trade from this chunk.",
+      "Ceramic and tile takeoff items may appear in other chunks of the architectural drawings (VAPHCS - Architectural Drawings.pdf) or finish specifications — those chunks should be reviewed separately.",
+      "No quantities, areas, or locations for tile work are referenced anywhere in this chunk.",
+      "Chunk 42 of 60 contains only mechanical/HVAC specifications (DDC controls and hydronic piping). There are no ceramic tile or tile-related line items present in this content.",
+      "Ceramic and tile takeoff items would be expected in architectural drawing sheets or finish specification sections (e.g., Division 09 sections such as 09 30 00 Tiling). Those sections do not appear in this chunk.",
+      "Recommend reviewing architectural drawing sheets and Division 09 specification sections in other chunks for ceramic/tile scope.",
+      "Chunk 43 of 60 contains zero content relevant to the Ceramic/Tile trade scope.",
+      "All content in this chunk is HVAC/mechanical specifications with no reference to ceramic tile, flooring, wall tile, grout, setting materials, or any related tile work.",
+      "Tile-relevant content may appear in other chunks, particularly in architectural drawing sections or finish schedule sections.",
+      "Chunk 44 of 60 contains no ceramic or tile trade content. All content is HVAC (Section 23 36 00 Air Terminal Units, Section 23 37 00 Air Outlets and Inlets) and Electrical (Section 26 05 11 Requirements for Electrical Installations, Section 26 05 19 Low-Voltage Electrical Power Conductors and Cables, Section 26 05 26 Grounding and Bonding for Electrical Systems).",
+      "No tile, ceramic, floor finish, wall finish, or related finishes specifications or quantities were found in this chunk.",
+      "Ceramic/tile takeoff items may exist in other chunks of the architectural drawings or specifications — particularly Division 09 finishes sections and architectural floor/wall finish schedules, which were not present in this chunk.",
+      "Chunk 45 of 60 contains zero content relevant to Ceramic/Tile trade scope. All content is Division 26 Electrical specifications.",
+      "No tile, ceramic, flooring, wall finish, or related finish work items were found in this document chunk.",
+      "Ceramic/Tile takeoff items may appear in other chunks, particularly those covering architectural drawings or Division 09 finish specifications.",
+      "Chunk 46 of 60 contains only Division 26 Electrical specifications (sections 26 24 16 through 26 51 00). There is no content relevant to Ceramic/Tile trade scope in this chunk.",
+      "Ceramic and tile takeoff items would typically be found in architectural drawings (finish schedules, floor plans, detail sheets) and Division 09 specifications — those sections are not present in this chunk.",
+      "Reviewers should check architectural drawing sheets and Division 09 specification sections (e.g., 09 30 00 Tiling) in other chunks for tile takeoff data.",
+      "Chunk 47 of 60 contains zero content relevant to Ceramic/Tile trade scope. All content is electrical/lighting and communications specifications.",
+      "Ceramic/Tile takeoff items would be expected in architectural drawing sheets, finish schedules, or Division 09 specifications (e.g., Section 09 30 00 Tiling) — none of which appear in this chunk.",
+      "No tile types, areas, room finish schedules, grout, setting materials, or related ceramic/tile work items were found in this document chunk.",
+      "Reviewers should search other chunks — particularly architectural drawings (VAPHCS - Architectural Drawings.pdf) and Division 09 specs — for ceramic/tile scope items.",
+      "This entire chunk (pages 1188-1218 of 1544) contains exclusively Division 27 telecommunications and communications specifications. There is zero content relevant to the Ceramic/Tile trade scope.",
+      "No tile, ceramic, flooring, wall tile, floor tile, grout, mortar, setting material, tile substrate, or any related items are mentioned anywhere in this chunk.",
+      "Takeoff for Ceramic/Tile scope must be sourced from architectural drawings (VAPHCS - Architectural Drawings.pdf) and finish specification sections (Division 09), which are not present in this chunk.",
+      "Chunk 48 of 60 — tile-relevant content likely exists in architectural drawing sheets and Division 09 specification sections in other chunks.",
+      "Chunk 49 of 60 contains zero content relevant to Ceramic/Tile trade scope. All content is communications/electrical specifications with no tile, ceramic, grout, mortar, backer board, or related finish flooring/wall tile items.",
+      "No takeoff line items can be extracted for Ceramic/Tile from this chunk without inventing quantities, which is prohibited per extraction rules.",
+      "Ceramic and tile takeoff items should be sought in architectural drawing sheets and finish specification sections (likely Division 09) in other chunks of the document set.",
+      "No ceramic tile or tile-related content found in this document chunk. The entire chunk covers Spec Section 27 51 16 - Public Address and Mass Notification Systems, which is outside the Ceramic/Tile trade scope.",
+      "Ceramic and tile takeoff items may be located in other chunks of the architectural drawings or specifications (e.g., Division 09 - Finishes). Review other chunks for tile floor/wall finish schedules, room finish schedules, and architectural floor plan sheets.",
+      "No room finish schedule, tile layout plan, or ceramic tile specification section was included in this chunk.",
+      "Chunk 51 of 60 contains exclusively low-voltage communications and nurse call system specifications (Divisions 27 51 16 and 27 52 23). There is no content related to Ceramic or Tile trade scope in this chunk.",
+      "No tile, ceramic, flooring, or finish material takeoff items are present in the provided document content.",
+      "Ceramic/Tile scope items may appear in other chunks — particularly architectural drawing sheets and Division 09 specifications — which are not included in this chunk.",
+      "This document chunk (pages 1310-1339, Spec Section 27 52 23 - Nurse Call and Code Blue Systems) contains zero content related to Ceramic or Tile work. No takeoff line items can be extracted for the Ceramic/Tile trade scope from this chunk.",
+      "All content in this chunk pertains to nurse call systems, code blue systems, telecommunications, and related low-voltage electrical equipment — not ceramic or tile installation.",
+      "Ceramic and tile takeoff information would need to be found in architectural finish schedules, floor/wall finish plans, or tile specification sections (typically CSI Division 09 30 00) within other document chunks of this project set.",
+      "Chunk 52 of 60 reviewed — ceramic/tile data may be present in other chunks covering architectural drawings or Division 09 specifications.",
+      "Chunk 53 of 60 contains exclusively Nurse Call and Code Blue Systems specification content (Section 27 52 23) with no ceramic tile or tile installation information whatsoever.",
+      "No tile quantities, tile types, tile locations, setting materials, grout, backer board, or any other ceramic/tile trade items are present in this document chunk.",
+      "Ceramic and tile takeoff items may be located in other chunks of the architectural drawings (VAPHCS - Architectural Drawings.pdf) or finish specifications within VAPHCS Specs 100Pct BID Set REV 3.pdf — those chunks should be reviewed for tile scope.",
+      "Zero line items extracted because this chunk is entirely irrelevant to the Ceramic/Tile trade scope.",
+      "Chunk 54 of 60 contains no content relevant to Ceramic or Tile trade scope. All content pertains to Division 27 52 23 - Nurse Call and Code Blue Systems, including warranty terms, software licensing agreements (COTS), training requirements, FCC Part 15 wireless equipment MOUs, and OSHA determinations.",
+      "No ceramic tile quantities, specifications, or installation details are present in this document chunk.",
+      "Relevant tile takeoff information may be located in other chunks, particularly within the Architectural Drawings (VAPHCS - Architectural Drawings.pdf) or Specifications sections related to Division 09 (Finishes).",
+      "No ceramic or tile content found in this chunk. The entire chunk covers Nurse Call/Code Blue Systems (Section 27 52 23) and Common Work Results for Electronic Safety and Security (Section 28 05 00), which are unrelated to the Ceramic/Tile trade scope.",
+      "No quantities, materials, or work items relevant to ceramic or tile installation appear anywhere in pages 1394-1423.",
+      "Ceramic/tile takeoff items may be present in other chunks of the architectural drawings or finish specifications not included in this chunk.",
+      "This document chunk (chunk 56 of 60) contains zero content relevant to the Ceramic/Tile trade scope. All content pertains to Electronic Safety and Security Systems (Spec Section 28 05 00).",
+      "Ceramic and tile takeoff items may appear in other chunks of the architectural drawings (VAPHCS - Architectural Drawings.pdf) or specifications sections covering finishes (e.g., CSI Division 09). Those chunks should be reviewed separately.",
+      "No tile quantities, room finish schedules, tile types, grout specifications, substrate requirements, or related ceramic/tile work were found in this chunk.",
+      "Estimator should ensure that architectural finish schedule sheets and Division 09 specification sections are captured in other chunks for a complete ceramic/tile takeoff.",
+      "This document chunk (pages 1452-1482) contains no content related to ceramic or tile work. The entire chunk covers Section 28 05 00 - Common Work Results for Electronic Safety and Security, including security consoles, fiber optic transceivers, surge suppression devices, and security system programming.",
+      "No ceramic tile quantities, specifications, or references of any kind were found in this chunk.",
+      "Ceramic and tile takeoff items may be located in architectural drawing sheets or finish schedule sections not present in this chunk. Review architectural drawing sheets (VAPHCS - Architectural Drawings.pdf) and finish specifications for tile-related content.",
+      "Chunk 58 of 60 contains only Division 28 Electronic Safety and Security specifications (Sections 28 05 00, 28 05 13, 28 05 26, 28 05 28.33). None of this content is relevant to the Ceramic/Tile trade scope.",
+      "No tile, ceramic, floor finish, wall finish, grout, mortar, or related finish trade items were found in this document chunk.",
+      "Ceramic/Tile takeoff items would be expected in architectural drawings and finish specifications (Division 09), which are not present in this chunk.",
+      "Chunk 59 of 60 contains no content relevant to the Ceramic/Tile trade scope. All content pertains to conduit/raceway installation, electronic safety and security systems commissioning, and fire detection and alarm systems.",
+      "Ceramic and tile takeoff items may be present in other chunks (particularly architectural drawing sets and specification sections such as 09 30 00 Tiling), which should be reviewed separately.",
+      "No tile floor, tile wall, ceramic base, tile setting materials, grout, or related ceramic/tile line items were found in this chunk.",
+      "This chunk (60 of 60) contains no ceramic or tile scope content — only fire alarm specs and prevailing wage rates.",
+      "Tile Setter and Tile Finisher wage rates are listed under BROR0001-008 (effective 05/01/2024) in the wage determination, confirming tile work is part of the project, but no quantities are derivable from this chunk.",
+      "All tile/ceramic takeoff line items must be sourced from the Architectural Drawings (VAPHCS - Architectural Drawings.pdf) and finish specification sections (e.g., Division 09 tile specs) which were not present in this chunk.",
+      "No quantity data for ceramic or tile work could be extracted from this chunk; outputting empty line_items to avoid fabricating quantities per extraction rules.",
+      "Vision call failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0.content.4.image.source.base64: image exceeds 5 MB maximum: 11215512 bytes > 5242880 bytes'}, 'request_id': 'req_011CaYi7GK5L5ZKRpFQkaS3o'}",
+      "All pages provided in this batch (VAPHCS - Electrical Drawings.pdf p1–p5, sheets E-000, E-001, E-002, E-003, E-004) are electrical drawings exclusively — single line diagrams and panel schedules. They contain zero information relevant to the Ceramic/Tile trade scope.",
+      "No tile quantities, room finish schedules, floor/wall tile callouts, or ceramic tile specifications are visible in any of the five images shown.",
+      "Ceramic tile takeoff data would be expected on architectural finish plan sheets, finish schedules, and specification sections (e.g., Division 09 30 00 Tiling) — none of which are included in this batch.",
+      "Estimator should review VAPHCS - Architectural Drawings.pdf and VAPHCS Specs 100Pct BID Set REV 3.pdf (Division 09) for tile scope and quantities.",
+      "This batch (batch 2 of 12) may not contain the relevant drawings; subsequent batches should be reviewed.",
+      "None of the five pages shown (VAPHCS - Electrical Drawings.pdf p6–p10) contain any information relevant to the Ceramic/Tile trade scope. These are electrical demolition and power plans (ED-100, ED-101, EP-200, EP-201, EP-202).",
+      "Ceramic/Tile takeoff quantities would be found in Architectural Drawings (finish plans, room finish schedules, detail sheets) — not in the electrical drawing set. The architectural drawing file (VAPHCS - Architectural Drawings.pdf) was not included in this vision batch.",
+      "No tile quantities, floor finish schedules, wall tile callouts, or ceramic material references were visible in any of the provided images.",
+      "Estimator should review the Architectural Drawings batch(es) for finish schedules, floor plan finish callouts, and tile detail sheets to perform the ceramic/tile takeoff.",
+      "None of the five pages in this batch (VAPHCS - Electrical Drawings p11-p13; VAPHCS - Fire Alarm Drawings p1-p2) contain any information relevant to the Ceramic Tile trade scope. All pages are electrical lighting plans, signal plans, electrical details, fire alarm plans, and fire suppression plans.",
+      "No finish schedules, tile specifications, room finish tags, or ceramic/tile material callouts are visible in any of the provided images.",
+      "Ceramic tile takeoff should be performed against architectural drawing pages and specification sections (likely Division 09 - Finishes) which are not included in this vision batch.",
+      "Vision batch is labeled '4 of 12' — ceramic tile data is expected to appear in other batches covering architectural drawings.",
+      "All five pages in this vision batch (VAPHCS - Mechanical Drawings.pdf p1–p5, sheets M-001 to M-103) are mechanical drawings containing HVAC zoning, air balance, and equipment information only. There is zero content relevant to the Ceramic/Tile trade scope.",
+      "Ceramic tile takeoff items would be expected on Architectural finish plans, room finish schedules, or interior elevation sheets — none of which are included in this batch. Those items should appear in VAPHCS - Architectural Drawings.pdf.",
+      "No quantities, dimensions, or material callouts for ceramic or tile work are visible in any of the provided images; therefore no line items can be extracted for this trade from this batch.",
+      "Requestor should ensure the Architectural Drawings batch (and specification section for tile, likely MasterFormat 09 30 00) is reviewed in the appropriate vision batch for tile takeoff data.",
+      "None of the five pages shown in this batch (MD-101, MD-102, MH-101, MH-102, MH-103) contain any information relevant to the Ceramic/Tile trade scope. All pages are mechanical HVAC drawings.",
+      "Ceramic and tile takeoff items would typically be found in Architectural Drawings (floor/wall finish plans, room finish schedules, tile details) — those pages are not included in this batch (Vision batch 6 of 12).",
+      "Source files listed include 'VAPHCS - Architectural Drawings.pdf' which is the expected location for ceramic/tile scope; that file's relevant pages were not presented in this batch.",
+      "No tile schedules, finish legends, or ceramic material callouts were visible in any of the mechanical drawing images provided.",
+      "None of the five pages provided (MH-201, M-501, M-601, M-602, M-701) contain any information relevant to the Ceramic Tile trade scope. These are mechanical drawings (piping plans, HVAC details, equipment schedules, and control diagrams).",
+      "Ceramic tile takeoff items would typically be found on Architectural finish plans, room finish schedules, and detail sheets — none of which are included in this batch (pages shown are from VAPHCS - Mechanical Drawings.pdf).",
+      "Estimator should reference the Architectural Drawings (VAPHCS - Architectural Drawings.pdf) for room finish schedules, floor tile areas, wall tile areas, and related ceramic tile scope.",
+      "No tile quantities, finish notes, room finish legends, or ceramic material callouts were visible in any of the provided images.",
+      "Source files listed include VAPHCS - Architectural Drawings.pdf which likely contains the relevant ceramic tile information but was not included in this vision batch (batch 7 of 12).",
+      "None of the five pages shown are relevant to the Ceramic Tile trade scope. All pages are plumbing drawings (legend, general notes, and demolition plans).",
+      "No tile quantities, finish schedules, floor/wall tile callouts, or ceramic material references are visible in any of the provided images.",
+      "Ceramic tile takeoff information would typically be found in Architectural Drawings (finish schedules, floor plan finish callouts, detail sheets) — those pages are not included in this batch.",
+      "This is batch 8 of 12; relevant architectural finish data may appear in other batches. Zero line items are reported for this batch.",
+      "The plumbing demolition plans (PD-101, PD-102, PD-103) reference existing storm drain, waste, vent, and water piping for demolition — no tile scope is derivable from these.",
+      "Source files listed include VAPHCS - Architectural Drawings.pdf which would likely contain tile finish schedules, but those pages are not shown in this batch.",
+      "CRITICAL SCOPE MISMATCH: The five drawing pages provided (PD-104, PD-105, PL-201, PL-202, PL-203) are all Plumbing drawings (demolition and renovation plans for 3rd and 4th floor plumbing/mechanical systems). They contain zero information relevant to Ceramic Tile trade scope.",
+      "No tile schedules, tile material callouts, tile dimensions, room finish schedules, or ceramic/tile-related notes appear anywhere on these plumbing drawings.",
+      "Ceramic tile takeoff quantities cannot be extracted from plumbing plan sheets. The correct source documents for tile takeoff would be Architectural Finish Plans and Room Finish Schedules from 'VAPHCS - Architectural Drawings.pdf', which are not shown in this batch (batch 9 of 12).",
+      "Pages shown are: VAPHCS - Plumbing Drawings.pdf pages 6-10 only. Architectural drawings with finish schedules must be reviewed in other batches to perform a ceramic tile takeoff.",
+      "All line items are returned empty as no ceramic tile data is present in the provided images.",
+      "None of the five pages in this batch (PL-204, P-501, S-001, S-002, SD-101) contain ceramic or tile trade content. Zero line items extracted.",
+      "Ceramic/tile scope information is expected to reside in VAPHCS - Architectural Drawings.pdf and VAPHCS Specs 100Pct BID Set REV 3.pdf — those pages are not included in this vision batch (batch 10 of 12).",
+      "Floor cleanout detail on P-501 references 'Finished Concrete Areas - Round Scoriated Top' and 'Tiled Areas Square Recessed Top' for cleanout covers, suggesting tiled floor areas exist, but no quantities or room identifications are visible on these pages.",
+      "The Storm Pipe Sizing Chart on P-501 references a new area of 3,736 SF and total area of 7,950 SF, which may overlap with tiled floor areas, but this cannot be confirmed without architectural finish plans.",
+      "Recommend reviewing architectural floor plan and finish schedule sheets for ceramic/tile quantities.",
+      "No ceramic or tile items are visible or referenced anywhere on the structural drawing pages provided (S-101, S-102, S-501, S-502, S-503). These sheets cover structural framing plans, structural demolition details, and typical structural connection details only.",
+      "Ceramic/tile takeoff quantities would be found on architectural finish plans, interior elevation sheets, finish schedules, and specification Section 09 30 00 (Tiling) — none of which are included in this vision batch.",
+      "Batch 11 of 12 covers only structural drawings pages; ceramic tile scope cannot be quantified from these sheets.",
+      "Reviewer should check architectural drawing sheets (finish plans, room finish schedules) and specification sections for tile work in other batches of this project.",
+      "Sheet S-541 is a structural drawing focused entirely on cold-formed steel framing performance specifications, connection details (slip connections, fixed connections, fastener requirements, punchout reinforcing, framing to structure), and a typical new wall section. It contains zero information relevant to the Ceramic/Tile trade scope.",
+      "No tile quantities, floor/wall finish schedules, room finish legends, or ceramic tile callouts are visible on this page.",
+      "To perform a ceramic tile takeoff, architectural finish plan drawings, room finish schedules, and tile specification sections (typically Division 09 30 00) from the VAPHCS architectural drawing set and specifications should be reviewed — those pages were not included in this batch submission.",
+      "Vision batch is listed as '12 of 12', suggesting this is the final batch; if ceramic tile takeoff items were expected, they may have been present on earlier pages not shown here."
+    ]
+  },
+  "line_items": [
+    {
+      "description": "Porcelain Wall Tile PT-02 (Daltile Color Wheel Classic Color, Matte Arctic White 0790, 6x6) - Staff Toilet Room 3C-170, wall finish all four sides",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.3,
+      "source_reference": "AE-800 Finish Schedules / Finish Schedule (Renovation) - Room 3C-170; PT-02 specified on all four walls and wainscot. Room area = 56 SF; wall SF not calculable without room dimensions."
+    },
+    {
+      "description": "Porcelain Wall Tile PT-03 (Daltile Color Wheel Classic Color, Matte Arctic White 0790, 4.25x4.25) - Entry 3C-175B accent wall",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.3,
+      "source_reference": "AE-800 Finish Schedules / Finish Schedule (Renovation) - Room 3C-175B (Entry, 32 SF); PT-03 noted on plan. Exact wall area not calculable without room dimensions."
+    },
+    {
+      "description": "Porcelain Tile Floor PT-01 (Daltile Volume 1.0, Glazed Porcelain w/ Stepwise Technology, VL74, 6x6) - Staff Toilet Room 3C-170 floor",
+      "quantity": 56.0,
+      "unit": "SF",
+      "confidence": 0.7,
+      "source_reference": "AE-800 Finish Schedules / Finish Schedule (Renovation) - Room 3C-170 floor finish = PT-01; room area listed as 56 SF."
+    },
+    {
+      "description": "Quarry Tile Floor QT-01 (Daltile Quarry Tile Paver, Gray OQ-92, 6x6 w/ cove base) - Housekeeping Room 3C-171 floor",
+      "quantity": 47.0,
+      "unit": "SF",
+      "confidence": 0.75,
+      "source_reference": "AE-800 Finish Schedules / Finish Schedule (Renovation) - Room 3C-171 (Hskpg.) floor finish = QT-01; room area listed as 47 SF."
+    },
+    {
+      "description": "Quarry Tile Base QT-01 (Daltile Quarry Tile, cove base) - Housekeeping Room 3C-171 base finish all walls",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.3,
+      "source_reference": "AE-800 Finish Schedules / Finish Schedule (Renovation) - Room 3C-171 base finish = QT-01; room perimeter not calculable without dimensions."
+    },
+    {
+      "description": "Porcelain Wall Tile PT-02 (Daltile Color Wheel Classic Color, Matte Arctic White 0790, 6x6) - Alcove 3C-169 wainscot (as wall protection / wainscot noted per plan)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.25,
+      "source_reference": "AE-800 Finish Schedules / Finish Schedule (Renovation) - Room 3C-169 (Alcove, 40 SF); PT-02 shown on plan near Bay 15. Exact scope unclear; confidence low."
+    },
+    {
+      "description": "Porcelain Wall Tile PT-03 (Daltile Color Wheel Classic Color, Matte Arctic White 0790, 4.25x4.25) - Hallway 3C-169A and adjacent areas per plan notation",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.25,
+      "source_reference": "AE-800 Finish Schedules / 3rd Floor Department Finish Plan - PT-03 keynote shown near Hallway 3C-169A (73 SF) and Bay 15 area. Extent not fully dimensioned."
+    },
+    {
+      "description": "Ceramic/Porcelain Tile - Section 09 30 13 specification scope (all tile work per spec)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Table of Contents Section 00 01 10 - Division 09 Finishes, Section 09 30 13 Ceramic/Porcelain Tiling, dated 07-25."
+    },
+    {
+      "description": "Cementitious Backer Units (tile backer board) at toilet/shower room walls with tile finishes",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "AE-900, Page 25/46, Wallboard Schedule Note 06c: 'TILE FINISHES: CEMENTITIOUS BACKER UNITS' in toilet/shower rooms"
+    },
+    {
+      "description": "Ceramic tile wall finish at toilet/shower rooms (per finish schedule reference)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "AE-900, Page 25/46, Wallboard Schedule Note 06c references tile finishes in toilet/shower rooms; finish schedule not included in this chunk"
+    },
+    {
+      "description": "Ceramic veneer wall panel (exterior parapet detail)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "AE-907, Page 26/46, Parapet Detail (Ceramic Wall Panel), Detail 17 at 3\"=1'-0\""
+    },
+    {
+      "description": "Ceramic/Porcelain Tile - Floor and Wall (Specification Section 09 30 13 referenced; quantities not yet detailed in this document chunk)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "VAPHCS Specs 100Pct BID Set REV 3.pdf, Page 3/1544, Table of Contents - Division 09, Section 09 30 13 Ceramic/Porcelain Tiling"
+    },
+    {
+      "description": "Ceramic/Porcelain Tile - Samples submittal (Section 09 30 13)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Submittal Register 09 30 13-01, Page 70/1544"
+    },
+    {
+      "description": "Ceramic/Porcelain Tile - Product Data submittal (Section 09 30 13)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Submittal Register 09 30 13-02, Page 70/1544"
+    },
+    {
+      "description": "Ceramic/Porcelain Tile - Certification submittal (Section 09 30 13)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Submittal Register 09 30 13-03, Page 70/1544"
+    },
+    {
+      "description": "Ceramic/Porcelain Tile - Installer Qualifications submittal (Section 09 30 13)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Submittal Register 09 30 13-04, Page 70/1544"
+    },
+    {
+      "description": "Subsurface Preparation for Floor Finishes - related to tile substrate preparation (Section 09 05 16)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Submittal Register 09 05 16, Page 70/1544"
+    },
+    {
+      "description": "Interior sealant at joints between bathtubs and ceramic tile; joints between shower receptors and ceramic tile; joints formed where nonplanar tile surfaces meet",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.1,
+      "source_reference": "Section 07 92 00 Joint Sealants, Part 2, 2.1.C.4.g, Page 427/1544"
+    },
+    {
+      "description": "Interior sealant at joints formed between tile floors and tile base cove; joints between tile and dissimilar materials; joints occurring where substrates change",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.1,
+      "source_reference": "Section 07 92 00 Joint Sealants, Part 2, 2.1.C.4.h, Page 427/1544"
+    },
+    {
+      "description": "Floor joint sealant at control and expansion joints in ceramic tile floors",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.1,
+      "source_reference": "Section 07 92 00 Joint Sealants, Part 2, 2.1.B.2.b, Page 426/1544"
+    },
+    {
+      "description": "Interior sealant behind escutcheon plates at valve pipe penetrations and showerheads in showers (tile scope interface)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Section 07 92 00 Joint Sealants, Part 2, 2.1.C.4.i, Page 427/1544"
+    },
+    {
+      "description": "Ceramic/Porcelain Tile - Interior Floor Tile (Porcelain Paver Tile, nominal 8mm / 5/16 inch thick, dust pressed, cushion edges, matte finish with raised ridges, slip resistant, DCOF ≥ 0.42)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Section 09 30 13 Part 2.1E, Page 547/1544 - quantity not provided in this chunk"
+    },
+    {
+      "description": "Ceramic/Porcelain Tile - Unglazed Ceramic Mosaic Floor/Wall Tile (nominal 6mm / 1/4 inch thick, cushion edges, Class IV or V abrasion resistance per ASTM C1027)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Section 09 30 13 Part 2.1B, Page 547/1544 - quantity not provided in this chunk"
+    },
+    {
+      "description": "Ceramic/Porcelain Tile - Unglazed Quarry Tile (nominal 13mm / 1/2 inch thick, square edges)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Section 09 30 13 Part 2.1C, Page 547/1544 - quantity not provided in this chunk"
+    },
+    {
+      "description": "Ceramic/Porcelain Tile - Glazed Wall Tile (cushion edges, glazed finish)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Section 09 30 13 Part 2.1D, Page 547/1544 - quantity not provided in this chunk"
+    },
+    {
+      "description": "Ceramic Tile Trim Shapes - Bullnose Cap and Cove Base (various sizes to match adjoining tile, internal and external corners)",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.1,
+      "source_reference": "Section 09 30 13 Part 2.1F, Pages 547-548/1544 - quantity not provided in this chunk"
+    },
+    {
+      "description": "Cementitious Backer Units (CBU) - ASTM C1325 Type A, for showers and wet areas",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Section 09 30 13 Part 2.2A, Page 548/1544 - quantity not provided in this chunk"
+    },
+    {
+      "description": "Reinforcing Tape for Cementitious Backer Unit Joints - Vinyl coated woven glass fiber mesh tape, 50mm (2 inch) wide",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.1,
+      "source_reference": "Section 09 30 13 Part 2.3A, Page 548/1544 - quantity not provided in this chunk"
+    },
+    {
+      "description": "Screws for Cementitious Backer Units - corrosion resistant, min 11mm (7/16 inch) diameter head with galvanized steel washers, ASTM C954/C1002",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Section 09 30 13 Part 2.4A-B, Page 549/1544 - quantity not provided in this chunk"
+    },
+    {
+      "description": "Setting Material - Latex-Portland Cement Mortar (ANSI A118.4), prepackaged dry-mortar mix with EVA additive, for floor and wall tile",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Section 09 30 13 Part 2.5C, Page 549/1544 - quantity not provided in this chunk"
+    },
+    {
+      "description": "Setting Material - Dry-Set Portland Cement Mortar (ANSI A118.1), non-sagging for wall applications",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Section 09 30 13 Part 2.5D, Page 549/1544 - quantity not provided in this chunk"
+    },
+    {
+      "description": "Setting Material - Chemical-Resistant Epoxy Resin Bond Coat (ANSI A118.3)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Section 09 30 13 Part 2.5F.1, Page 549/1544 - quantity not provided in this chunk"
+    },
+    {
+      "description": "Elastomeric Waterproofing Membrane and Bond Coat - One component polyurethane liquid applied, ANSI A118.10, for wet areas below tile (Shore A 40-60, elongation 300-600%, no VOC)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Section 09 30 13 Part 2.5G, Pages 549-550/1544 - quantity not provided in this chunk"
+    },
+    {
+      "description": "Waterproofing Isolation Membrane (Sheet System) - Chlorinated Polyethylene (CPE/CM) composite sheet, ASTM D5109 Type II Grade I, non-woven polyester fiber reinforced both sides, for wet area isolation and waterproofing below tile",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Section 09 30 13 Part 2.5H, Page 550/1544 - quantity not provided in this chunk"
+    },
+    {
+      "description": "Marble Thresholds - Interior (referenced in section description, type and locations not detailed in this chunk)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Section 09 30 13 Part 1.1A, Page 542/1544 - quantity and details not provided in this chunk"
+    },
+    {
+      "description": "Marble Window Stools (referenced in section description, type and locations not detailed in this chunk)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Section 09 30 13 Part 1.1A, Page 542/1544 - quantity and details not provided in this chunk"
+    },
+    {
+      "description": "Terrazzo Divider Strips (referenced in section description, type and locations not detailed in this chunk)",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.1,
+      "source_reference": "Section 09 30 13 Part 1.1A, Page 542/1544 - quantity and details not provided in this chunk"
+    },
+    {
+      "description": "Crack Isolation Membrane for Thin-Set Ceramic Tile - ANSI A118.12 / TCNA A108.17 (referenced in submittals and publications)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Section 09 30 13 Part 1.3C.13 and Part 1.7B, Pages 542-545/1544 - quantity not provided in this chunk"
+    },
+    {
+      "description": "Organic Adhesive for Ceramic Tile Installation - ANSI A136.1 Type 1",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Section 09 30 13 Part 2.5E, Page 549/1544 - quantity not provided in this chunk"
+    },
+    {
+      "description": "Porcelain Tile - Corridor/Kitchen/Storage Floor (Class V abrasion, 12000 revolutions per ASTM C1027, slip resistant DCOF ≥ 0.42)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Section 09 30 13 Part 2.1A.2.b, Page 546/1544 - quantity not provided in this chunk; location type noted only"
+    },
+    {
+      "description": "Porcelain/Ceramic Tile - Remaining Areas Floor (Class IV abrasion, 6000 revolutions per ASTM C1027, slip resistant DCOF ≥ 0.42)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Section 09 30 13 Part 2.1A.2.c, Page 546/1544 - quantity not provided in this chunk"
+    },
+    {
+      "description": "Subsurface Preparation for Tile Areas - Cementitious Self-Leveling Underlayment (high-early strength grout, min 2200 psi @ 24hr, 1 inch lifts)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Section 09 05 16 Part 2.2J / Grout Resurfacing Base, Pages 519-520/1544 - applicable to tile substrate preparation; quantity not provided in this chunk"
+    },
+    {
+      "description": "Tile Installer Labor - Interior ceramic/porcelain tile installation (floor and wall), company with minimum 3 years experience required",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Section 09 30 13 Part 1.5A, Page 543/1544 - quantity not provided in this chunk"
+    },
+    {
+      "description": "Ceramic/Porcelain Floor Tile – general field tile installation (thin-set or mortar bed, all floor areas)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Spec Section 09 30 13, Pages 551-564; quantity not provided in this chunk – refer to architectural finish schedule and floor plans"
+    },
+    {
+      "description": "Ceramic/Porcelain Wall Tile – general field tile installation (walls/partitions from floor to ceiling or wainscot height)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Spec Section 09 30 13 §3.7.D.9, Page 559; quantity not provided in this chunk – refer to architectural finish schedule and wall elevations"
+    },
+    {
+      "description": "Quarry Tile Floor – chemical-resistant bond coat application (kitchen/wet areas)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Spec Section 09 30 13 §3.7.C.2, Page 558; quantity not provided – refer to finish schedule"
+    },
+    {
+      "description": "Ceramic Mosaic Floor Tile – installed over mortar bed in depressed slab areas",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Spec Section 09 30 13 §3.7.C.1, Page 558; quantity not provided – refer to finish schedule and floor plans"
+    },
+    {
+      "description": "Porcelain Paver Tile – floor installation with latex portland cement bonding mortar",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Spec Section 09 30 13 §3.9, Page 561; quantity not provided – refer to finish schedule"
+    },
+    {
+      "description": "Tile Base – ceramic/porcelain cove base at floor-wall intersections",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.1,
+      "source_reference": "Spec Section 09 30 13 §3.7.D.9 and general base references; quantity not provided – refer to finish schedule and room layouts"
+    },
+    {
+      "description": "Marble Window Stools – Group A or B, polished finish, size per construction documents",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Spec Section 09 30 13 §2.8, Page 552; quantity/size not provided in this chunk – refer to architectural drawings for window count"
+    },
+    {
+      "description": "Portland Cement Mortar Bed for Floors – 32 mm (1-1/2 inch) minimum thickness, including mortar fill in depressed slabs",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Spec Section 09 30 13 §3.7.B, Page 558; quantity not provided – refer to floor plans for depressed slab areas"
+    },
+    {
+      "description": "Welded Wire Fabric Reinforcing for Floor Mortar Bed – ASTM A1064, MW3xMW3 (2x2-W0.5xW0.5)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Spec Section 09 30 13 §2.12, Page 552; quantity not provided – same area as mortar bed floors"
+    },
+    {
+      "description": "Elastomeric Waterproofing Membrane for Tile Floors – two-coat system, 1.3 to 1.9 mm total (50-75 mils), ANSI A108.10",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Spec Section 09 30 13 §3.13.B, Page 562; quantity not provided – refer to floor plans for membrane-scheduled areas"
+    },
+    {
+      "description": "Cementitious Backer Units (CBU) – installed on wall framing in wet areas prior to tile",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Spec Section 09 30 13 §3.4, Page 556; quantity not provided – refer to wet area wall layouts"
+    },
+    {
+      "description": "Patching and Leveling Compound – portland cement base, polymer-modified, self-leveling, for floor substrate prep",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Spec Section 09 30 13 §2.7 and §3.3.B, Pages 551-554; quantity not determined without floor plans"
+    },
+    {
+      "description": "Polyethylene Sheet Cleavage Membrane – 6 mil, ASTM D4397, in depressed slab where waterproof membrane not scheduled",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Spec Section 09 30 13 §2.13 and §3.3.E, Page 554; quantity not provided – refer to floor plans"
+    },
+    {
+      "description": "Metal Divider Strips – terrazzo type, heavy top, 3/16 inch wide top x 1-1/2 inch leg, stainless steel or brass, at tile-to-tile and tile-to-other-floor transitions",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.1,
+      "source_reference": "Spec Section 09 30 13 §2.9 and §3.6, Pages 552 and 557; quantity not provided – refer to floor plans for transition locations"
+    },
+    {
+      "description": "High Performance Tile Grout (ANSI A118.7) – for glazed wall tile, mosaic tile, paver tile",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Spec Section 09 30 13 §2.6.D and §3.14.A.1, Pages 551 and 562; quantity not provided – follows tile area quantities"
+    },
+    {
+      "description": "Water-Cleanable Epoxy Grout (ANSI A118.3) – for quarry tile in refrigerated rooms and kitchen areas",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Spec Section 09 30 13 §2.6.E and §3.14.A.2.a, Pages 551 and 562; quantity not provided – refer to finish schedule for kitchen/refrigerated room areas"
+    },
+    {
+      "description": "Latex-Portland Cement Mortar Setting Material – for wall tile over concrete, masonry, and backer board",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Spec Section 09 30 13 §3.7.C.5-6, Page 558; quantity follows wall tile areas"
+    },
+    {
+      "description": "Metal Lath – applied to framing for wall tile mortar bed in wet areas",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Spec Section 09 30 13 §3.3.F.4, Page 555; quantity not provided – refer to wet area wall framing plans"
+    },
+    {
+      "description": "Scratch and Leveling Coat (Portland Cement) – over metal lath, 5/8 to 3/4 inch thick over studs",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Spec Section 09 30 13 §3.3.F.4.c, Page 555; quantity follows metal lath area"
+    },
+    {
+      "description": "Tile Movement/Expansion Joint Sealant Prep – rake out grout full depth at expansion joints, isolation joints, and control joints",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.1,
+      "source_reference": "Spec Section 09 30 13 §3.15, Page 563; quantity not provided – refer to floor and wall plans for joint locations"
+    },
+    {
+      "description": "Mortar Bed Slope to Drain – Portland cement mortar bed sloped at min 1/8 inch per foot in depressed slab shower/wet areas",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Spec Section 09 30 13 §3.3.C and §3.8.C, Pages 554 and 561; number of drain locations not provided – refer to plumbing/floor plans"
+    },
+    {
+      "description": "Fiberglass Mesh Tape with Latex-Portland Cement Mortar – at CBU joints and corners",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.1,
+      "source_reference": "Spec Section 09 30 13 §3.4.G.1, Page 556; quantity follows CBU joint perimeter"
+    },
+    {
+      "description": "Stainless Steel Dowels – for marble window stool anchorage, minimum 2 per stool",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Spec Section 09 30 13 §3.5, Page 557; quantity depends on number of window stools – refer to architectural drawings"
+    },
+    {
+      "description": "Ceramic/Porcelain Tile - Toilet and Bath Accessories backing/substrate reference (Section 09 30 13 referenced in Section 10 28 00 for ceramic toilet and bath accessories)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Section 10 28 00, Part 1.2 Related Work, Page 653/1544 - references Section 09 30 13 CERAMIC/PORCELAIN TILING for ceramic toilet and bath accessories; no quantities provided in this chunk"
+    },
+    {
+      "description": "Ceramic tile wainscot - mirror filler at walls having ceramic tile wainscots not flush with wall above (fillers behind mirrors)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Section 10 28 00, Part 2.10 Metal Framed Mirrors, Item C.3.a, Page 658/1544 - references ceramic tile wainscots as existing condition requiring mirror fillers; no tile quantities stated"
+    }
+  ],
+  "evaluation_when_gold_available": {
+    "matched_items": 5,
+    "missing_items": [
+      {
+        "description": "Management & Supervision (Weeks)",
+        "quantity": 1.0,
+        "unit": "EA"
+      },
+      {
+        "description": "Documentation & Shop Drawings",
+        "quantity": 1.0,
+        "unit": "LS"
+      },
+      {
+        "description": "Flooring",
+        "quantity": null,
+        "unit": ""
+      },
+      {
+        "description": "Vinyl to Quarry Tile Transition",
+        "quantity": 4.0,
+        "unit": "FT"
+      },
+      {
+        "description": "Vinyl to Porcelain Transition",
+        "quantity": 4.0,
+        "unit": "FT"
+      }
+    ],
+    "extra_items": [
+      {
+        "description": "Porcelain Wall Tile PT-03 (Daltile Color Wheel Classic Color, Matte Arctic White 0790, 4.25x4.25) - Entry 3C-175B accent wall",
+        "quantity": null,
+        "unit": "SF"
+      },
+      {
+        "description": "Quarry Tile Base QT-01 (Daltile Quarry Tile, cove base) - Housekeeping Room 3C-171 base finish all walls",
+        "quantity": null,
+        "unit": "LF"
+      },
+      {
+        "description": "Porcelain Wall Tile PT-02 (Daltile Color Wheel Classic Color, Matte Arctic White 0790, 6x6) - Alcove 3C-169 wainscot (as wall protection / wainscot noted per plan)",
+        "quantity": null,
+        "unit": "SF"
+      },
+      {
+        "description": "Porcelain Wall Tile PT-03 (Daltile Color Wheel Classic Color, Matte Arctic White 0790, 4.25x4.25) - Hallway 3C-169A and adjacent areas per plan notation",
+        "quantity": null,
+        "unit": "SF"
+      },
+      {
+        "description": "Ceramic/Porcelain Tile - Section 09 30 13 specification scope (all tile work per spec)",
+        "quantity": null,
+        "unit": "SF"
+      },
+      {
+        "description": "Cementitious Backer Units (tile backer board) at toilet/shower room walls with tile finishes",
+        "quantity": null,
+        "unit": "SF"
+      },
+      {
+        "description": "Ceramic tile wall finish at toilet/shower rooms (per finish schedule reference)",
+        "quantity": null,
+        "unit": "SF"
+      },
+      {
+        "description": "Ceramic veneer wall panel (exterior parapet detail)",
+        "quantity": null,
+        "unit": "SF"
+      },
+      {
+        "description": "Ceramic/Porcelain Tile - Floor and Wall (Specification Section 09 30 13 referenced; quantities not yet detailed in this document chunk)",
+        "quantity": null,
+        "unit": "SF"
+      },
+      {
+        "description": "Ceramic/Porcelain Tile - Samples submittal (Section 09 30 13)",
+        "quantity": null,
+        "unit": "EA"
+      },
+      {
+        "description": "Ceramic/Porcelain Tile - Product Data submittal (Section 09 30 13)",
+        "quantity": null,
+        "unit": "EA"
+      },
+      {
+        "description": "Ceramic/Porcelain Tile - Certification submittal (Section 09 30 13)",
+        "quantity": null,
+        "unit": "EA"
+      },
+      {
+        "description": "Ceramic/Porcelain Tile - Installer Qualifications submittal (Section 09 30 13)",
+        "quantity": null,
+        "unit": "EA"
+      },
+      {
+        "description": "Subsurface Preparation for Floor Finishes - related to tile substrate preparation (Section 09 05 16)",
+        "quantity": null,
+        "unit": "SF"
+      },
+      {
+        "description": "Interior sealant at joints between bathtubs and ceramic tile; joints between shower receptors and ceramic tile; joints formed where nonplanar tile surfaces meet",
+        "quantity": null,
+        "unit": "LF"
+      },
+      {
+        "description": "Interior sealant at joints formed between tile floors and tile base cove; joints between tile and dissimilar materials; joints occurring where substrates change",
+        "quantity": null,
+        "unit": "LF"
+      },
+      {
+        "description": "Floor joint sealant at control and expansion joints in ceramic tile floors",
+        "quantity": null,
+        "unit": "LF"
+      },
+      {
+        "description": "Interior sealant behind escutcheon plates at valve pipe penetrations and showerheads in showers (tile scope interface)",
+        "quantity": null,
+        "unit": "EA"
+      },
+      {
+        "description": "Ceramic/Porcelain Tile - Interior Floor Tile (Porcelain Paver Tile, nominal 8mm / 5/16 inch thick, dust pressed, cushion edges, matte finish with raised ridges, slip resistant, DCOF ≥ 0.42)",
+        "quantity": null,
+        "unit": "SF"
+      },
+      {
+        "description": "Ceramic/Porcelain Tile - Unglazed Ceramic Mosaic Floor/Wall Tile (nominal 6mm / 1/4 inch thick, cushion edges, Class IV or V abrasion resistance per ASTM C1027)",
+        "quantity": null,
+        "unit": "SF"
+      },
+      {
+        "description": "Ceramic/Porcelain Tile - Unglazed Quarry Tile (nominal 13mm / 1/2 inch thick, square edges)",
+        "quantity": null,
+        "unit": "SF"
+      },
+      {
+        "description": "Ceramic/Porcelain Tile - Glazed Wall Tile (cushion edges, glazed finish)",
+        "quantity": null,
+        "unit": "SF"
+      },
+      {
+        "description": "Ceramic Tile Trim Shapes - Bullnose Cap and Cove Base (various sizes to match adjoining tile, internal and external corners)",
+        "quantity": null,
+        "unit": "LF"
+      },
+      {
+        "description": "Cementitious Backer Units (CBU) - ASTM C1325 Type A, for showers and wet areas",
+        "quantity": null,
+        "unit": "SF"
+      },
+      {
+        "description": "Reinforcing Tape for Cementitious Backer Unit Joints - Vinyl coated woven glass fiber mesh tape, 50mm (2 inch) wide",
+        "quantity": null,
+        "unit": "LF"
+      },
+      {
+        "description": "Screws for Cementitious Backer Units - corrosion resistant, min 11mm (7/16 inch) diameter head with galvanized steel washers, ASTM C954/C1002",
+        "quantity": null,
+        "unit": "EA"
+      },
+      {
+        "description": "Setting Material - Dry-Set Portland Cement Mortar (ANSI A118.1), non-sagging for wall applications",
+        "quantity": null,
+        "unit": "SF"
+      },
+      {
+        "description": "Setting Material - Chemical-Resistant Epoxy Resin Bond Coat (ANSI A118.3)",
+        "quantity": null,
+        "unit": "SF"
+      },
+      {
+        "description": "Elastomeric Waterproofing Membrane and Bond Coat - One component polyurethane liquid applied, ANSI A118.10, for wet areas below tile (Shore A 40-60, elongation 300-600%, no VOC)",
+        "quantity": null,
+        "unit": "SF"
+      },
+      {
+        "description": "Waterproofing Isolation Membrane (Sheet System) - Chlorinated Polyethylene (CPE/CM) composite sheet, ASTM D5109 Type II Grade I, non-woven polyester fiber reinforced both sides, for wet area isolation and waterproofing below tile",
+        "quantity": null,
+        "unit": "SF"
+      },
+      {
+        "description": "Marble Thresholds - Interior (referenced in section description, type and locations not detailed in this chunk)",
+        "quantity": null,
+        "unit": "EA"
+      },
+      {
+        "description": "Marble Window Stools (referenced in section description, type and locations not detailed in this chunk)",
+        "quantity": null,
+        "unit": "EA"
+      },
+      {
+        "description": "Terrazzo Divider Strips (referenced in section description, type and locations not detailed in this chunk)",
+        "quantity": null,
+        "unit": "LF"
+      },
+      {
+        "description": "Crack Isolation Membrane for Thin-Set Ceramic Tile - ANSI A118.12 / TCNA A108.17 (referenced in submittals and publications)",
+        "quantity": null,
+        "unit": "SF"
+      },
+      {
+        "description": "Organic Adhesive for Ceramic Tile Installation - ANSI A136.1 Type 1",
+        "quantity": null,
+        "unit": "SF"
+      },
+      {
+        "description": "Porcelain Tile - Corridor/Kitchen/Storage Floor (Class V abrasion, 12000 revolutions per ASTM C1027, slip resistant DCOF ≥ 0.42)",
+        "quantity": null,
+        "unit": "SF"
+      },
+      {
+        "description": "Porcelain/Ceramic Tile - Remaining Areas Floor (Class IV abrasion, 6000 revolutions per ASTM C1027, slip resistant DCOF ≥ 0.42)",
+        "quantity": null,
+        "unit": "SF"
+      },
+      {
+        "description": "Subsurface Preparation for Tile Areas - Cementitious Self-Leveling Underlayment (high-early strength grout, min 2200 psi @ 24hr, 1 inch lifts)",
+        "quantity": null,
+        "unit": "SF"
+      },
+      {
+        "description": "Tile Installer Labor - Interior ceramic/porcelain tile installation (floor and wall), company with minimum 3 years experience required",
+        "quantity": null,
+        "unit": "SF"
+      },
+      {
+        "description": "Ceramic/Porcelain Floor Tile – general field tile installation (thin-set or mortar bed, all floor areas)",
+        "quantity": null,
+        "unit": "SF"
+      },
+      {
+        "description": "Ceramic/Porcelain Wall Tile – general field tile installation (walls/partitions from floor to ceiling or wainscot height)",
+        "quantity": null,
+        "unit": "SF"
+      },
+      {
+        "description": "Quarry Tile Floor – chemical-resistant bond coat application (kitchen/wet areas)",
+        "quantity": null,
+        "unit": "SF"
+      },
+      {
+        "description": "Ceramic Mosaic Floor Tile – installed over mortar bed in depressed slab areas",
+        "quantity": null,
+        "unit": "SF"
+      },
+      {
+        "description": "Porcelain Paver Tile – floor installation with latex portland cement bonding mortar",
+        "quantity": null,
+        "unit": "SF"
+      },
+      {
+        "description": "Tile Base – ceramic/porcelain cove base at floor-wall intersections",
+        "quantity": null,
+        "unit": "LF"
+      },
+      {
+        "description": "Marble Window Stools – Group A or B, polished finish, size per construction documents",
+        "quantity": null,
+        "unit": "EA"
+      },
+      {
+        "description": "Portland Cement Mortar Bed for Floors – 32 mm (1-1/2 inch) minimum thickness, including mortar fill in depressed slabs",
+        "quantity": null,
+        "unit": "SF"
+      },
+      {
+        "description": "Welded Wire Fabric Reinforcing for Floor Mortar Bed – ASTM A1064, MW3xMW3 (2x2-W0.5xW0.5)",
+        "quantity": null,
+        "unit": "SF"
+      },
+      {
+        "description": "Elastomeric Waterproofing Membrane for Tile Floors – two-coat system, 1.3 to 1.9 mm total (50-75 mils), ANSI A108.10",
+        "quantity": null,
+        "unit": "SF"
+      },
+      {
+        "description": "Cementitious Backer Units (CBU) – installed on wall framing in wet areas prior to tile",
+        "quantity": null,
+        "unit": "SF"
+      },
+      {
+        "description": "Patching and Leveling Compound – portland cement base, polymer-modified, self-leveling, for floor substrate prep",
+        "quantity": null,
+        "unit": "SF"
+      },
+      {
+        "description": "Polyethylene Sheet Cleavage Membrane – 6 mil, ASTM D4397, in depressed slab where waterproof membrane not scheduled",
+        "quantity": null,
+        "unit": "SF"
+      },
+      {
+        "description": "High Performance Tile Grout (ANSI A118.7) – for glazed wall tile, mosaic tile, paver tile",
+        "quantity": null,
+        "unit": "SF"
+      },
+      {
+        "description": "Water-Cleanable Epoxy Grout (ANSI A118.3) – for quarry tile in refrigerated rooms and kitchen areas",
+        "quantity": null,
+        "unit": "SF"
+      },
+      {
+        "description": "Latex-Portland Cement Mortar Setting Material – for wall tile over concrete, masonry, and backer board",
+        "quantity": null,
+        "unit": "SF"
+      },
+      {
+        "description": "Metal Lath – applied to framing for wall tile mortar bed in wet areas",
+        "quantity": null,
+        "unit": "SF"
+      },
+      {
+        "description": "Scratch and Leveling Coat (Portland Cement) – over metal lath, 5/8 to 3/4 inch thick over studs",
+        "quantity": null,
+        "unit": "SF"
+      },
+      {
+        "description": "Tile Movement/Expansion Joint Sealant Prep – rake out grout full depth at expansion joints, isolation joints, and control joints",
+        "quantity": null,
+        "unit": "LF"
+      },
+      {
+        "description": "Mortar Bed Slope to Drain – Portland cement mortar bed sloped at min 1/8 inch per foot in depressed slab shower/wet areas",
+        "quantity": null,
+        "unit": "EA"
+      },
+      {
+        "description": "Fiberglass Mesh Tape with Latex-Portland Cement Mortar – at CBU joints and corners",
+        "quantity": null,
+        "unit": "LF"
+      },
+      {
+        "description": "Stainless Steel Dowels – for marble window stool anchorage, minimum 2 per stool",
+        "quantity": null,
+        "unit": "EA"
+      },
+      {
+        "description": "Ceramic/Porcelain Tile - Toilet and Bath Accessories backing/substrate reference (Section 09 30 13 referenced in Section 10 28 00 for ceramic toilet and bath accessories)",
+        "quantity": null,
+        "unit": "SF"
+      },
+      {
+        "description": "Ceramic tile wainscot - mirror filler at walls having ceramic tile wainscots not flush with wall above (fillers behind mirrors)",
+        "quantity": null,
+        "unit": "SF"
+      }
+    ],
+    "quantity_differences": [
+      {
+        "ai_description": "Porcelain Tile Floor PT-01 (Daltile Volume 1.0, Glazed Porcelain w/ Stepwise Technology, VL74, 6x6) - Staff Toilet Room 3C-170 floor",
+        "gold_description": "PT-01: Porcelain Tile\n-Mfg: Daltile\n-Collection: Volume 1.0\n-Product: Glazed Porcelain w/ Stepwise Technology\n-Color: VL74\n-Size: 6\"x6\"",
+        "ai_qty": 56.0,
+        "gold_qty": 68.0,
+        "unit": "SF",
+        "pct_difference": 17.6
+      },
+      {
+        "ai_description": "Quarry Tile Floor QT-01 (Daltile Quarry Tile Paver, Gray OQ-92, 6x6 w/ cove base) - Housekeeping Room 3C-171 floor",
+        "gold_description": "QT-01: Quarry Tile\n-Mfg: Daltile\n-Collection: Quarry Tile\n-Product: Paver\n-Color: OQ-92\n-Name: Gray\n-Size: 6\"x6\"",
+        "ai_qty": 47.0,
+        "gold_qty": 57.0,
+        "unit": "SF",
+        "pct_difference": 17.5
+      },
+      {
+        "ai_description": "Porcelain Wall Tile PT-02 (Daltile Color Wheel Classic Color, Matte Arctic White 0790, 6x6) - Staff Toilet Room 3C-170, wall finish all four sides",
+        "gold_description": "PT-02: Porcelain Wall Tile (8'-0\" High)\n-Mfg: Daltile\n-Collection: Colored Wheel\n-Product: Classic Color\n-Color: 0790\n-Name: Matte Arctic White\n-Size/Profile: 6\"x6\"\n-Color: VL74\n-Size: 6\"x6\"",
+        "ai_qty": 0,
+        "gold_qty": 33.0,
+        "unit": "FT",
+        "pct_difference": 100.0
+      }
+    ],
+    "overall_notes": "Score: 6.8%. Matched: 5, Missing: 5, Extra: 63, Qty mismatches: 3."
+  }
+}

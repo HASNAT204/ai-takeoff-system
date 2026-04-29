@@ -1,0 +1,2488 @@
+{
+  "project_id": "TAKEOFF-56",
+  "run_id": "2278e9a1-8162-48c3-a93a-e9d8efc9ef3f",
+  "instructions": "Review each line item below. Set action='edit' and change fields to correct them. Set action='delete' to remove an incorrect item. Add new items in the 'additions' list. Leave action='keep' for correct items.",
+  "line_items": [
+    {
+      "line_item_id": 418,
+      "action": "keep",
+      "description": "Sales Floor / Retail Area - Carpentry/Cabinet Work (506 m\u00b2 / ~5,446 SF shop area)",
+      "quantity": 5446.0,
+      "unit": "SF",
+      "confidence": 0.45,
+      "source_reference": "10110807_D_GR_JJ_NY_Staten_Island_PDF_VRS07.pdf, Page 1 - SHOP 506 M2 converted to SF",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 419,
+      "action": "keep",
+      "description": "Side Room / Stock Room Area - Carpentry/Cabinet Work (47 m\u00b2 / ~506 SF)",
+      "quantity": 506.0,
+      "unit": "SF",
+      "confidence": 0.45,
+      "source_reference": "10110807_D_GR_JJ_NY_Staten_Island_PDF_VRS07.pdf, Page 1 - Side room area 47m2",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 420,
+      "action": "keep",
+      "description": "Side Room / Stock Room Area - Carpentry/Cabinet Work (22 m\u00b2 / ~237 SF)",
+      "quantity": 237.0,
+      "unit": "SF",
+      "confidence": 0.45,
+      "source_reference": "10110807_D_GR_JJ_NY_Staten_Island_PDF_VRS07.pdf, Page 1 - Side room area 22m2",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 421,
+      "action": "keep",
+      "description": "Side Room / Stock Room Area - Carpentry/Cabinet Work (17 m\u00b2 / ~183 SF)",
+      "quantity": 183.0,
+      "unit": "SF",
+      "confidence": 0.45,
+      "source_reference": "10110807_D_GR_JJ_NY_Staten_Island_PDF_VRS07.pdf, Page 1 - Side room area 17m2",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 422,
+      "action": "keep",
+      "description": "Handling Room - Carpentry/Cabinet Work (area not stated in m\u00b2, assumed included in stock areas)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "10110807_D_GR_JJ_NY_Staten_Island_PDF_VRS07.pdf, Page 1 - Handling room noted on plan, no area dimension given",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 423,
+      "action": "keep",
+      "description": "Aluminum Bench (Alu Bench 1800L) - Casework/Millwork fixture",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.4,
+      "source_reference": "10110807_D_GR_JJ_NY_Staten_Island_PDF_VRS07.pdf, Page 1 - 'Alu Bench 1800L' noted on floor plan",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 424,
+      "action": "keep",
+      "description": "2CP Counter - Casework/Millwork counter unit",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.45,
+      "source_reference": "10110807_D_GR_JJ_NY_Staten_Island_PDF_VRS07.pdf, Page 1 - '2CP counter' noted on floor plan",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 425,
+      "action": "keep",
+      "description": "Podium / Display Podium (Deco Dog JJ Delivery podium) - Millwork/Casework",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.4,
+      "source_reference": "10110807_D_GR_JJ_NY_Staten_Island_PDF_VRS07.pdf, Page 1 - 'on podium Deco dog JJ Delivery' noted on floor plan",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 426,
+      "action": "keep",
+      "description": "Screen Stand (Screen 65\"-vertical on stand) - Millwork/Casework stand",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.35,
+      "source_reference": "10110807_D_GR_JJ_NY_Staten_Island_PDF_VRS07.pdf, Page 1 - 'Screen 65\"-vertical on stand' noted on floor plan",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 427,
+      "action": "keep",
+      "description": "Window/Storefront Backwall - Carpentry backing/framing (Window type 1H, H=3500mm/~11'-6\", W=4200mm/~13'-9\")",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.35,
+      "source_reference": "10110807_D_GR_JJ_NY_Staten_Island_PDF_VRS07.pdf, Page 1 - Window Registration: Window type 1H, 3500mm x 4200mm",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 428,
+      "action": "keep",
+      "description": "Rolling Grille - Light gauge metal framing post bracing for rolling grille (carpentry rough framing support)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "2025-0673 S-2.10.pdf, Page 1 - 'ROLLING GRILLE, SEE ARCH.' and 'TYPICAL ROLLING GRILLE POST BRACING DETAIL' - quantity not determinable from structural notes alone",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 429,
+      "action": "keep",
+      "description": "Built-Up Box Column (BC-1 type) - Light gauge cold-formed metal framing column, carpentry rough framing",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "2025-0673 S-1.10.pdf & S-2.10.pdf - BC-1 columns noted on storefront framing plan; exact count not readable from text extract",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 430,
+      "action": "keep",
+      "description": "Built-Up Box Beam (BB-1 type) - Light gauge cold-formed metal framing beam, carpentry rough framing",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.2,
+      "source_reference": "2025-0673 S-1.10.pdf - BB-1 beams noted on storefront framing plan; lengths not readable from text extract",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 431,
+      "action": "keep",
+      "description": "Cold-Formed Metal Stud Framing 3-5/8\"x18GA (CSJ type) @ 16\" O.C. - Full height partition walls",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.15,
+      "source_reference": "2025-0673 S-2.10.pdf - '3 5/8\"x18GA. (CSJ TYPE) STUD @ 16\" O.C.' called out in full height partition wall attachment details; wall lengths not determinable from text",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 432,
+      "action": "keep",
+      "description": "Cold-Formed Metal Stud Framing 3-5/8\"x20GA @ 16\" O.C. - Non-structural partition walls",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.15,
+      "source_reference": "2025-0673 S-2.10.pdf - '3 5/8\"x20GA. METAL STUDS @ 16\" O.C. TYP.' in typical box column/beam sections",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 433,
+      "action": "keep",
+      "description": "Continuous Metal Track 3-5/8\"x16GA (top & bottom) - Carpentry/rough framing",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.15,
+      "source_reference": "2025-0673 S-2.10.pdf - 'CONT. 3 5/8\"x16GA METAL TRACK (TYP.) (TOP & BOT.)' in built-up box beam details",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 434,
+      "action": "keep",
+      "description": "18GA Base Track - Cold-formed metal framing base, carpentry rough framing",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.15,
+      "source_reference": "2025-0673 S-2.10.pdf - '18GA BASE TRACK' in typical box column detail",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 435,
+      "action": "keep",
+      "description": "Finish/Cladding on Built-Up Box Columns and Beams - See Architectural drawings (carpentry finish scope)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "2025-0673 S-2.10.pdf - 'FINISH, SEE ARCH.' noted at BC-1 and BC-2 column details; no dimensions provided in structural documents",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 436,
+      "action": "keep",
+      "description": "Telephone System Terminal Backboard - 3/4 inch thick exterior grade plywood, sizes as shown",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "C25490_E-1.pdf, Section 16000 Part 12, B.1 - sizes not dimensioned in available documents",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 437,
+      "action": "keep",
+      "description": "Telephone System Terminal Cabinet - internal plywood backboard, 3/4 inch exterior grade plywood",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "C25490_E-1.pdf, Section 16000 Part 12, B.2 - quantity not shown in available documents",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 438,
+      "action": "keep",
+      "description": "Fire-Retardant Plywood Blocking behind GWB for surface mounted screen - FR plywood blocking",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.3,
+      "source_reference": "C25490_E-4.pdf, Coded Note(s) - field verify exact location and requirements; quantity not specified",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 439,
+      "action": "keep",
+      "description": "Plywood Blocking for AV Rack wall mount (18U rack) - G.C. to provide plywood blocking as required",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.3,
+      "source_reference": "C25490_E-4.pdf, Power & Data Legend, AV Rack Type 18U note",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 440,
+      "action": "keep",
+      "description": "Telephone/Electrical Backboard - painted with two coats fire retarding gray insulating enamel or varnish front and back, straight and smooth surfaces, edges trimmed to finished carpentry standards",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "C25490_E-1.pdf, Section 16000 Part 12, C.2 - quantity and size not specified in available documents",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 441,
+      "action": "keep",
+      "description": "Solid Core Wood Door, Type C - Stockroom Door (003), 3'-0\" x 6'-8\", Painted Gloss 25 finish, with metal frame T31",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.9,
+      "source_reference": "A-110.00 Construction Plan, Door & Frame Schedule, Door No. 003",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 442,
+      "action": "keep",
+      "description": "Metal Door Frame T31, 2\" Wide, Gloss 25 finish - for Stockroom Door 003",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.9,
+      "source_reference": "A-110.00 Construction Plan, Door & Frame Schedule, Door No. 003",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 443,
+      "action": "keep",
+      "description": "Hardware Group #3 - Stockroom Door: Automatic door closer No.52SM Canaropa, 4\"x16\" SS push plate (Richelieu), 12\" C/C pull handle #9030C32D, 12\" SS kick plate (sales floor side), flip-down door holder, 'Staff Only' vinyl sign",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.85,
+      "source_reference": "A-110.00 Construction Plan, Hardware Sets, Door #003 / Hardware Set #3",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 444,
+      "action": "keep",
+      "description": "Roll Down Motorized Security Grill - QMI USA Model TR4 Transparoll, Clear Polycarbonate, Clear Anodized Finish, Surface Mount Guides (Door 004 - Sales Area to Mall)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.8,
+      "source_reference": "A-110.00 Construction Plan, Door & Frame Schedule Door No. 004; Hardware Set #4; refer Sheet A4.10",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 445,
+      "action": "keep",
+      "description": "Sliding Grill (Recessed Track) - TBD Manufacturer/Model, Clear Anodized Finish with Emergency Release Handle, Recessed Track (Door 004 type #4 sliding grill)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.6,
+      "source_reference": "A-110.00 Construction Plan, Door & Frame Schedule, #4 Sliding Grill note",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 446,
+      "action": "keep",
+      "description": "Fitting Room Denim Curtain - Client Supplied, Installed by G.C. (Door 005, qty varies per plan)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.4,
+      "source_reference": "A-110.00 Construction Plan, Door & Frame Schedule, Door No. 005; quantity varies per plan - see A440/A441",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 447,
+      "action": "keep",
+      "description": "Aluminum Profiles (ALU Profiles) at Fitting Room Entrance Portal - installed on face of Glasroc board wall; client-supplied, G.C. installed",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.3,
+      "source_reference": "A-110.00 Construction Plan, Key Note M; quantity not specified in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 448,
+      "action": "keep",
+      "description": "Aluminum Profiles (ALU Profiles) at Storefront Facade - client-supplied, G.C. installed; refer Sheet A4.10",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.3,
+      "source_reference": "A-110.00 Construction Plan, Key Note F; refer Sheet A4.10 for details",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 449,
+      "action": "keep",
+      "description": "Non-Combustible Blocking at Outrigger System (Client Fixture) - G.C. to install per shop drawings",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.3,
+      "source_reference": "A-110.00 Construction Plan, Key Note A; refer to Detail A and shop drawings",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 450,
+      "action": "keep",
+      "description": "Non-Combustible Blocking for In-Wall Fitting Room Hardware and Partitions",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.3,
+      "source_reference": "A-110.00 Construction Plan, Key Note C; refer to Detail on Sheet A-4.20 and shop drawings",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 451,
+      "action": "keep",
+      "description": "Non-Combustible Metal Blocking for Surface-Mounted TV Bracket - G.C. to provide per vendor shop drawing",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.3,
+      "source_reference": "A-110.00 Construction Plan, Key Note H; refer to vendor shop drawing for mounting bracket",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 452,
+      "action": "keep",
+      "description": "Non-Combustible Blocking at Recess Cash Backwrap (Line of Recessed Cash Backwrap)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.3,
+      "source_reference": "A-110.00 Construction Plan, Key Note J; refer Sheet A4.20",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 453,
+      "action": "keep",
+      "description": "Hardware Group #1 - Existing Rear Exit Door (Door 001): Detex ECL-600 Exit Control Lock, Medeco Lock Core change-out, Canaropa Series 50 #53 door closer, Kickplate Yves 8400 10\"H x full door width brushed aluminum (both sides), Threshold medium/heavy duty aluminum full width, Tenant ID signage, Peep Viewer Rockwood 622 5/8\" 180-deg, Door Buzzer Edwards #17886-B with transformer and louvered coverplate",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.85,
+      "source_reference": "A-110.00 Construction Plan, Hardware Sets, Door #001, Hardware Group #1",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 454,
+      "action": "keep",
+      "description": "Hardware Group #2 - Existing Washroom Door (Door 002): Spring hinge Stanley #2060R 4\"x4\" Satin Chrome, Privacy Lockset Schlage S-Series S40-D Saturn Lever Satin Chrome, (3) Door Silencers Baldwin #4036, Kickplate Yves 8400 10\"H x full door width brushed aluminum, Floor Door Stop Ives #436 Aluminum",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.85,
+      "source_reference": "A-110.00 Construction Plan, Hardware Sets, Door #002, Hardware Group #2",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 455,
+      "action": "keep",
+      "description": "Metal Stud Backing Plate 6\" wide x 18 GA - attached to studs with (3) #8 flat head self-drilling screws, for wall-mounted fixtures/cabinets/shelving (typical)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.4,
+      "source_reference": "A-110.00 Construction Plan Key Note Detail / A-031.00 Blocking Detail A; quantity not counted in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 456,
+      "action": "keep",
+      "description": "Construction Barricade with Door - G.C. to coordinate with Mall Operations Manager (temporary during construction)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.7,
+      "source_reference": "A-100.00 Demolition Plan, Sheet notes and Elevation 2 (Barricade Elevation); approx. 7'-0\" H x 29'-6\" W shown",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 457,
+      "action": "keep",
+      "description": "Door in Construction Barricade - temporary, G.C. to coordinate with Mall Operations",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.7,
+      "source_reference": "A-100.00 Demolition Plan, Barricade Elevation 2; door shown within barricade",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 458,
+      "action": "keep",
+      "description": "Fire Retardant Treated Plywood/Dimensional Lumber (FRT) - general blocking and rough carpentry throughout project per General Notes",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.3,
+      "source_reference": "A-010.00 General Construction Notes, Note 15: all plywood/dimensional lumber to be fire retardant treated; quantity not determinable from this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 459,
+      "action": "keep",
+      "description": "Accessible Counter - 36\" W x 36\" H (Client-supplied cash counter, installed by G.C.)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.85,
+      "source_reference": "Sheet A-420.00, Page 19/20 - Cash Counter Area Plan",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 460,
+      "action": "keep",
+      "description": "Cash Backbar/Backwrap Panel - supplied by Client Vendor, installed by G.C.",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.8,
+      "source_reference": "Sheet A-420.00, Page 19/20 - Cash Counter Area Elevation 2 & Details",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 461,
+      "action": "keep",
+      "description": "Wood Cladding - Cash Area Back Wall (hidden nail & glued to GWB, mitre joints at corners)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.35,
+      "source_reference": "Sheet A-420.00, Page 19/20 - Cash Counter Area Elevation 2, Details A, B, C; approximate wall width ~24'-11\" x height ~8'-10\"; exact height not confirmed",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 462,
+      "action": "keep",
+      "description": "Accessory Niche - wood cladding panel in cash area back wall (built into GWB wall)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.75,
+      "source_reference": "Sheet A-420.00, Page 19/20 - Cash Counter Area Plan & Elevation 2, Details A, B, C",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 463,
+      "action": "keep",
+      "description": "Hook Panel - supplied by Client, installed by G.C. (fitting room)",
+      "quantity": 7.0,
+      "unit": "EA",
+      "confidence": 0.7,
+      "source_reference": "Sheet A-440.00, Page 20/20 - Fitting Room Details Elevation 2; 7 hook panels shown in typical fitting room elevation",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 464,
+      "action": "keep",
+      "description": "Wood Bench - supplied by Client, installed by G.C. (fitting room, typical)",
+      "quantity": 7.0,
+      "unit": "EA",
+      "confidence": 0.7,
+      "source_reference": "Sheet A-440.00, Page 20/20 - Fitting Room Details Elevation 2 & 3; 7 benches shown typical",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 465,
+      "action": "keep",
+      "description": "Wall Mounted Mirror - 1/4\" clear mirror with J-channel trim, mirror mastic, FRT plywood backing, in-wall blocking (fitting room)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.4,
+      "source_reference": "Sheet A-441.00, Page 20/20 - Fitting Room Details, Detail C (Wall Mounted Mirror); quantity across all fitting rooms not determined from this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 466,
+      "action": "keep",
+      "description": "In-Wall Blocking (FRT Plywood) for wall-mounted mirrors - 1/4\" THK FRT Plywood backing",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.3,
+      "source_reference": "Sheet A-441.00, Page 20/20 - Detail C; references Sheet A1.10 for blocking locations; quantity not determinable from this chunk alone",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 467,
+      "action": "keep",
+      "description": "Full Width and Height Mirror Applied to Wall (sales floor / fitting room area) - client-provided, installed by G.C.",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.35,
+      "source_reference": "Sheet A-210.00 (Interior Elevations), Page 15/20 - Elevations A, B, D, E, F; multiple full-height mirror locations noted; exact SF not calculable from available data",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 468,
+      "action": "keep",
+      "description": "Wall-Mounted Shelf (hook panel area, stockroom/sales floor)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.55,
+      "source_reference": "Sheet A140.00, Page 14/20 - Life Safety Plan notation: WALL MOUNTED SHELF",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 469,
+      "action": "keep",
+      "description": "In-Wall Blocking - as required to secure outrigger/wall-mounted fixture system (G.C. supplied and installed)",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.3,
+      "source_reference": "Sheet A-210.00 (Interior Elevations), Page 15/20 - multiple elevation notes: 'LINE OF IN WALL BLOCKING AS REQUIRED TO SECURE OUTRIGGER'",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 470,
+      "action": "keep",
+      "description": "F.R. (Fire-Rated) Plywood Substrate behind 16 GA Metal Cladding - storefront bulkhead/posts",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.3,
+      "source_reference": "Sheet A-410.00 & A-411.00, Pages 17-18/20 - Storefront Details; '16 GA. METAL CLADDING APPLIED TO F.R PLYWOOD'; quantity not determinable from available data",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 471,
+      "action": "keep",
+      "description": "Plywood FR Blocking - storefront support posts and bulkhead (concealing base plate, backing for cladding)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.3,
+      "source_reference": "Sheet A-411.00, Page 18/20 - Storefront Details, various details; 'PLYWOOD F.R BLOCKING AS REQUIRED'",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 472,
+      "action": "keep",
+      "description": "Non-Combustible Blocking Strips for surface-mounted accessories/fixtures to wall",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.3,
+      "source_reference": "Sheet A-420.00, Page 19/20 - Cash Counter Area note: 'G.C TO PROVIDE NON-COMBUSTIBLE BLOCKING STRIPS AS REQUIRED TO SECURE FIXTURE TO WALL'",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 473,
+      "action": "keep",
+      "description": "Blocking for illuminated signs / entrance bulkhead (G.C. to provide blocking as required for sign installation)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.25,
+      "source_reference": "Sheet A-410.00 & A-411.00, Pages 17-18/20 - Storefront Elevation & Section notes: 'G.C TO PROVIDE BLOCKING AS REQUIRED'",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 474,
+      "action": "keep",
+      "description": "Access Trap (carpentry) in entrance bulkhead for sign service",
+      "quantity": 2.0,
+      "unit": "EA",
+      "confidence": 0.5,
+      "source_reference": "Sheet A-410.00 & A-411.00, Pages 17-18/20 - 'G.C TO PROVIDE ELECTRICAL CONNECTION FOR EACH LETTER, AS WELL AS ACCESS TRAP ON ENTRANCE BULKHEAD FOR SERVICE'; 2 entrances noted",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 475,
+      "action": "keep",
+      "description": "GWB (Gypsum Wallboard) Panel / Drop GWB Ceiling - carpentry/framing scope (fitting room and sales area)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.25,
+      "source_reference": "Sheet A-210.00, Page 15/20 - Interior Elevations: 'DROP GWB CEILING' noted in multiple elevations; quantity not determinable",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 476,
+      "action": "keep",
+      "description": "Tile Baseboard - fitting rooms (TYP., supplied by Client, installed by G.C.)",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.35,
+      "source_reference": "Sheet A-440.00, Page 20/20 - Fitting Room Elevations 2, 3, 4: 'TYP. TILE BASEBOARD'",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 477,
+      "action": "keep",
+      "description": "Existing shelving - remove (wall panels and shelving demo)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "A1-1.1 Demo Plan Key Notes, Note 10: Remove (E) wall panels and shelving",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 478,
+      "action": "keep",
+      "description": "Existing locker - remove",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "A1-1.1 Demo Plan Key Notes, Note 11: Remove (E) locker",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 479,
+      "action": "keep",
+      "description": "Wood floor - existing solid wood flooring to remain, stain and refinish per floor plan and finish schedule",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.2,
+      "source_reference": "A1-1.1 Demo Plan Key Notes, Note 9A: (E) Flooring - solid wood flooring to remain, stain and refinish",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 480,
+      "action": "keep",
+      "description": "Cashwrap - refinish existing (E) cashwrap",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.3,
+      "source_reference": "A1-1.1 Demo Plan Key Notes, Note 8: Refinish (E) cashwrap; A2-0 Construction Key Plan shows cashwrap location",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 481,
+      "action": "keep",
+      "description": "Wall maple panels - install new wall maple panels P-31, paint all maple wall panels P-31, paint all (E) sales area walls; see finish sheet for details",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.2,
+      "source_reference": "A2-0.1 Plan Key Notes and Legend, General section: Wall maple panels note P-31",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 482,
+      "action": "keep",
+      "description": "Wood-tile floor transition strip",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.25,
+      "source_reference": "A2-0.1 Plan Key Notes and Legend - General section, keynote 4 (Wood-Tile Floor Transition)",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 483,
+      "action": "keep",
+      "description": "Hook strip - remove (E) fitting area millwork/shelving in fitting area",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.15,
+      "source_reference": "A1-2.2 Demolition Plan B - (E) Fitting Area shown; shelving/millwork items tagged for demo",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 484,
+      "action": "keep",
+      "description": "Manager's Office casework/millwork - existing to remain or be modified",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "A1-2.2 Demolition Plan B - (E) MGR's Office shown; A2-0 Construction Key Plan shows Manager's Office",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 485,
+      "action": "keep",
+      "description": "GapKids Remodel - (N) newborn cabinet (new millwork cabinet)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.3,
+      "source_reference": "A2-0.1 Plan Key Notes and Legend, Gap-Remodel section Note 66: (N) newborn cabinet",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 486,
+      "action": "keep",
+      "description": "BabyGap Remodel - (N) BabyGap bookcase",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.3,
+      "source_reference": "A2-0.1 Plan Key Notes and Legend, BabyGap-Remodel section Note 67: (N) BabyGap bookcase",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 487,
+      "action": "keep",
+      "description": "BabyGap Remodel - (N) BabyGap clubhouse",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.3,
+      "source_reference": "A2-0.1 Plan Key Notes and Legend, BabyGap-Remodel section Note 68: (N) BabyGap clubhouse",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 488,
+      "action": "keep",
+      "description": "BabyGap Remodel - (N) BabyGap doll house",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.3,
+      "source_reference": "A2-0.1 Plan Key Notes and Legend, BabyGap-Remodel section Note 69: (N) BabyGap doll house",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 489,
+      "action": "keep",
+      "description": "Store Specific - Install metal base to (N) round columns",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.3,
+      "source_reference": "A2-0.1 Plan Key Notes and Legend, Store Specific section: Install metal base to (N) round columns, finish LDGA",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 490,
+      "action": "keep",
+      "description": "Display shelving/fixtures - (E) GapKids and BabyGap sales area display fixtures to remain (shelving units, display tables visible on plan)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "A1-2.1 Demolition Plan A and A1-2.2 Demolition Plan B - display fixtures shown in sales areas; A2-0 Construction Key Plan",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 491,
+      "action": "keep",
+      "description": "Remote stock shelving/millwork - (N) remote stock area shelving per Construction Key Plan",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "A2-0 Construction Key Plan - Remote Stock area shown at upper left with shelving",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 492,
+      "action": "keep",
+      "description": "Employee Lounge millwork/casework - new employee lounge area per Construction Key Plan",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "A2-0 Construction Key Plan - Employee Lounge labeled in back-of-house area",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 493,
+      "action": "keep",
+      "description": "Tile per GapKids - (N) tile flooring GapKids area",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.2,
+      "source_reference": "A2-0.1 Plan Key Notes and Legend, General Note 10: (N) tile per GapKids",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 494,
+      "action": "keep",
+      "description": "Tile per BabyGap - (N) tile flooring BabyGap area",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.2,
+      "source_reference": "A2-0.1 Plan Key Notes and Legend, General Note 10A: (N) tile per BabyGap",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 495,
+      "action": "keep",
+      "description": "Cashwrap / Sales Counter Cabinet Assembly - Gap Kids Entry area (built-in casework unit visible on plan)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.45,
+      "source_reference": "A2-1.TIF - Gap Kids Entry / Cashwrap area, left side of plan near grid line 22-23",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 496,
+      "action": "keep",
+      "description": "Display Cabinet / Millwork Unit - Gap Kids Sales Area wall display units (fixture callouts visible on floor plan)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.3,
+      "source_reference": "A2-1.TIF - Gap Kids Sales Area, multiple fixture symbols referenced with callout tags (e.g., AG-5, AG-53 type tags)",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 497,
+      "action": "keep",
+      "description": "H.C. Fitting Room - Accessible fitting room millwork/carpentry partition and bench assembly",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.55,
+      "source_reference": "A2-2.TIF - H.C. Fitting Room labeled at upper left of Construction Plan B",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 498,
+      "action": "keep",
+      "description": "Fitting Room Casework / Bench - Standard fitting room built-in bench/hook assemblies (multiple fitting room stalls visible)",
+      "quantity": 4.0,
+      "unit": "EA",
+      "confidence": 0.35,
+      "source_reference": "A2-2.TIF - H.C. Fitting Room area, approximately 4 stall outlines visible including HC unit",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 499,
+      "action": "keep",
+      "description": "Baby Gap Cabinet / Display Case - central feature display unit (hatched millwork block shown at center of Baby Gap Sales Area)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.5,
+      "source_reference": "A2-2.TIF - Center of Baby Gap Sales Area, hatched rectangular object approx 10'-5\" wide per dimension callout",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 500,
+      "action": "keep",
+      "description": "Back of House / Employee Lounge Casework - built-in millwork, shelving or cabinetry in back-of-house area",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.25,
+      "source_reference": "A2-1.TIF - (E) Back of House / Employee Lounge area, upper left; detail not legible at this resolution",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 501,
+      "action": "keep",
+      "description": "Manager's Office Casework / Built-in Millwork",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "A2-2.TIF - (E) Manager's Office labeled lower left of Construction Plan B",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 502,
+      "action": "keep",
+      "description": "Floor-Mounted Merchandise Fixture / Gondola (round/cross fixture symbols) - Gap Kids Sales Area",
+      "quantity": 12.0,
+      "unit": "EA",
+      "confidence": 0.35,
+      "source_reference": "A2-1.TIF - Gap Kids Sales Area floor plan, estimated count of circular/cross fixture symbols; exact count requires full-resolution review",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 503,
+      "action": "keep",
+      "description": "Wall-Mounted Display Rail / Slotted Wall Standard System - perimeter sales walls (indicated by wall-mounted fixture callout tags along perimeter)",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.2,
+      "source_reference": "A2-1.TIF and A2-2.TIF - perimeter wall fixture callout tags visible but linear footage not dimensioned at this resolution",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 504,
+      "action": "keep",
+      "description": "Reflected Ceiling Plan - Baby Gap Cabinet lighting through cabinet (lighting through Baby Gap cabinet millwork noted in RCP key notes)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.3,
+      "source_reference": "A3-0.1.TIF - BabyGap Remodel key notes section: '(b) lighting through in baby gap cabinet'",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 505,
+      "action": "keep",
+      "description": "Column Enclosure / Wrap - (E) Column Enclosure beyond storefront window (existing column enclosure millwork)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.35,
+      "source_reference": "A4-0.TIF - Storefront Elevation, callout '(E) Column Enclosure Beyond Storefront Window'",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 506,
+      "action": "keep",
+      "description": "Neutral Pier - (E) Neutral Pier at storefront (existing millwork pier)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.4,
+      "source_reference": "A4-0.TIF - Storefront Elevation, callout '(E) Neutral Pier' at right side of elevation",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 507,
+      "action": "keep",
+      "description": "Remote Stock Area - built-in shelving/casework in remote stock room (shown on RCP key plan inset)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "A3-0.TIF - Remote Stock inset plan, upper left; casework detail not legible at this resolution",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 508,
+      "action": "keep",
+      "description": "Extruded Aluminum Storefront - Interior Storefront System (existing, to remain or remodel)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.4,
+      "source_reference": "A5-0.TIF, View 3 - Interior Elevation Storefront; extruded alum storefront called out",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 509,
+      "action": "keep",
+      "description": "Column Enclosure (E) - Carpentry/Millwork column wrap at storefront",
+      "quantity": 2.0,
+      "unit": "EA",
+      "confidence": 0.5,
+      "source_reference": "A5-0.TIF, View 3 - Interior Elevation Storefront; '(E) Column Enclosure' noted at two locations",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 510,
+      "action": "keep",
+      "description": "Light Trough - Millwork/Carpentry light trough at storefront and interior elevations",
+      "quantity": 6.0,
+      "unit": "EA",
+      "confidence": 0.45,
+      "source_reference": "A5-0.TIF, View 3 - Interior Elevation Storefront; multiple 'Light Trough' callouts visible (approx. 6 locations)",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 511,
+      "action": "keep",
+      "description": "Mall Bulkhead (E) - Existing mall bulkhead at storefront, carpentry blocking/framing interface",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.4,
+      "source_reference": "A5-0.TIF, View 3; 'T.O. (E) Mall Bulkhead' and 'B.O. (E) Mall Bulkhead' referenced",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 512,
+      "action": "keep",
+      "description": "Wall Panels (PS) - Millwork wall panels, Gap Kids longitudinal interior walls (elevation view 2)",
+      "quantity": 22.0,
+      "unit": "EA",
+      "confidence": 0.45,
+      "source_reference": "A5-0.TIF, View 2 - Interior Elevation (Gap Kids) Longitudinal; PS panels counted along full wall run",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 513,
+      "action": "keep",
+      "description": "Cashmwrap (E) - Existing cashmwrap millwork unit, Gap Kids area",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.5,
+      "source_reference": "A5-0.TIF, View 1 - '(E) Cashwrap' labeled",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 514,
+      "action": "keep",
+      "description": "Backwrap (E) - Existing backwrap millwork unit, Gap Kids area",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.5,
+      "source_reference": "A5-0.TIF, View 1 - '(E) Backwrap' labeled",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 515,
+      "action": "keep",
+      "description": "Fixed Pilaster - 50\" Fixed Pilaster, Gap Kids area (existing, typ.)",
+      "quantity": 4.0,
+      "unit": "EA",
+      "confidence": 0.45,
+      "source_reference": "A5-0.TIF, View 1 - '(E) 50\" Fixed Pilastion Typ.' noted; approximate count from elevation",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 516,
+      "action": "keep",
+      "description": "Pass-Through Opening - Millwork/carpentry framing at pass-through to Baby Gap (Gap Kids side)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.6,
+      "source_reference": "A5-0.TIF, View 2 - 'Pass-Through to Baby Gap' labeled with framed opening",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 517,
+      "action": "keep",
+      "description": "Baby Gap Cashwrap - Millwork cashwrap unit, Baby Gap area",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.65,
+      "source_reference": "A5-2..TIF, View 2 - '(E) Baby Gap Cashwrap' labeled; A5-2..TIF View 3 - Interior Elevation",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 518,
+      "action": "keep",
+      "description": "Newborn Armoire - Millwork/casework armoire unit, Baby Gap area",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.65,
+      "source_reference": "A5-2..TIF, View 1 - 'Newborn Armoire' labeled; A5-2.1.TIF view 9 also references 'Newborn Armoire'",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 519,
+      "action": "keep",
+      "description": "Wall Panels (PS) - Millwork wall panels, Baby Gap longitudinal elevation view 2",
+      "quantity": 20.0,
+      "unit": "EA",
+      "confidence": 0.4,
+      "source_reference": "A5-2..TIF, View 2 - Interior Elevation (Baby Gap); PS panels counted along full wall",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 520,
+      "action": "keep",
+      "description": "Fluted Pilaster (50\") - Baby Gap area, existing typical",
+      "quantity": 3.0,
+      "unit": "EA",
+      "confidence": 0.45,
+      "source_reference": "A5-2..TIF, View 2 - '(E) 50\" Flpsted Pilaster Typ.' labeled; approx 3 visible",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 521,
+      "action": "keep",
+      "description": "Wall Panels (PS) - Baby Gap Sales Area interior elevation panels, various views",
+      "quantity": 36.0,
+      "unit": "EA",
+      "confidence": 0.35,
+      "source_reference": "A5-2.1.TIF - 9 views of Baby Gap sales area interior elevations, PS panels counted across views (estimated total)",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 522,
+      "action": "keep",
+      "description": "Bookcase/Display Case - Blocking and rough carpentry for bookcase, Baby Gap sales area",
+      "quantity": 2.0,
+      "unit": "EA",
+      "confidence": 0.45,
+      "source_reference": "A5-2.1.TIF, Views 2 & 3 - 'Book Case, Provide Blocking Where Required' notation",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 523,
+      "action": "keep",
+      "description": "Dollhouse Display - Carpentry blocking/support for dollhouse, Baby Gap sales area (Girls Side Only)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.5,
+      "source_reference": "A5-2.1.TIF, View 1 - 'Dollhouse, Provide Blocking Where Required (Girls Side Only)' notation",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 524,
+      "action": "keep",
+      "description": "Club House Display - Carpentry blocking/support for club house, Baby Gap (Boys Side Only)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.5,
+      "source_reference": "A5-2.1.TIF, View 1 - 'Club House, Provide Blocking Where Required (Boys Side Only)' notation",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 525,
+      "action": "keep",
+      "description": "Wall Panels (PS) - Gap Kids sales area interior elevations, various views",
+      "quantity": 32.0,
+      "unit": "EA",
+      "confidence": 0.35,
+      "source_reference": "A5-3.1.TIF - 6 views of Gap Kids sales area interior elevations; PS panels estimated across all views",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 526,
+      "action": "keep",
+      "description": "Gap Kids Cashwrap - Millwork cashwrap unit, Gap Kids sales area",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.6,
+      "source_reference": "A5-3.2.TIF, View 3 - '(E) Kids Cashmwrap' labeled in Interior Elevation (Gap Kids Sales Area)",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 527,
+      "action": "keep",
+      "description": "Soffit - GWB/Millwork soffit framing at Gap Kids cashwrap area",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.5,
+      "source_reference": "A5-3.2.TIF, View 3 - 'Soffit Beyond' and soffit framing visible at kids cashwrap",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 528,
+      "action": "keep",
+      "description": "Wall Panels (PS) - Gap Kids sales area interior elevations (A5-3.2)",
+      "quantity": 6.0,
+      "unit": "EA",
+      "confidence": 0.4,
+      "source_reference": "A5-3.2.TIF - Views 1, 2, 3 of Gap Kids Sales Area; PS panels estimated across used views",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 529,
+      "action": "keep",
+      "description": "T.O. Wall Panels - Wall panel height reference at 8'-4\" AFF (typical across all areas)",
+      "quantity": null,
+      "unit": "FT",
+      "confidence": 0.7,
+      "source_reference": "A5-0.TIF, A5-2..TIF, A5-2.1.TIF, A5-3.1.TIF, A5-3.2.TIF - 'T.O. Wall Panels' consistently noted at 8'-4\" AFF",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 530,
+      "action": "keep",
+      "description": "GWB Ceiling/Soffit - B.O. GYP BD ceiling at approximately 12'-4\" to 13'-5\" AFF (varies by area)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.3,
+      "source_reference": "A5-0.TIF, A5-2..TIF, A5-3.1.TIF - 'B.O. (E) GYP BD CLG' noted at 12'-4\" to 13'-5\" AFF; SF quantity cannot be determined from elevations alone",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 531,
+      "action": "keep",
+      "description": "Rolling Grille - Behind sign in interior mall, at storefront (existing)",
+      "quantity": 2.0,
+      "unit": "EA",
+      "confidence": 0.5,
+      "source_reference": "A5-0.TIF, View 3 - 'Rolling Grille Behind Sign in Interior Mall' noted at both ends of storefront",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 532,
+      "action": "keep",
+      "description": "Metal Clip Plate - Typical connection at storefront bulkhead (carpentry rough hardware)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.3,
+      "source_reference": "A5-0.TIF, View 3 - 'Mtl. Clip Plate, Typ.' noted; quantity not determinable",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 533,
+      "action": "keep",
+      "description": "Stockroom shelving unit - wall-mounted standard shelving with hangrod brackets, 3/4\" x 14\" MEDITE B formaldehyde-free MDF shelves, flip-up mounted to wall standards",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.3,
+      "source_reference": "A6-7.1 Detail 7 - Stockroom Shelving elevation/section; quantity of bays not legible from this view",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 534,
+      "action": "keep",
+      "description": "Wall-mounted shelf standards (single standard typical) for stockroom shelving",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.3,
+      "source_reference": "A6-7.1 Detail 7 - Stockroom Shelving; Detail 4 Employee Lounge Elevation - single standard typical callout",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 535,
+      "action": "keep",
+      "description": "Shelf bracket with front bracket cup screwed to shelf, one shelf clip per bracket",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.25,
+      "source_reference": "A6-7.1 Detail 7 - Stockroom Shelving notes; quantity indeterminate",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 536,
+      "action": "keep",
+      "description": "Hangrod (closet rod) at stockroom shelving",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.25,
+      "source_reference": "A6-7.1 Detail 7 - Stockroom Shelving; hangrod and hangrod bracket called out",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 537,
+      "action": "keep",
+      "description": "Employee Lounge shelving unit - wall-mounted open shelving, multi-shelf (approx. 7-8 shelves visible), full-height to B.O. structure",
+      "quantity": 3.0,
+      "unit": "EA",
+      "confidence": 0.4,
+      "source_reference": "A6-7.1 Details 8, 9 - Employee Lounge Elevations; three elevation views shown with shelving; quantity estimated from plan context",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 538,
+      "action": "keep",
+      "description": "B.O.H. Baby Gap wall panel - finish wall panels at 8'-4\" AFF to T.O. wall panels",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.3,
+      "source_reference": "A6-7.1 Detail 9 - B.O.H. Baby Gap Elevation; wall panel height ~8'-4\" AFF noted; width not dimensioned in visible view",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 539,
+      "action": "keep",
+      "description": "Locker unit (existing to remain) at Employee Lounge",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.5,
+      "source_reference": "A6-7.1 Detail 9 - Employee Lounge Elevation; (E) Locker callout; Detail 2 existing locker callout",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 540,
+      "action": "keep",
+      "description": "Cashwrap base cabinet - Baby Gap cashwrap, field hex tile field with hex tile special border, with base cabinetry/cashwrap mat transition",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.3,
+      "source_reference": "A6-2.3 Detail 12 - Tile Layout Baby Gap Cashwrap; cashwrap base plan shown; overall dimensions not clearly legible",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 541,
+      "action": "keep",
+      "description": "Cashwrap base - metal base (M4) applied to (E) integral strip base, surface mount with adhesive, at round column",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.35,
+      "source_reference": "A6-2.3 Detail 5 - Base on (E) Round Column; metal base callout",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 542,
+      "action": "keep",
+      "description": "3/4\" plywood underlayment for flooring transitions (wood to carpet, anti-fatigue to tile/wood, tile to wood)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.3,
+      "source_reference": "A6-2.3 Details 1, 4, 7, 12 - Floor Details; 3/4\" plywood underlayment called out at multiple transition conditions",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 543,
+      "action": "keep",
+      "description": "1/8\" clear anodized aluminum divider strip at flooring transitions (wood to carpet, tile to wood)",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.3,
+      "source_reference": "A6-2.3 Details 1, 12 - Floor Details; 1/8\" clear anodized alum. divider strip callout",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 544,
+      "action": "keep",
+      "description": "Wood flooring - scheduled solid wood over 3/4\" plywood subfloor with glue-down finish",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.3,
+      "source_reference": "A6-2.3 Detail 3 - Transition at Wood Inset; solid wood over 3/4\" plywood; extent of area not measurable from detail sheet alone",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 545,
+      "action": "keep",
+      "description": "Fitting Room wall paneling/carpentry - wall to wall carpet tile at (N) wall, painted walls typical",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.25,
+      "source_reference": "A6-3.8 Details 2, 3 - HC Fitting Room and Gap Kids Fitting Room Interior Elevations; paint wall typical, (N) wall to wall carpet tile callout",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 546,
+      "action": "keep",
+      "description": "Fitting Room partition/door frame carpentry - T.A. partitions at 7'-4\" AFF, B.O. header/low F.S. partitions",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.3,
+      "source_reference": "A6-3.8 Detail 3 - Fitting Room Interior Elevations Gap Kids; partition height callouts noted",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 547,
+      "action": "keep",
+      "description": "Standard Fitting Room plan - hook strip (N), mirror (N) - carpentry/millwork items",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.4,
+      "source_reference": "A6-3.8 Detail 1 - Standard Fitting Room Plan; (N) hook strip, downlight per sales floor RCP noted",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 548,
+      "action": "keep",
+      "description": "H.C. Fitting Room - (N) hook strip, (E) mirror to remain - carpentry items",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.4,
+      "source_reference": "A6-3.8 Details 4, 7 - H.C. Fitting Room Plan and RCP",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 549,
+      "action": "keep",
+      "description": "Dollhouse fixture - Baby Gap (freestanding millwork/display fixture with roof detail, drawers at base)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.6,
+      "source_reference": "A6-6.2 Detail 5 - Dollhouse - Baby Gap; plan and elevations shown; fire-retardant wood blocking required",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 550,
+      "action": "keep",
+      "description": "Clubhouse fixture - Baby Gap (freestanding millwork/display fixture approx. 8'-10\" wide per plan, with lattice top)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.6,
+      "source_reference": "A6-6.2 Detail 2 - Clubhouse - Baby Gap; 8'-10\" width dimension shown on plan; fire-retardant wood blocking required",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 551,
+      "action": "keep",
+      "description": "Clubhouse/Dollhouse wall backing - provide backing in wall where needed; pre-drill through back frame members to anchor into backing, fasten with supplied 4\" lag screws, cover with supplied white screw covers",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.4,
+      "source_reference": "A6-6.2 Detail 7 - Clubhouse/Dollhouse Baby Gap installation note",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 552,
+      "action": "keep",
+      "description": "Fire-retardant wood blocking at Dollhouse and Clubhouse fixtures",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.4,
+      "source_reference": "A6-6.2 - Note: 'All wood blocking must be fire retardant'",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 553,
+      "action": "keep",
+      "description": "Manager's Office built-in carpentry (if any) - office noted on egress plan",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "A0-4 Egress Plan - (E) Manager's Office label; no carpentry detail visible on this sheet",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 554,
+      "action": "keep",
+      "description": "Remote Stock area shelving (Back of House - Baby Gap remote stock room)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "A0-4 Egress Plan - Remote Stock area labeled; shelving lines visible in inset plan; no dimensional data readable",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 555,
+      "action": "keep",
+      "description": "Demolition - Remove existing wall panels and shelving (existing)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "A1-1.1 Demolition Plan Key Notes, Key Note referencing remove wall panels and shelving",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 556,
+      "action": "keep",
+      "description": "Demolition - Remove existing cashwrap/casework unit",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.4,
+      "source_reference": "A1-1.1 Demo Plan Key Notes - (E) Cashwrap to be removed; A1-2.1 Demolition Plan A",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 557,
+      "action": "keep",
+      "description": "Demolition - Remove existing shelving and fixtures throughout store (to remain noted as TYP)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "A1-1.1 Demo Notes keynote: shelving and fixtures to remain throughout store, fixture to remain TYP",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 558,
+      "action": "keep",
+      "description": "Demolition - Remove existing wood floor flooring (solid wood flooring to remain, stain and refinish per finish schedule)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.2,
+      "source_reference": "A1-1.1 Demo Key Notes - (E) Flooring, solid wood flooring to remain, stain and refinish",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 559,
+      "action": "keep",
+      "description": "Demolition - Tile flooring prep: remove wood floor to slab, clean concrete slab for new tile",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.2,
+      "source_reference": "A1-1.1 Demo Key Notes - Tile Flooring note: remove (E) wood floor to slab prep area for (N) tile flooring",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 560,
+      "action": "keep",
+      "description": "Demolition - Remove existing locker(s)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "A1-1.1 Demo Key Notes - (E) Existing locker to remain (noted as remain; quantity of remove units not determinable from visible docs)",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 561,
+      "action": "keep",
+      "description": "Demolition - Doors, frame and hardware to remain; protect during construction",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "A1-1.1 Demo Key Notes - Door/Frame Assembly note",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 562,
+      "action": "keep",
+      "description": "GapKids Sales Area - Existing (E) Casework / Display Fixtures to remain (typical)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "A1-2.1 Demolition Plan A - (E)GapKids Sales Area, fixtures noted TYP to remain",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 563,
+      "action": "keep",
+      "description": "Finish Schedule - Storefront (Interior) wall finish - material noted [D] (paint/finish per schedule)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.15,
+      "source_reference": "A0-1.2 Finish Schedule - BabyGap and GapKids Room Schedule, Storefront Interior row, ceiling height 13'-0\"",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 564,
+      "action": "keep",
+      "description": "Finish Schedule - Entry (Interior) wall and ceiling finish - material [D] and [D], ceiling height 11'-8\"",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.15,
+      "source_reference": "A0-1.2 Finish Schedule - BabyGap and GapKids Room Schedule, Entry Interior row",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 565,
+      "action": "keep",
+      "description": "Finish Schedule - Sales Area (GapKids/BabyGap) wall finish - material [D], ceiling height 11'-0\"",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.15,
+      "source_reference": "A0-1.2 Finish Schedule - Sales Area rows, both BabyGap and GapKids schedules",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 566,
+      "action": "keep",
+      "description": "Finish Schedule - Fitting Lounge wall and ceiling finish, ceiling height 10'-0\"",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.15,
+      "source_reference": "A0-1.2 Finish Schedule - Fitting Lounge row, BabyGap Room Schedule",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 567,
+      "action": "keep",
+      "description": "Finish Schedule - Corridor wall finish, ceiling height 10'-0\"",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.15,
+      "source_reference": "A0-1.2 Finish Schedule - Corridor row, BabyGap Room Schedule",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 568,
+      "action": "keep",
+      "description": "Finish Schedule - Stockroom wall finish - PAINT, ceiling open to deck",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.15,
+      "source_reference": "A0-1.2 Finish Schedule - Stockroom row, BabyGap and GapKids Room Schedules",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 569,
+      "action": "keep",
+      "description": "Finish Schedule - Manager's Office wall finish, ceiling height 7'-8\"",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.15,
+      "source_reference": "A0-1.2 Finish Schedule - Manager's Office row",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 570,
+      "action": "keep",
+      "description": "Finish Schedule - Public Toilet Room wall and ceiling finish, ceiling height 8'-0\"",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.15,
+      "source_reference": "A0-1.2 Finish Schedule - Public Toilet Room row, GapKids Room Schedule",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 571,
+      "action": "keep",
+      "description": "ADA Accessible Signage - Unisex Restroom door sign (triangle 1/4\" thick superimposed on 12\" dia. circle, raised letters)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.5,
+      "source_reference": "A0-3 Accessibility Compliance - Door Sign at Toilet Rooms detail, Unisex sign",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 572,
+      "action": "keep",
+      "description": "ADA Accessible Signage - Womens Restroom door sign",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.4,
+      "source_reference": "A0-3 Accessibility Compliance - Door Sign at Toilet Rooms detail, Womens Restroom sign",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 573,
+      "action": "keep",
+      "description": "ADA Accessible Signage - Mens Restroom door sign (California only noted)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.3,
+      "source_reference": "A0-3 Accessibility Compliance - Door Sign at Toilet Rooms detail, Mens Restroom - for CA only",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 574,
+      "action": "keep",
+      "description": "Demolition - (E) Electrical Room / Changing Room partition walls - demolish (partial)",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.2,
+      "source_reference": "A1-0 Demolition Key Plan and A1-2.1 - (E) Electrical Room/Changing Room shown with demo hatching",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 575,
+      "action": "keep",
+      "description": "Demolition - Fitting Rooms - demolish existing",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "A1-0 Demolition Key Plan - (E) Fitting Area labeled for demolition",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 576,
+      "action": "keep",
+      "description": "Demolition - Toilet Room partitions / plumbing fixtures to remain (no demo noted)",
+      "quantity": 2.0,
+      "unit": "EA",
+      "confidence": 0.3,
+      "source_reference": "A1-0 Demolition Key Plan - (E) Toilet Room #1 and #2 shown; A1-1.1 keynote: existing plumbing fixtures to remain",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 577,
+      "action": "keep",
+      "description": "Demolition - (E) Barricade - see sheet A1-2.3 for clarification",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.15,
+      "source_reference": "A1-1.1 Demo Plan Key Notes, Key 2 - Barricade",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 578,
+      "action": "keep",
+      "description": "BabyGap Newborn Cabinet (N) - BabyGap Remodel keynote item",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.3,
+      "source_reference": "A2-0.1 Plan Key Notes and Legend - BabyGap Remodel section, keynote referencing newborn cabinet",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 579,
+      "action": "keep",
+      "description": "BabyGap Bookcase (N) - BabyGap Remodel keynote item",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.3,
+      "source_reference": "A2-0.1 Plan Key Notes and Legend - BabyGap Remodel section",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 580,
+      "action": "keep",
+      "description": "BabyGap Clubhouse (N) - BabyGap Remodel keynote item",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.3,
+      "source_reference": "A2-0.1 Plan Key Notes and Legend - BabyGap Remodel section",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 581,
+      "action": "keep",
+      "description": "BabyGap Doll House (N) - BabyGap Remodel keynote item",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.3,
+      "source_reference": "A2-0.1 Plan Key Notes and Legend - BabyGap Remodel section",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 582,
+      "action": "keep",
+      "description": "Metal base to existing round columns - Store Specific item (install metal base to (E) round columns)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.35,
+      "source_reference": "A2-0.1 Plan Key Notes and Legend - Store Specific section, keynote 10/46-S3",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 583,
+      "action": "keep",
+      "description": "Wall panel system - Paint all MDF wall panels P-51 (GapKids sales area walls per General keynote 13/14)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.3,
+      "source_reference": "A2-0.1 Plan Key Notes and Legend - General section, keynotes 13 and 14 referencing MDF wall panels P-51",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 584,
+      "action": "keep",
+      "description": "Fitting room millwork / H.C. Fitting Room cabinetry - fitting room area with multiple stalls visible on Construction Plan B",
+      "quantity": 1.0,
+      "unit": "LS",
+      "confidence": 0.35,
+      "source_reference": "A2-2 Construction Plan B - H.C. Fitting Room area left side of plan; multiple fitting stalls indicated",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 585,
+      "action": "keep",
+      "description": "Cash wrap / checkout counter unit - central service counter visible in Baby Gap Sales Area",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.4,
+      "source_reference": "A2-2 Construction Plan B - center of Baby Gap Sales Area, rectangular counter fixture shown",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 586,
+      "action": "keep",
+      "description": "Display shelving / wall panel system - GapKids Sales Area perimeter wall panels",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.25,
+      "source_reference": "A2-1 Construction Plan A - GapKids Sales Area perimeter walls with display area noted; exact LF not scaled",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 587,
+      "action": "keep",
+      "description": "Display area built-in shelving / millwork - right-side Display Area, GapKids Entry elevation",
+      "quantity": 1.0,
+      "unit": "LS",
+      "confidence": 0.3,
+      "source_reference": "A2-1 Construction Plan A - Display Area right side, Gap Kids Entry",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 588,
+      "action": "keep",
+      "description": "Display area built-in shelving / millwork - Baby Gap Entry Display Area right side",
+      "quantity": 1.0,
+      "unit": "LS",
+      "confidence": 0.3,
+      "source_reference": "A2-2 Construction Plan B - Display Area right side, Baby Gap Entry",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 589,
+      "action": "keep",
+      "description": "Manager's Office millwork / casework (existing to remain or modify)",
+      "quantity": 1.0,
+      "unit": "LS",
+      "confidence": 0.3,
+      "source_reference": "A2-2 Construction Plan B - (E) Manager's Office lower left; A1-2.2 Demolition Plan B - (E) MGR's Office",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 590,
+      "action": "keep",
+      "description": "Back of House / Employee Lounge shelving or millwork - stock shelving unit shown in remote stock area",
+      "quantity": 1.0,
+      "unit": "LS",
+      "confidence": 0.3,
+      "source_reference": "A2-0 GapKids/Baby Gap Key Construction Plan - Back of House / Employee Lounge area, shelving grid visible at left inset plan",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 591,
+      "action": "keep",
+      "description": "Fitting room dressing stall partitions / carpentry (multiple stalls, demolition plan shows existing fitting area)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.3,
+      "source_reference": "A1-2.2 Demolition Plan B - (E) Fitting Area shown with multiple circular stall indicators; A2-2 Construction Plan B - H.C. Fitting Room",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 592,
+      "action": "keep",
+      "description": "GapKids cash wrap / service counter unit",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.4,
+      "source_reference": "A2-1 Construction Plan A - counter/fixture indicated near left side of GapKids Sales Area",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 593,
+      "action": "keep",
+      "description": "Floor transition (wood to tile) carpentry trim - GapKids/BabyGap boundary zone",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.2,
+      "source_reference": "A2-0.1 General keynote 4; A2-1 match line area between GapKids and BabyGap sales areas",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 594,
+      "action": "keep",
+      "description": "Wall Panels (PS) - GapKids longitudinal wall, existing/remodel wall panel units visible along back wall elevation",
+      "quantity": 22.0,
+      "unit": "EA",
+      "confidence": 0.45,
+      "source_reference": "A5-0, Interior Elevation (GapKids) Longitudinal, elevations 1 and 2 - PS panel units counted along both longitudinal walls",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 595,
+      "action": "keep",
+      "description": "Wall Panels (PS) - Baby Gap interior longitudinal wall panel units",
+      "quantity": 20.0,
+      "unit": "EA",
+      "confidence": 0.4,
+      "source_reference": "A5-2, Interior Elevation (Baby Gap) elevations 1 and 2 - PS panel units counted along both longitudinal walls",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 596,
+      "action": "keep",
+      "description": "Existing Cashwrap (E) Back-wrap - GapKids, existing to remain/remodel",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.5,
+      "source_reference": "A5-0, Interior Elevation (GapKids) Longitudinal elevation 1, labeled '(E) Backwrap'",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 597,
+      "action": "keep",
+      "description": "Existing Cashwrap (E) - GapKids, existing to remain/remodel",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.5,
+      "source_reference": "A5-0, Interior Elevation (GapKids) Longitudinal elevation 1, labeled '(E) Cashwrap'",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 598,
+      "action": "keep",
+      "description": "Baby Gap Cashwrap (E) - existing cashwrap, Baby Gap area",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.5,
+      "source_reference": "A5-2, Interior Elevation (Baby Gap) elevation 2, labeled '(E) Baby Gap Cashwrap'",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 599,
+      "action": "keep",
+      "description": "Newborn Armoire - Baby Gap, specialty millwork cabinet/armoire unit",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.6,
+      "source_reference": "A5-2, Interior Elevation (Baby Gap) elevation 1, labeled 'Newborn Armoire'",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 600,
+      "action": "keep",
+      "description": "BabyGap Newborn Armoire - see detail reference (A5-2 elevation 3 detail)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.55,
+      "source_reference": "A5-2, Interior Elevation elevation 3, labeled 'BabyGap Newborn Armoire, see detail'",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 601,
+      "action": "keep",
+      "description": "Light Trough - interior storefront millwork light trough, GapKids/BabyGap storefront elevation",
+      "quantity": 6.0,
+      "unit": "EA",
+      "confidence": 0.4,
+      "source_reference": "A5-0, Interior Elevation Storefront elevation 3 - multiple light troughs labeled along storefront",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 602,
+      "action": "keep",
+      "description": "Column Enclosure (E) - existing column enclosure at storefront, carpentry/millwork",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.55,
+      "source_reference": "A5-0, Interior Elevation Storefront elevation 3, labeled '(E) Column Enclosure'",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 603,
+      "action": "keep",
+      "description": "Wall Panel (PS) height - top of wall panels at 8'-4\" AFF per elevation notation",
+      "quantity": 8.33,
+      "unit": "FT",
+      "confidence": 0.6,
+      "source_reference": "A5-0 and A5-2, dimension notation '8'-4\" AFF T.O. Wall Panels' shown on multiple interior elevations",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 604,
+      "action": "keep",
+      "description": "Fixed Pilaster (E) 50\" - existing fixed pilaster, Baby Gap, typical",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.3,
+      "source_reference": "A5-2, Interior Elevation (Baby Gap) elevation 2, labeled '(E) 50\" Flipped Pilaster Typ.' - count not clearly readable",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 605,
+      "action": "keep",
+      "description": "Fixed Pilaster (E) 50\" - existing fixed pilaster, GapKids, typical",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.3,
+      "source_reference": "A5-0, Interior Elevation (GapKids) Longitudinal elevation 1, labeled '(E) 50\" Fixed Pilaster Typ.' - count not clearly readable",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 606,
+      "action": "keep",
+      "description": "Pass-Through Opening/Millwork Frame - between GapKids and Baby Gap sales areas",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.55,
+      "source_reference": "A5-0 elevation 2 and A5-2 elevation 1, labeled 'Pass-Through to Baby Gap' / 'Pass-Through to Gap Kids'",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 607,
+      "action": "keep",
+      "description": "Metal Clip Plate, typical - storefront/bulkhead connection hardware, millwork interface",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.25,
+      "source_reference": "A4-0 and A5-0 storefront elevations, labeled 'MTL. Clip Plate, Typ.' - quantity not determinable",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 608,
+      "action": "keep",
+      "description": "Extruded Aluminum Storefront - existing storefront system (noted 'NO STOREFRONT SCOPE')",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.1,
+      "source_reference": "A4-0, Storefront Elevation Exterior - notation 'NO STOREFRONT SCOPE'; excluded from carpentry scope",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 609,
+      "action": "keep",
+      "description": "Light Trough millwork - linear light trough at interior storefront bulkhead, LF estimated from storefront span",
+      "quantity": 80.0,
+      "unit": "LF",
+      "confidence": 0.3,
+      "source_reference": "A5-0, Interior Elevation Storefront elevation 3 - multiple light troughs span full storefront width; storefront width estimated ~80 LF based on plan grid A3-0",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 610,
+      "action": "keep",
+      "description": "Wall Panel System - GapKids back wall, estimated SF based on elevation height 8'-4\" AFF and wall length",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.25,
+      "source_reference": "A5-0 elevations 1 & 2 - wall length not scaled; quantity not determinable without confirmed scale measurement",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 611,
+      "action": "keep",
+      "description": "Fitting Room - open fitting area carpentry/millwork partitions, GapKids",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.45,
+      "source_reference": "A5-0, Interior Elevation (GapKids) Longitudinal elevation 2, labeled 'Open Fitting Area'",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 612,
+      "action": "keep",
+      "description": "Wall panels - Baby Gap Sales Area (T.O. Wall Panels at 6'-8\" AFF, shown on multiple elevations)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.3,
+      "source_reference": "Sheet A5-2.1, Elevations 1-9 (Baby Gap Sales Area); p18 - wall panel height 6'-8\" AFF noted on all elevations",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 613,
+      "action": "keep",
+      "description": "Wall panels - Gap Kids Sales Area additional elevations (T.O. Wall Panels at 6'-8\" AFF)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.3,
+      "source_reference": "Sheet A5-3.2, Elevations 1-3 (Gap Kids Sales Area); p20",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 614,
+      "action": "keep",
+      "description": "Cashmere/Cashmrap millwork unit - Baby Gap Sales Area (built-in cash wrap counter)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.6,
+      "source_reference": "Sheet A5-2.1, Elevation 6 and Elevation 3 (Baby Gap Sales Area); p18 - 'CASHMWRAP BEYOND' labeled",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 615,
+      "action": "keep",
+      "description": "Cashmwrap millwork unit - Gap Kids Sales Area (built-in cash wrap counter)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.6,
+      "source_reference": "Sheet A5-3.1, Elevation 9 and 3 (Gap Kids Sales Area); p19 - 'CASHMWRAP BEYOND' labeled",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 616,
+      "action": "keep",
+      "description": "Kids Cashmwrap millwork unit - Gap Kids Sales Area (interior elevation shows cashmwrap with soffit beyond)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.6,
+      "source_reference": "Sheet A5-3.2, Elevation 3 (Gap Kids Sales Area); p20 - '(E) KIDS CASHMWRAP' labeled",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 617,
+      "action": "keep",
+      "description": "Bookcase / display case with blocking - Baby Gap Sales Area (note: 'BOOK CASE, PROVIDE BLOCKING WHERE REQUIRED')",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.3,
+      "source_reference": "Sheet A5-2.1, Elevation 3 and Elevation 2 (Baby Gap Sales Area); p18 - bookcase with fire retardant blocking note",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 618,
+      "action": "keep",
+      "description": "Dollhouse display fixture - Baby Gap Sales Area (note: 'DOLLHOUSE, PROVIDE BLOCKING WHERE REQUIRED (ONLY SEE ON 1)')",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.5,
+      "source_reference": "Sheet A5-2.1, Elevation 1 (Baby Gap Sales Area); p18",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 619,
+      "action": "keep",
+      "description": "Fire retardant wood blocking for bookcases/display fixtures (all wood blocking must be fire retardant per note)",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.2,
+      "source_reference": "Sheet A5-2.1, Elevation 2 general note: 'All wood blocking must be fire retardant'; p18",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 620,
+      "action": "keep",
+      "description": "B.O.H. Baby Gap wall panels / back-of-house finish panels (elevation shows 3 panel bays with PS symbols)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.3,
+      "source_reference": "Sheet A6-7.1, Elevation 9 - B.O.H. Baby Gap Elevation; p21 - T.O. Wall Panels at 6'-8\" AFF",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 621,
+      "action": "keep",
+      "description": "Stockroom shelving - surface mounted standards with 3/4\" x 14\" melamine MDF shelves (per detail note: 'SURFACE-MOUNTED STANDARDS AT 2'-8\" O.C. MAX, OR WHERE STUDS OCCUR')",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.35,
+      "source_reference": "Sheet A6-7.1, Elevation 7 - Stockroom Shelving detail; p21 - 3/4\"x14\" melamine MDF shelves noted, vendor: Atlantic Corp (540) 773-2322",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 622,
+      "action": "keep",
+      "description": "Stockroom shelving - top shelf (install third-hangrod 8\" space formats per detail)",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.3,
+      "source_reference": "Sheet A6-7.1, Elevation 7 - Stockroom Shelving detail; p21",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 623,
+      "action": "keep",
+      "description": "Stockroom shelving - omit bottom two shelves at dock locations (per note)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Sheet A6-7.1, Elevation 7 - Stockroom Shelving detail; p21",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 624,
+      "action": "keep",
+      "description": "Employee Lounge shelving units (wall-mounted open shelving, multiple bays shown in elevations)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.3,
+      "source_reference": "Sheet A6-7.1, Elevations 2, 3, 4, 8 - Employee Lounge Elevations; p21",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 625,
+      "action": "keep",
+      "description": "Lockers - Employee Lounge (existing lockers noted; new locker quantity unknown)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Sheet A6-7.1, Elevation 3 Employee Lounge - '(E) LOCKER' labeled; Elevation 2 - 'EXISTING LOCKER'; p21",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 626,
+      "action": "keep",
+      "description": "Manager's Office millwork / built-ins (labeled on egress/floor plan)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Sheet A0-4, Phasing/Egress Plan - GapKids/BabyGap; p22 - Manager's Office labeled",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 627,
+      "action": "keep",
+      "description": "Display area millwork/cabinetry - Gap Kids display areas (display area labeled on floor plan, right side)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Sheet A0-4, Phasing/Egress Plan - GapKids/BabyGap; p22 - 'DISPLAY AREA' labeled both upper and lower right",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 628,
+      "action": "keep",
+      "description": "Soffit framing / cloud ceiling framing - Baby Gap and Gap Kids sales areas (B.O. (E) CYP. BD. CLG. / B.O. (E) CLOUD CLG. at approx 11'-4\" AFF)",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.25,
+      "source_reference": "Sheets A5-2.1, A5-3.1, A5-3.2 - multiple elevations showing soffit/cloud ceiling at 11'-4\" AFF; p18, p19, p20",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 629,
+      "action": "keep",
+      "description": "Brackets with front bracket clip screwed to shelf (one shelf clip per bracket) for stockroom shelving",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.25,
+      "source_reference": "Sheet A6-7.1, Elevation 7 Stockroom Shelving detail note; p21",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 630,
+      "action": "keep",
+      "description": "3/4\" Plywood Underlayment - Wood to Carpet transition (infill to provide smooth level surface)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.2,
+      "source_reference": "A6-2.3 Detail 12 - Wood to Carpet G/B/I All Ext.; quantity not determinable from detail alone",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 631,
+      "action": "keep",
+      "description": "Full Board Width Wood Trim at all door/material transitions (carpet tile frame at gap and babygap fitting rooms)",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.2,
+      "source_reference": "A6-2.3 Detail 12 - Wood to Carpet transition note",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 632,
+      "action": "keep",
+      "description": "1/8\" Clear Anodized Aluminum Divider Strip - mechanically attached to underlayment at carpet/wood transitions",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.2,
+      "source_reference": "A6-2.3 Detail 12 - Wood to Carpet; Detail 1 - Tile to Wood All Concepts",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 633,
+      "action": "keep",
+      "description": "3/4\" Plywood Underlayment - Anti-Fatigue to Tile transition",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.2,
+      "source_reference": "A6-2.3 Detail 4 - Anti-Fatigue All Concepts",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 634,
+      "action": "keep",
+      "description": "3/4\" Plywood Underlayment - Anti-Fatigue to Wood transition",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.2,
+      "source_reference": "A6-2.3 Detail 4 - Anti-Fatigue All Concepts (bottom detail)",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 635,
+      "action": "keep",
+      "description": "Full Board Width Wood Border/Trim around Cashwrap",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.2,
+      "source_reference": "A6-2.3 Detail 7 - Tile Layout BabyGap Cashwrap; note calls for full board width wood border around cashwrap",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 636,
+      "action": "keep",
+      "description": "1/8\" Aluminum Strip at tile layout cashwrap perimeter",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.2,
+      "source_reference": "A6-2.3 Detail 7 - Tile Layout BabyGap Cashwrap",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 637,
+      "action": "keep",
+      "description": "Solid Wood over 3/4\" plywood subfloor - glue down flooring at wood inset transition",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.2,
+      "source_reference": "A6-2.3 Detail 3 - Transition at Wood Inset",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 638,
+      "action": "keep",
+      "description": "Route (E) Wood Floor to receive 1/8\" clear anodized aluminum divider strip at wood inset perimeter edges",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.2,
+      "source_reference": "A6-2.3 Detail 3 - Transition at Wood Inset notes",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 639,
+      "action": "keep",
+      "description": "Metal Base applied to existing mineral fiber base surface with adhesive (at round column base)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "A6-2.3 Detail 5 - Base on (E) Round Column",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 640,
+      "action": "keep",
+      "description": "Wall to Wall Carpet Tile in Fitting Rooms (Gap Kids standard fitting room)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.2,
+      "source_reference": "A6-3.8 - Fitting Room Interior Elevations Gap Kids; wall to wall carpet tile noted",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 641,
+      "action": "keep",
+      "description": "Painted Wall Finish (Paint Wall Typ.) in Fitting Rooms - GapKids standard and HC fitting rooms",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.2,
+      "source_reference": "A6-3.8 - Fitting Room and HC Fitting Room Interior Elevations",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 642,
+      "action": "keep",
+      "description": "Hook Strip (N) in HC Fitting Room",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.5,
+      "source_reference": "A6-3.8 - H.C. Fitting Room Plan detail; hook strip shown",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 643,
+      "action": "keep",
+      "description": "Mirror (E) in HC Fitting Room",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.5,
+      "source_reference": "A6-3.8 - H.C. Fitting Room RCP / Plan; mirror noted",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 644,
+      "action": "keep",
+      "description": "Dollhouse - BabyGap Fixture (fire retardant wood blocking/framing required; pre-drill back frame, anchor into backing, fasten with supplied screws, cover with white screw covers)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.6,
+      "source_reference": "A6-6.2 Detail 5 - Dollhouse BabyGap; elevation and plan shown, 4'-0\" wide x approx 8'-10\" tall unit",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 645,
+      "action": "keep",
+      "description": "Clubhouse - BabyGap Fixture (fire retardant wood blocking/framing required; provide backing in wall where needed)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.6,
+      "source_reference": "A6-6.2 Detail 2 - Clubhouse BabyGap; elevation shown, approx 8'-10\" tall",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 646,
+      "action": "keep",
+      "description": "Wall Backing/Blocking for Clubhouse/Dollhouse BabyGap fixture attachment",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.3,
+      "source_reference": "A6-6.2 Detail 7 - Clubhouse/Dollhouse BabyGap; note: provide backing in wall where needed",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 647,
+      "action": "keep",
+      "description": "All Wood Blocking (fire retardant) for fixture and millwork attachment throughout",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.2,
+      "source_reference": "A6-6.2 general note: All wood blocking must be fire retardant",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 648,
+      "action": "keep",
+      "description": "Cashwrap - BabyGap (millwork unit with hex tile field and special border tile inset)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.4,
+      "source_reference": "A6-2.3 Detail 7 - Tile Layout BabyGap Cashwrap; cashwrap unit shown in plan",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 649,
+      "action": "keep",
+      "description": "Wood Flooring (scheduled) - sales floor areas",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.2,
+      "source_reference": "A6-2.3 Details 1, 3, 4 - multiple references to scheduled wood flooring; overall SF not shown on these sheets",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 650,
+      "action": "keep",
+      "description": "Carpet Tile - Sales Floor / Fitting Room areas (scheduled)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.2,
+      "source_reference": "A6-2.3 Details 1, 12; A6-3.8 elevations; overall SF not dimensioned on detail sheets",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 651,
+      "action": "keep",
+      "description": "Hex Tile Field - BabyGap Cashwrap inset area",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.2,
+      "source_reference": "A6-2.3 Detail 7 - Tile Layout BabyGap Cashwrap; field area shown but not dimensioned",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 652,
+      "action": "keep",
+      "description": "Hex Tile Special Border - BabyGap Cashwrap inset perimeter",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.2,
+      "source_reference": "A6-2.3 Detail 7 - Tile Layout BabyGap Cashwrap; border shown but not dimensioned",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 653,
+      "action": "keep",
+      "description": "Concrete Underlayment / Leveling Patch at wood floor replacement areas",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.2,
+      "source_reference": "A6-2.3 Detail 3 - Transition at Wood Inset notes; slope in all directions as required",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 654,
+      "action": "keep",
+      "description": "Epoxy Strip at wood/concrete transition (bolt wood floor to receive strip)",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.2,
+      "source_reference": "A6-2.3 Detail 3 - Transition at Wood Inset notes",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 655,
+      "action": "keep",
+      "description": "Shelving unit - wall-mounted, single occupancy toilet room (labeled 'SHELVING' on elevation A)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.5,
+      "source_reference": "A6-5, Sheet 1, Elevation A - Single Occupancy Toilet Room, p28",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 656,
+      "action": "keep",
+      "description": "Soap dispenser - remove, clean, reinstall (wall-mounted accessory, carpentry blocking may be required)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.5,
+      "source_reference": "A6-5, Sheet 1, Elevation B note - 'SOAP DISPENSER - REMOVE, CLEAN, REINSTALL', p28",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 657,
+      "action": "keep",
+      "description": "Access panel - carpentry/blocking for wall access panel installation",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.4,
+      "source_reference": "A6-5, Sheet 1, Elevation B note - 'ACCESS PANEL', p28",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 658,
+      "action": "keep",
+      "description": "Marble wainscot/tile base - remove and replace with current spec of glass mosaic tiles on plumbing walls (1-3 walls); patch and paint remaining drywall",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.3,
+      "source_reference": "A6-5, Sheet 1, Elevation C note - 'MARBLE - REMOVE, REPLACE WITH CURRENT SPEC OF GLASS MOSAIC TILES ON PLUMBING WALLS (1-3 WALLS)'; no explicit dimensions given, p28",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 659,
+      "action": "keep",
+      "description": "Coat hook - tip check for secure attachment, replace if broken/chipped (wall blocking/carpentry)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.4,
+      "source_reference": "A6-5, Sheet 1, Elevation D note - 'COAT HOOK, TIP - CHECK FOR SECURE ATTACHMENT, REPLACE IF BROKEN/CHIPPED', p28",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 660,
+      "action": "keep",
+      "description": "Feminine napkin disposal unit - remove for wall cleaning/tile install, reinstall (blocking/carpentry interface)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.4,
+      "source_reference": "A6-5, Sheet 1, Elevation A note - 'FEMININE NAPKIN DISPOSAL - WOMEN'S ONLY - REMOVE FOR WALL CLEANING/TILE INSTALL, THEN REINSTALL', p28",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 661,
+      "action": "keep",
+      "description": "Double toilet paper dispenser - remove for wall cleaning/tile install, reinstall (blocking/carpentry interface)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.4,
+      "source_reference": "A6-5, Sheet 1, Elevation A note - 'DOUBLE TOILET PAPER DISPENSER - REMOVE FOR WALL CLEANING/TILE INSTALL, THEN REINSTALL', p28",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 662,
+      "action": "keep",
+      "description": "Baby changing unit - remove, clean, check moving parts; remove if blocking; same orientation reinstall (wall blocking/carpentry)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.4,
+      "source_reference": "A6-5, Sheet 1, Elevation C note - 'BABY CHANGING UNIT - REMOVE, CLEAN, CHECK MOVING PARTS; REMOVE IF BLOCKING; SAME ORIENTATION', p28",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 663,
+      "action": "keep",
+      "description": "Trash disposal unit - remove, clean, check moving parts; remove if blocking; same orientation reinstall (wall blocking/carpentry)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.4,
+      "source_reference": "A6-5, Sheet 1, Elevation C note - 'TRASH DISPOSAL UNIT - REMOVE, CLEAN, CHECK MOVING PARTS; REMOVE IF BLOCKING; SAME ORIENTATION', p28",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 664,
+      "action": "keep",
+      "description": "Mirror - remove, check for cracks, reinstall (carpentry/blocking interface)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.45,
+      "source_reference": "A6-5, Sheet 1, Elevation B note - 'MIRROR - REMOVE, CHECK FOR CRACKS, REINSTALL', p28",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 665,
+      "action": "keep",
+      "description": "Wall patch and repair as needed (drywall/carpentry backing) - toilet room walls",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.2,
+      "source_reference": "A6-5, Sheet 1, Elevation B note - 'WALL - PATCH AND REPAIR AS NEEDED'; no dimensions given, p28",
+      "reviewer_note": ""
+    }
+  ],
+  "additions": []
+}

@@ -1,0 +1,1178 @@
+{
+  "project_id": "TAKEOFF-37",
+  "run_id": "17bcac82-0f80-4d0b-8db9-ea900b42fb81",
+  "instructions": "Review each line item below. Set action='edit' and change fields to correct them. Set action='delete' to remove an incorrect item. Add new items in the 'additions' list. Leave action='keep' for correct items.",
+  "line_items": [
+    {
+      "line_item_id": 1072,
+      "action": "keep",
+      "description": "Sod - Locally Grown Fescue Type (placed within 24 hours of harvest)",
+      "quantity": 301.0,
+      "unit": "SY",
+      "confidence": 0.95,
+      "source_reference": "Landscape Sheet L-1.pdf, Page 1 - 'AREA OF SOD: 301 SQUARE YARDS'",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1073,
+      "action": "keep",
+      "description": "Thornless Honeylocust Tree - Gleditsia Triacanthos var Inermis 'Sunburst', 2\" Cal., Cont./B&B, Well Branched (Key: GT)",
+      "quantity": 2.0,
+      "unit": "EA",
+      "confidence": 0.95,
+      "source_reference": "Landscape Sheet L-1.pdf, Page 1 - Plant Schedule, TREES section",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1074,
+      "action": "keep",
+      "description": "Green Gem Boxwood Shrub - Buxus Micro Phylla 'Green Gem', 30\" HT., Cont./B&B (Key: BM)",
+      "quantity": 8.0,
+      "unit": "EA",
+      "confidence": 0.95,
+      "source_reference": "Landscape Sheet L-1.pdf, Page 1 - Plant Schedule, SHRUBS section",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1075,
+      "action": "keep",
+      "description": "Repandens English Yew Shrub - Taxus Baccata 'Repandens', 30\" HT., Cont./B&B (Key: TB)",
+      "quantity": 12.0,
+      "unit": "EA",
+      "confidence": 0.95,
+      "source_reference": "Landscape Sheet L-1.pdf, Page 1 - Plant Schedule, SHRUBS section",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1076,
+      "action": "keep",
+      "description": "Shredded Hardwood Mulch for Shrub Beds - 2\" min to 3\" max depth",
+      "quantity": null,
+      "unit": "CY",
+      "confidence": 0.1,
+      "source_reference": "Landscape Sheet L-1.pdf, Page 1 - Landscape Notes / Mulch note; bed area not dimensioned on this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1077,
+      "action": "keep",
+      "description": "Excavation of Planting Beds and Pockets",
+      "quantity": null,
+      "unit": "CY",
+      "confidence": 0.1,
+      "source_reference": "Landscape Sheet L-1.pdf, Page 1 - Landscape Notes 2.B; depth and bed area not quantifiable from this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1078,
+      "action": "keep",
+      "description": "Plant Staking and Layout (trees and shrubs)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Landscape Sheet L-1.pdf, Page 1 - Landscape Notes 2.A; staking required for all trees and shrubs per plan locations",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1079,
+      "action": "keep",
+      "description": "90-Day Plant Maintenance (watering, pruning, weeding, etc.)",
+      "quantity": 90.0,
+      "unit": "DAY",
+      "confidence": 0.85,
+      "source_reference": "Landscape Sheet L-1.pdf, Page 1 - Landscape Notes 4.A; maintenance begins immediately after each plant is installed and continues for 90 days after last plant installed",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1080,
+      "action": "keep",
+      "description": "One-Year Plant Material Warranty / Replacement Guarantee",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.85,
+      "source_reference": "Landscape Sheet L-1.pdf, Page 1 - Landscape Notes 5.B; all plant material shall have a one-year warranty for replacement",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1081,
+      "action": "keep",
+      "description": "Annuals & Perennials (allowance - type and quantity TBD by owner and landscape contractor)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Landscape Sheet L-1.pdf, Page 1 - Annuals & Perennials note; quantities and color palette to be determined between property owner and landscape contractor",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1082,
+      "action": "keep",
+      "description": "Additional Plant Schedule Items (VP, BS, BH, DF, HO, CO, TR, PC, WG, W, M - keys visible on plan but not listed in plant schedule on this chunk)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Landscape Sheet L-1.pdf, Page 1 - Plan symbols visible (BH, DF, HO, CO, TR, PC, WG, W, M, VP, BS) but no corresponding entries in the Plant Schedule on this chunk; may be on additional sheets or schedule truncated",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1083,
+      "action": "keep",
+      "description": "Accessible Parking Spaces (ADA compliant, 96\" wide min car, 132\" wide min van)",
+      "quantity": 2.0,
+      "unit": "EA",
+      "confidence": 0.85,
+      "source_reference": "Sheet A0.10, Page 5/62 - notation '12 ACCESSIBLE PARKING SPACES' with label '4 ACCESSIBLE PARKING SIGNS'; quantity 2 per ADA table (1-25 total parking spaces = 1 required; project likely has <25 spaces based on small oil change facility footprint; however note on sheet reads '12 ACCESSIBLE PARKING SPACES' which may be a detail callout number not a quantity)",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1084,
+      "action": "keep",
+      "description": "Accessible Parking Signs (Van Accessible and standard ISA signs)",
+      "quantity": 4.0,
+      "unit": "EA",
+      "confidence": 0.85,
+      "source_reference": "Sheet A0.10, Page 5/62 - notation '4 ACCESSIBLE PARKING SIGNS' explicitly shown on sheet",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1085,
+      "action": "keep",
+      "description": "Curb Ramps (ADA compliant, 36\" min clear width, 1:12 max slope, with detectable warning surfaces)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.3,
+      "source_reference": "Sheet A0.10, Page 5/62 - detail callout '15 CURB RAMPS' shown; exact count not determinable from this chunk; civil drawings referenced for site layout",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1086,
+      "action": "keep",
+      "description": "Detectable Warning Surfaces (truncated dome pads at curb ramps)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.2,
+      "source_reference": "Sheet A0.10, Page 5/62 - detail callout '2 DETECTABLE WARNING SURFACES'; quantity/area not determinable without civil drawings",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1087,
+      "action": "keep",
+      "description": "Concrete Sidewalks/Walking Surfaces (expansion joints at 15'-0\" OC max, control joints at 5'-0\" OC max)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.2,
+      "source_reference": "Sheet A0.01, Page 4/62 - Site Note 7: 'Concrete walk shall receive expansion joints at 15'-0\" O.C. MAX and control joints at 5'-0\" O.C. MAX'; refer to hardscape plan Sheet A1.60 for quantities",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1088,
+      "action": "keep",
+      "description": "ADA Accessible Route (36\" min clear width, stable/firm/slip-resistant surface)",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.15,
+      "source_reference": "Sheet A0.10, Page 5/62 - Accessible Routes notes; exact routing length not determinable from this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1089,
+      "action": "keep",
+      "description": "Wood Roof Trusses (manufacturer design drawings with Ohio PE/Architect seal - deferred submittal)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Page 1/62 - Rev. E Review Comments, Section 106.1.1 item 2b; truss drawings provided with submittal but quantities not listed in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1090,
+      "action": "keep",
+      "description": "Pipe Guards at New Utility Equipment",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.15,
+      "source_reference": "Sheet A0.01, Page 4/62 - General Note 35: 'Provide pipe guards at new utility equipment as required by utility and governing agencies; verify exact number type and location with utility companies prior to bid'",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1091,
+      "action": "keep",
+      "description": "Fire Lane Markings/Signs/Letters/Painting",
+      "quantity": null,
+      "unit": "LS",
+      "confidence": 0.2,
+      "source_reference": "Sheet A0.01, Page 4/62 - General Note 33: 'Contractor shall verify and provide in bid, all fire lane requirements (signs, letters, painting, etc.) as required by the fire department'",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1092,
+      "action": "keep",
+      "description": "Parking Stall Striping",
+      "quantity": null,
+      "unit": "LS",
+      "confidence": 0.2,
+      "source_reference": "Sheet A0.01, Page 4/62 - Site Note 6: 'All parking stall striping shall be per local jurisdiction standards'; quantity not determinable without civil/site plan from this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1093,
+      "action": "keep",
+      "description": "Temporary Pedestrian and Vehicular Protection Barricades/Guard Rails/Canopies (during construction)",
+      "quantity": null,
+      "unit": "LS",
+      "confidence": 0.2,
+      "source_reference": "Sheet A0.01, Page 4/62 - General Note 32",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1094,
+      "action": "keep",
+      "description": "Monument Sign Base (concrete/stone/brick) - rough-in and final connection by GC",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Sheet A0.01, Page 4/62 - General Note 45: 'Owner's sign vendor will provide monument sign base; general contractor shall provide rough-in and final connection'",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1095,
+      "action": "keep",
+      "description": "Electrical Service Transformer Pad, Primary & Secondary Conduits, and Secondary Cabling",
+      "quantity": null,
+      "unit": "LS",
+      "confidence": 0.2,
+      "source_reference": "Sheet A0.01, Page 4/62 - General Note 44: 'Contractor shall include cost of power company electrical transformer, pad, primary & secondary conduits, and secondary cabling in base bid (when applicable)'",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1096,
+      "action": "keep",
+      "description": "Special Inspections Program - Documentation and Reports to Building Official",
+      "quantity": 1.0,
+      "unit": "LS",
+      "confidence": 0.7,
+      "source_reference": "Pages 1-2/62 - Rev. E Review Comments, Sections 1704.2.1 and 1704.2.4; acknowledged as required prior to construction start",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1097,
+      "action": "keep",
+      "description": "Site Cut & Fill to Attain Finish Grades (including topsoil)",
+      "quantity": null,
+      "unit": "CY",
+      "confidence": 0.15,
+      "source_reference": "Sheet A0.01, Page 4/62 - General Note 43: 'Contractor is responsible for all site cut & fill to attain finish grades; include cost of any topsoil required in addition to that on site in base bid'; quantities on civil drawings not included in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1098,
+      "action": "keep",
+      "description": "Restroom ADA Signage (geometric symbols, tactile characters, Braille - Men's, Women's, or Unisex)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Sheet A0.11, Page 6/62 - Restroom Signs notes and geometric symbol details; count not determinable from this chunk without architectural floor plan",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1099,
+      "action": "keep",
+      "description": "ADA Door Hardware (lever handles, 5 lb max force, 34\"-48\" AFF mount height)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.15,
+      "source_reference": "Sheet A0.11, Page 6/62 - Door Notes items 9-10; count not determinable without door schedule in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1100,
+      "action": "keep",
+      "description": "Ductless Mini Split Indoor Unit - Daikin FTX09AXVJU, 3/4 Ton, Office (DS-1)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.9,
+      "source_reference": "M-1, Ductless Mini Split System Schedule",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1101,
+      "action": "keep",
+      "description": "Air Cooled Condensing Unit - Daikin RX09AXVJU, 3/4 Ton, Office (CU-1)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.9,
+      "source_reference": "M-1, Air Cooled Condensing Unit Schedule",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1102,
+      "action": "keep",
+      "description": "Concrete supporting pad for outdoor condensing unit CU-1",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.8,
+      "source_reference": "M-1, Ductless Mini Split System Schedule, Remark 7",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1103,
+      "action": "keep",
+      "description": "Vibration spring isolators for outdoor condensing unit CU-1 on prefabricated curb",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.8,
+      "source_reference": "M-1, Air Cooled Condensing Unit Schedule, Remark 2",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1104,
+      "action": "keep",
+      "description": "Condensate pump integral to indoor mini split unit DS-1",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.9,
+      "source_reference": "M-1, Ductless Mini Split System Schedule, Remark 8",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1105,
+      "action": "keep",
+      "description": "Exhaust Fan - Greenheck SP-LP0511, Ceiling, Toilet (EF-1), 75 CFM",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.9,
+      "source_reference": "M-1, Fan Schedule",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1106,
+      "action": "keep",
+      "description": "Exhaust Fan - Greenheck SP-LP0511, Ceiling, Back Room (EF-2), 100 CFM",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.9,
+      "source_reference": "M-1, Fan Schedule",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1107,
+      "action": "keep",
+      "description": "Exhaust Fan - Greenheck AER-E20C-610-VG, In-Line, Attic (EF-3), 210 CFM",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.9,
+      "source_reference": "M-1, Fan Schedule",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1108,
+      "action": "keep",
+      "description": "Circulation Fan - Dayton 2LY99, Ceiling, Service Area (CF-1 and CF-2), 1000 CFM each",
+      "quantity": 2.0,
+      "unit": "EA",
+      "confidence": 0.9,
+      "source_reference": "M-1, Fan Schedule",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1109,
+      "action": "keep",
+      "description": "Electric Wall Unit Heater - QMark CWH1101DSF, 1.0 kW, 120V/1Ph, Toilet (EWH-1), Recessed Wall",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.9,
+      "source_reference": "M-1, Unit Heater Schedule",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1110,
+      "action": "keep",
+      "description": "Electric Wall Unit Heater - QMark CWH1202DSF, 2.0 kW, 240V/1Ph, Storage Room (EWH-2), Recessed Wall",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.9,
+      "source_reference": "M-1, Unit Heater Schedule",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1111,
+      "action": "keep",
+      "description": "Gas Unit Heater - Reznor UDX30, 30 MBH, Service Bays (GUH-1, GUH-2), mounted at 12'-0\" AFF",
+      "quantity": 2.0,
+      "unit": "EA",
+      "confidence": 0.9,
+      "source_reference": "M-1, Gas Unit Heater Schedule",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1112,
+      "action": "keep",
+      "description": "Transfer Grille/Duct - Titus 350RL, 10x10, Surface Mounted (TG-1), 210 CFM",
+      "quantity": 2.0,
+      "unit": "EA",
+      "confidence": 0.85,
+      "source_reference": "M-1, Grille and Diffuser Schedule; Plan note TYP. 2",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1113,
+      "action": "keep",
+      "description": "8x8 Transfer Duct (sheet metal)",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.3,
+      "source_reference": "M-1 Mechanical Plan; quantity not dimensioned on available plan",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1114,
+      "action": "keep",
+      "description": "10x4 Exhaust Duct to exterior wall cap (EF-2)",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.3,
+      "source_reference": "M-1, Coded Note 3; length not determinable from available content",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1115,
+      "action": "keep",
+      "description": "6\" diameter round exhaust duct to exterior wall cap (EF-1)",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.3,
+      "source_reference": "M-1, Coded Note 2; length not determinable from available content",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1116,
+      "action": "keep",
+      "description": "4\" diameter flue pipe to concentric adapter at roof (GUH-1, GUH-2)",
+      "quantity": 2.0,
+      "unit": "EA",
+      "confidence": 0.8,
+      "source_reference": "M-1, Coded Note 10",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1117,
+      "action": "keep",
+      "description": "4\" diameter combustion air pipe to concentric adapter at roof (GUH-1, GUH-2)",
+      "quantity": 2.0,
+      "unit": "EA",
+      "confidence": 0.8,
+      "source_reference": "M-1, Coded Note 11",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1118,
+      "action": "keep",
+      "description": "Concentric adapter box at roof for gas unit heater venting/combustion air",
+      "quantity": 2.0,
+      "unit": "EA",
+      "confidence": 0.8,
+      "source_reference": "M-1 Plan, Coded Notes 10 & 11",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1119,
+      "action": "keep",
+      "description": "Floor Drain (FD)",
+      "quantity": 2.0,
+      "unit": "EA",
+      "confidence": 0.75,
+      "source_reference": "Sheet P-2, Plumbing Plans - FD symbols shown in Back Room and service area; additional 3-inch FDs also noted",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1120,
+      "action": "keep",
+      "description": "Condensate drain line insulation (per Coded Note 4 and schedule note)",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.3,
+      "source_reference": "M-1, Coded Note 4 and DS-1 schedule note; length not determinable",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1121,
+      "action": "keep",
+      "description": "Refrigerant line set from outdoor unit (CU-1) to indoor unit (DS-1), insulated",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.3,
+      "source_reference": "M-1, Coded Note 8; length not determinable from available content",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1122,
+      "action": "keep",
+      "description": "Interconnect wiring kit between indoor and outdoor mini split units (DS-1/CU-1)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.85,
+      "source_reference": "M-1, Ductless Mini Split System Schedule, Remark 6",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1123,
+      "action": "keep",
+      "description": "Hanger brackets for indoor mini split unit (DS-1)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.85,
+      "source_reference": "M-1, Ductless Mini Split System Schedule, Remark 7",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1124,
+      "action": "keep",
+      "description": "Programmable thermostat (Energy Star labeled) for mini split DS-1/CU-1",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.9,
+      "source_reference": "M-1, Ductless Mini Split System Schedule, Remark 2",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1125,
+      "action": "keep",
+      "description": "Low ambient control kit for condensing unit CU-1 (down to 0\u00b0F)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.85,
+      "source_reference": "M-1, Air Cooled Condensing Unit Schedule, Remark 3",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1126,
+      "action": "keep",
+      "description": "Anti-short cycle kit and time delay relay for mini split system",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.85,
+      "source_reference": "M-1, Ductless Mini Split System Schedule, Remark 4",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1127,
+      "action": "keep",
+      "description": "Insulated subbase for gas unit heaters GUH-1 and GUH-2",
+      "quantity": 2.0,
+      "unit": "EA",
+      "confidence": 0.8,
+      "source_reference": "M-1, Coded Note 9",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1128,
+      "action": "keep",
+      "description": "Roof curb (18-gauge galvanized, R-8 minimum insulation) for mechanical roof penetrations",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.3,
+      "source_reference": "M-2, Section Q - Roof Curbs; quantity not determinable from available content",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1129,
+      "action": "keep",
+      "description": "HVAC duct insulation (per Section 230700) - supply and return ductwork",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.2,
+      "source_reference": "M-2, Section 230700 HVAC Insulation; no quantities determinable from this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1130,
+      "action": "keep",
+      "description": "Pipe sleeves (Schedule 40 steel) at floor and wall penetrations",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "M-2 (Page 33/62), Section 230510 F - Pipe Sleeves; quantity not determinable",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1131,
+      "action": "keep",
+      "description": "Testing, Adjusting and Balancing (TAB) by independent AABC or NEBB certified contractor",
+      "quantity": 1.0,
+      "unit": "LS",
+      "confidence": 0.9,
+      "source_reference": "M-2, Section 200593 - Testing, Adjusting and Balancing",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1132,
+      "action": "keep",
+      "description": "Duct leakage test report by independent AABC or NEBB contractor",
+      "quantity": 1.0,
+      "unit": "LS",
+      "confidence": 0.9,
+      "source_reference": "M-2, Section 200593 Item 7",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1133,
+      "action": "keep",
+      "description": "Exhaust wall cap for EF-1, 6\" diameter (by fan manufacturer)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.85,
+      "source_reference": "M-1, Coded Note 2",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1134,
+      "action": "keep",
+      "description": "Exhaust wall cap for EF-2, 10x4 duct (by fan manufacturer)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.85,
+      "source_reference": "M-1, Coded Note 3",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1135,
+      "action": "keep",
+      "description": "Condensate drain line routed in wall and roof truss space (EWH-1 / DS-1 area)",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.25,
+      "source_reference": "M-1, Coded Note 4; length not determinable",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1136,
+      "action": "keep",
+      "description": "General Contractor - platforms and walking surfaces for mechanical unit access/maintenance",
+      "quantity": null,
+      "unit": "LS",
+      "confidence": 0.4,
+      "source_reference": "M-1, HVAC General Note 22; scope requires GC coordination, quantity not defined",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1137,
+      "action": "keep",
+      "description": "Building - New Oil Change Facility (single story)",
+      "quantity": 1715.0,
+      "unit": "SF",
+      "confidence": 0.95,
+      "source_reference": "Sheet C2 - Site Layout, Building Summary: Building Area 1,715 S.F. +/-",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1138,
+      "action": "keep",
+      "description": "Total Site Area",
+      "quantity": 30072.0,
+      "unit": "SF",
+      "confidence": 0.95,
+      "source_reference": "Sheet C2 - Site Layout, Development Summary: Total Site Area 30,072.17 +/- SQ. FT.",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1139,
+      "action": "keep",
+      "description": "Lot Coverage (building and paved area)",
+      "quantity": 12532.0,
+      "unit": "SF",
+      "confidence": 0.9,
+      "source_reference": "Sheet C2 - Site Layout, Development Summary: Lot Coverage 12,531.60 SF (42%)",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1140,
+      "action": "keep",
+      "description": "Demolition - Remove Existing Building and Canopy, Foundation, Service Utilities, and All Other Existing Improvements",
+      "quantity": 1.0,
+      "unit": "LS",
+      "confidence": 0.85,
+      "source_reference": "Sheet C1 - Demolition Plan, Construction Legend and Parcel Notes",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1141,
+      "action": "keep",
+      "description": "Asphalt Pavement Removal (demolition)",
+      "quantity": null,
+      "unit": "SY",
+      "confidence": 0.2,
+      "source_reference": "Sheet C1 - Demolition Plan; areas shown on plan but exact quantities not provided in text",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1142,
+      "action": "keep",
+      "description": "Concrete Pavement Removal (demolition)",
+      "quantity": null,
+      "unit": "SY",
+      "confidence": 0.2,
+      "source_reference": "Sheet C1 - Demolition Plan; concrete pavement to be removed shown on plan, quantity not stated",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1143,
+      "action": "keep",
+      "description": "Concrete Sidewalk Removal (demolition)",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.2,
+      "source_reference": "Sheet C1 - Demolition Plan; concrete sidewalk to be removed shown on plan, quantity not stated",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1144,
+      "action": "keep",
+      "description": "Sign Removal (existing signage)",
+      "quantity": 2.0,
+      "unit": "EA",
+      "confidence": 0.4,
+      "source_reference": "Sheet C1 - Demolition Plan; two sign removal callouts visible in legend/plan, exact count estimated from legend references",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1145,
+      "action": "keep",
+      "description": "Light Pole Removal (existing)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Sheet C1 - Demolition Plan; light poles to be removed noted, count not extractable from text",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1146,
+      "action": "keep",
+      "description": "Parking Spaces - Standard (new construction)",
+      "quantity": 6.0,
+      "unit": "EA",
+      "confidence": 0.85,
+      "source_reference": "Sheet C2 - Site Layout, Development Summary: 6 spaces provided (1 ADA + 5 standard)",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1147,
+      "action": "keep",
+      "description": "ADA Accessible Parking Space",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.9,
+      "source_reference": "Sheet C2 - Site Layout, Development Summary: 1 ADA space minimum required",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1148,
+      "action": "keep",
+      "description": "Pavement Markings - Stripes, Directional Arrows (white paint, two coats)",
+      "quantity": null,
+      "unit": "LS",
+      "confidence": 0.3,
+      "source_reference": "Sheet C2 - Site Layout, General Notes #9; quantity not determinable from text",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1149,
+      "action": "keep",
+      "description": "Handicap Symbol Pavement Marking (per local code colors)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.5,
+      "source_reference": "Sheet C2 - Site Layout, General Notes #9",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1150,
+      "action": "keep",
+      "description": "Topsoil - Unpaved areas to receive minimum 4-inch topsoil",
+      "quantity": null,
+      "unit": "CY",
+      "confidence": 0.2,
+      "source_reference": "Sheet C2 - Site Layout, General Notes #8; unpaved area quantity not determinable from text",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1151,
+      "action": "keep",
+      "description": "Seeding / Grass Cover - Unpaved areas (per landscape plans)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.2,
+      "source_reference": "Sheet C2 - Site Layout, General Notes #8; refer to Sheet L1 Landscape Plan",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1152,
+      "action": "keep",
+      "description": "Site Access Point - Driveway onto Abbe Road",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.9,
+      "source_reference": "Sheet C2 - Site Layout, Development Summary: 1 Access Point onto Abbe Road",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1153,
+      "action": "keep",
+      "description": "Concrete Curbing (site curbs per plan)",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.2,
+      "source_reference": "Sheet C2 - Site Layout, General Notes #3: All dimensions involving curb radii shown to face of curb; quantities not stated",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1154,
+      "action": "keep",
+      "description": "Knox Box Key Box (commercial building requirement)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.9,
+      "source_reference": "Sheet C0 - City and Fire Dept Notes, Sheffield Village Fire Prevention Note #1",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1155,
+      "action": "keep",
+      "description": "Fire Extinguishers (placement at end of construction)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Sheet C0 - City and Fire Dept Notes, Sheffield Village Fire Prevention Note #2; quantity not stated",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1156,
+      "action": "keep",
+      "description": "Concrete Housekeeping Pads (4-inch high) for floor-mounted electrical equipment",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.3,
+      "source_reference": "Sheet E6.0 - Electrical Specifications, Section 260050 - Basic Electrical Materials and Methods, Mounting Accessories; quantity not determinable",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1157,
+      "action": "keep",
+      "description": "Plywood Backboard (3/4-inch) for surface-mounted electrical panels and equipment on block walls",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.3,
+      "source_reference": "Sheet E6.0 / E7.0 - Electrical Specifications; Section 262416 and Section 260050; quantity not determinable",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1158,
+      "action": "keep",
+      "description": "Fire Stopping Materials (UL Listed) at penetrations through fire-rated walls, floors, and ceilings",
+      "quantity": null,
+      "unit": "LS",
+      "confidence": 0.3,
+      "source_reference": "Sheet E6.0 - Electrical Specifications, Section 260533 - Execution Note #4; Sheet E7.0 Section 265119 Note P",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1159,
+      "action": "keep",
+      "description": "Transformer Pad (for pad-mount utility transformer per power company requirements)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.6,
+      "source_reference": "Sheet E6.0 - Electrical Specifications, Section 260050 - Electric Service Note #5",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1160,
+      "action": "keep",
+      "description": "Trenching and Backfill for Electrical Primary Service (per power company specifications)",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.2,
+      "source_reference": "Sheet E6.0 - Electrical Specifications, Section 260050 - Electric Service Note #1; quantity not stated",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1161,
+      "action": "keep",
+      "description": "Concrete Encasement for Electrical Service Conduits (where required by power company)",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.2,
+      "source_reference": "Sheet E6.0 - Electrical Specifications, Section 260050 - Electric Service Note #3",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1162,
+      "action": "keep",
+      "description": "Grounding Rod for Outside Lighting Pole (one per pole, with #6 ground wire)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.25,
+      "source_reference": "Sheet E6.0 - Electrical Specifications, Section 260526 - Grounding and Bonding Note B; number of poles not stated in text",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1163,
+      "action": "keep",
+      "description": "Instantaneous Water Heater WH-1, mounted under sink",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.9,
+      "source_reference": "Sheet P-2, Plumbing Plans - Entry/Service Bay area",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1164,
+      "action": "keep",
+      "description": "Instantaneous Water Heater WH-2, mounted above sink in Manager's Office, gas-fired",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.9,
+      "source_reference": "Sheet P-2, Plumbing Plans - Manager's Office",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1165,
+      "action": "keep",
+      "description": "Oil/Water Interceptor - Striem Model OS-25, 25 GPM, polyethylene construction, below or above grade",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.95,
+      "source_reference": "Sheet P-2, Plumbing Plans - oil interceptor specification note",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1166,
+      "action": "keep",
+      "description": "RPZ Backflow Preventer",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.9,
+      "source_reference": "Sheet P-2, Plumbing Plans - incoming water service note",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1167,
+      "action": "keep",
+      "description": "Pressure Reducing Valve on incoming water service",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.9,
+      "source_reference": "Sheet P-2, Plumbing Plans - incoming water service note",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1168,
+      "action": "keep",
+      "description": "Water Meter (where required) on 1-inch incoming water service",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.8,
+      "source_reference": "Sheet P-2, Plumbing Plans - incoming water service note",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1169,
+      "action": "keep",
+      "description": "1-inch CW Incoming Water Service, invert elevation -48 inches BFF",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.2,
+      "source_reference": "Sheet P-2, Plumbing Plans - incoming water note; length not determinable from this sheet",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1170,
+      "action": "keep",
+      "description": "3/4-inch Cold Water Supply Piping (interior distribution)",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.25,
+      "source_reference": "Sheet P-2, Plumbing Plans - CW distribution lines shown; exact lengths not determinable at this scale",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1171,
+      "action": "keep",
+      "description": "Frost-Proof Hose Bibs (FPHB)",
+      "quantity": 3.0,
+      "unit": "EA",
+      "confidence": 0.8,
+      "source_reference": "Sheet P-2, Plumbing Plans - FPHB symbols shown at entry and manager's office areas",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1172,
+      "action": "keep",
+      "description": "Hose Bib (HB), standard",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.8,
+      "source_reference": "Sheet P-2, Plumbing Plans - HB symbol shown in service bay area",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1173,
+      "action": "keep",
+      "description": "3/4-inch CW stub-out with ball valve at 10 ft AFF, centered between doors",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.9,
+      "source_reference": "Sheet P-2, Plumbing Plans - note: 3/4 inch CW supply with ball valve 3-6 from wall at 10 AFF",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1174,
+      "action": "keep",
+      "description": "Floor Clean Out (FCO)",
+      "quantity": 3.0,
+      "unit": "EA",
+      "confidence": 0.7,
+      "source_reference": "Sheet P-2, Plumbing Plans - FCO symbols shown on sanitary plan",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1175,
+      "action": "keep",
+      "description": "Ground Clean Out (GCO)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.7,
+      "source_reference": "Sheet P-2, Plumbing Plans - GCO symbol shown on sanitary plan",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1176,
+      "action": "keep",
+      "description": "Wall Clean Out (WCO)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.7,
+      "source_reference": "Sheet P-2, Plumbing Plans - WCO symbol shown on sanitary plan",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1177,
+      "action": "keep",
+      "description": "Water Closet (WC) in Toilet Room",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.9,
+      "source_reference": "Sheet P-2, Plumbing Plans - WC symbol in Toilet Room",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1178,
+      "action": "keep",
+      "description": "Lavatory (LAV) in Toilet Room",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.9,
+      "source_reference": "Sheet P-2, Plumbing Plans - LAV symbol in Toilet Room",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1179,
+      "action": "keep",
+      "description": "4-inch PVC Sanitary Sewer, transition from 4-inch to 6-inch at building exit",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.2,
+      "source_reference": "Sheet P-2, Plumbing Plans - sanitary plan note; lengths not determinable from this sheet",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1180,
+      "action": "keep",
+      "description": "3-inch PVC Pit Conduit with long radius sweeps, terminate 1-inch above floor",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.25,
+      "source_reference": "Sheet P-2, Plumbing Plans - pit conduit note in service bay area",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1181,
+      "action": "keep",
+      "description": "2-inch Vent Through Roof (VTR)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.75,
+      "source_reference": "Sheet P-2, Plumbing Plans - 2VTR shown on vent plan",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1182,
+      "action": "keep",
+      "description": "Compressed Air (CA) Piping System - furnish and install (equipment by Owner); piping in service bays",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.2,
+      "source_reference": "Sheet P-2, Plumbing Plans - Note 3: CA equipment furnished by owner, installed by GC; CA symbols shown in service bays",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1183,
+      "action": "keep",
+      "description": "Natural Gas Piping, 3/4-inch, interior distribution to water heaters and unit heaters",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.25,
+      "source_reference": "Sheet P-2, Plumbing Plans - gas piping data note: 50 ft estimated developed length, 80 ft total equivalent length, 60 MBH overall",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1184,
+      "action": "keep",
+      "description": "Gas Meter rough-in and connection per local utility requirements",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.85,
+      "source_reference": "Sheet P-2, Plumbing Plans - gas meter note",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1185,
+      "action": "keep",
+      "description": "Shut-off Valve, Dirt Leg, Gas Cock, and Union at each gas appliance connection (typical)",
+      "quantity": 4.0,
+      "unit": "EA",
+      "confidence": 0.7,
+      "source_reference": "Sheet P-2, Plumbing Plans - typical gas connection note at WH-1, WH-2, GUH-1, GUH-2",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1186,
+      "action": "keep",
+      "description": "Heat Tape on water piping exposed in service bays, attic, and storage room",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.2,
+      "source_reference": "Sheet P-2, Plumbing Plans - Note 1: provide heat tape on all water piping run exposed in service bay, attic, and storage room",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1187,
+      "action": "keep",
+      "description": "Seal all pit penetrations (labor and material)",
+      "quantity": null,
+      "unit": "LS",
+      "confidence": 0.6,
+      "source_reference": "Sheet P-2, Plumbing Plans - Note 4: seal all pit penetrations",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1188,
+      "action": "keep",
+      "description": "Site Photometric Plan - Exterior Lighting Layout (LP-1)",
+      "quantity": null,
+      "unit": "LS",
+      "confidence": 0.1,
+      "source_reference": "Sheet LP-1, Site Photometric Plan - scale 1/16 inch = 1 ft; no fixture counts or quantities visible in this content chunk",
+      "reviewer_note": ""
+    }
+  ],
+  "additions": []
+}

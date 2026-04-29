@@ -1,0 +1,220 @@
+{
+  "project_id": "TAKEOFF-33",
+  "trade_scope": "unknown",
+  "input_files_used": [
+    "IFP and Rev 1 Set Combined.pdf"
+  ],
+  "ai_run": {
+    "run_id": "71e00568-e737-4192-99c6-bbf60fcf8bcc",
+    "tools_or_models_used": [
+      "claude-sonnet-4-6",
+      "pdfplumber",
+      "PyMuPDF",
+      "Pillow"
+    ],
+    "assumptions": [
+      "Trade scope is 'general construction' as stated; line items extracted cover architectural, site, accessibility, and general building elements visible in this chunk.",
+      "This is Chunk 1 of 3; pages 1-4 of 61 are provided. Most quantities are not determinable from cover sheet and accessibility code reference sheets alone.",
+      "The accessibility details pages (G-001.00) appear to be code reference sheets (CBC Chapter 11B), not project-specific drawings with dimensions; therefore no project-specific quantities can be confirmed from these pages.",
+      "Gross Area (8,412 SF) and Sales Area (5,468 SF) are taken from the title block as authoritative project data.",
+      "The project is a tenant improvement/global store fit-out at Vintage Faire Mall, Modesto CA, Series 5 Tier B prototype.",
+      "Quantities for accessibility elements (grab bars, compartments, signs, etc.) are set to null pending review of subsequent drawing chunks which likely contain floor plans and elevations.",
+      "All accessibility items listed are code-required minimums inferred from the accessibility details sheet; actual counts require plan review."
+    ],
+    "warnings": [
+      "Chunk 1 of 3 contains only the cover sheet, site plan reference sheet, and accessibility code reference sheets — no floor plans, reflected ceiling plans, elevations, or specifications are included. The vast majority of takeoff quantities cannot be determined from this chunk.",
+      "Pages 1-4 are primarily administrative/code reference content; almost all line items have null quantities and low confidence.",
+      "The scope of work section on the cover sheet (T-100.00) appears to be largely redacted or illegible in the provided text extraction (bullet points with missing content).",
+      "Remaining 57 pages (chunks 2 and 3) will likely contain the substantive drawing content needed for a complete takeoff.",
+      "Store number 7140, DOB Application No. XXXX — DOB application number appears to be a placeholder.",
+      "Revision 1 dated 07/22/25 reflects LL (Landlord) Comments — scope may be subject to change.",
+      "No structural, MEP, or specialty drawings are confirmed present in this chunk; fire alarm and plumbing items listed are placeholders pending full drawing review.",
+      "Could not parse JSON from response: {\n  \"line_items\": [\n    {\n      \"description\": \"Gross Building Area - Retail Store (Foot Locker, Vintage Faire Mall, Space #L03)\",\n      \"quantity\": 8412,\n      \"unit\": \"SF\",\n      \"confidence\": 0.95,",
+      "Could not parse JSON from response: {\n  \"line_items\": [\n    {\n      \"description\": \"Air Handling Unit (AHU) - York JHE48, 1600 CFM, 15 tons cooling, 5.0 HP fan, 230/1 phase\",\n      \"quantity\": 6,\n      \"unit\": \"EA\",\n      \"confidence\": "
+    ]
+  },
+  "line_items": [
+    {
+      "description": "Gross Building Area - Tenant Space (Space #L03, Vintage Faire Mall)",
+      "quantity": 8412.0,
+      "unit": "SF",
+      "confidence": 0.95,
+      "source_reference": "Page 1/61, T-100.00 Cover Sheet - Gross Area noted as 8,412 SQ. FT."
+    },
+    {
+      "description": "Sales Area - Tenant Space (Space #L03, Vintage Faire Mall)",
+      "quantity": 5468.0,
+      "unit": "SF",
+      "confidence": 0.95,
+      "source_reference": "Page 1/61, T-100.00 Cover Sheet - Sales Area noted as 5,468 SQ. FT."
+    },
+    {
+      "description": "Accessible Parking Space (Car) - per ADA/CBC Chapter 11B requirements, 108\" min wide x 216\" min long",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Pages 3-4/61, G-001.00 Accessibility Details, Section 502.2 - quantity not indicated in documents provided"
+    },
+    {
+      "description": "Accessible Parking Access Aisle - 60\" min wide, marked with blue borderline and hatched lines, 'NO PARKING' painted",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Page 4/61, G-001.00 Accessibility Details, Section 502.3 - quantity not indicated in documents provided"
+    },
+    {
+      "description": "Accessible Parking Identification Sign (International Symbol of Accessibility) - 60\" min AFF to bottom of sign",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Page 4/61, G-001.00 Accessibility Details, Section 502.6 - quantity not indicated in documents provided"
+    },
+    {
+      "description": "Accessible Parking Van Identification Sign - 'van accessible' designation",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Page 4/61, G-001.00 Accessibility Details, Section 502.6 - quantity not indicated in documents provided"
+    },
+    {
+      "description": "Perpendicular Curb Ramp (ADA/CBC compliant) - 1:12 max running slope, 48\" min clear width, detectable warning surface",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Pages 3-4/61, G-001.00 Accessibility Details, Sections 406.2, 406.5.11 - quantity not indicated"
+    },
+    {
+      "description": "Parallel Curb Ramp (ADA/CBC compliant) - 1:12 max running slope, 48\" min turning space at bottom",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Pages 3-4/61, G-001.00 Accessibility Details, Section 406.3 - quantity not indicated"
+    },
+    {
+      "description": "Blended Transition at Curb (ADA/CBC compliant) - 1:20 max running slope",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Pages 3-4/61, G-001.00 Accessibility Details, Section 406.4 - quantity not indicated"
+    },
+    {
+      "description": "Detectable Warning Surface at Curb Ramps and Blended Transitions",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Page 4/61, G-001.00 Accessibility Details, Section 406.5.11 - quantity not indicated"
+    },
+    {
+      "description": "Accessible Route Walking Surface - stable, firm, slip-resistant, max 1:20 running slope, max 1:48 cross slope",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Pages 3-4/61, G-001.00 Accessibility Details, Sections 402, 403 - quantity not determinable from provided pages"
+    },
+    {
+      "description": "Interior Accessible Ramp (where rise exceeds 6\") - 1:12 max slope, 48\" min clear width, handrails, edge protection",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Pages 3-4/61, G-001.00 Accessibility Details, Section 405 - quantity not indicated; existence within space not confirmed in provided pages"
+    },
+    {
+      "description": "Handrail at Ramp - 34\" min to 38\" max height, 1-1/4\" to 2\" dia circular cross section or compliant non-circular, 12\" extensions top and bottom",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.1,
+      "source_reference": "Pages 3-4/61, G-001.00 Accessibility Details, Sections 405.8, 505 - quantity not determinable"
+    },
+    {
+      "description": "Accessible Door Hardware (lever/loop handles, compliant operable parts) - 5 lb max opening force for interior hinged doors",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Pages 3-4/61, G-001.00 Accessibility Details, Sections 404.2.7, 404.2.9 - quantity not indicated in provided pages"
+    },
+    {
+      "description": "Door Vision Light - bottom of glazed panel at 43\" max AFF",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Pages 3-4/61, G-001.00 Accessibility Details, Section 404.2.11 - quantity not indicated"
+    },
+    {
+      "description": "Wheelchair Accessible Toilet Compartment - 60\" min wide x 59\" min deep (floor-mounted WC), side and rear grab bars",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Pages 4/61, G-001.00 Accessibility Details, Sections 604.8.1, 604.8.1.1 - quantity not indicated in provided pages"
+    },
+    {
+      "description": "Ambulatory Accessible Toilet Compartment - 60\" min deep x 35\"-37\" wide",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Page 4/61, G-001.00 Accessibility Details, Section 604.8.2 - quantity not indicated"
+    },
+    {
+      "description": "Grab Bar - Side Wall at Water Closet, 42\" min long, mounted 33\"-36\" AFF",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Page 4/61, G-001.00 Accessibility Details, Sections 604.5.1, 609 - quantity not indicated"
+    },
+    {
+      "description": "Grab Bar - Rear Wall at Water Closet, 36\" min long, mounted 33\"-36\" AFF",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Page 4/61, G-001.00 Accessibility Details, Sections 604.5.2, 609 - quantity not indicated"
+    },
+    {
+      "description": "Toilet Paper Dispenser (ADA compliant) - 7\"-9\" in front of WC centerline, 15\"-48\" AFF",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Page 4/61, G-001.00 Accessibility Details, Section 604.7 - quantity not indicated"
+    },
+    {
+      "description": "Accessible Drinking Fountain - forward approach, knee and toe clearance, spout max 36\" AFF, 4\" min water flow height",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Page 4/61, G-001.00 Accessibility Details, Section 602 - quantity not indicated"
+    },
+    {
+      "description": "Tactile/Raised Character Signage (ADA compliant) - Grade 2 Braille, sans-serif uppercase, 5/8\" to 2\" character height",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Page 4/61, G-001.00 Accessibility Details, Sections 703.2, 703.3 - quantity not indicated"
+    },
+    {
+      "description": "Fire Alarm System - audible and visible alarms per NFPA 72, permanently installed",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Page 4/61, G-001.00 Accessibility Details, Section 702 - quantity/extent not determinable from provided pages"
+    },
+    {
+      "description": "Carpet / Carpet Tile - level loop, textured loop, level cut pile, or level cut/uncut pile; pile height max 1/2\"; securely attached with firm backing",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Page 3/61, G-001.00 Accessibility Details, Section 302.2 - referenced as flooring requirement; actual area not determinable from provided pages"
+    },
+    {
+      "description": "Site Plan (reference only) - Vintage Faire Mall, Space L03, 3401 Dale Rd, Modesto CA 95356",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.9,
+      "source_reference": "Page 2/61, T-110.00 Site Plan Sheet - noted 'For Reference Only'"
+    }
+  ],
+  "evaluation_when_gold_available": {
+    "matched_items": 0,
+    "missing_items": [],
+    "extra_items": [],
+    "quantity_differences": [],
+    "overall_notes": "No gold output available for this challenge project."
+  }
+}

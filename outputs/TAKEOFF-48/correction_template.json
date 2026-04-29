@@ -1,0 +1,328 @@
+{
+  "project_id": "TAKEOFF-48",
+  "run_id": "ced14ae8-2501-4cf9-8f64-fdeb00345a3f",
+  "instructions": "Review each line item below. Set action='edit' and change fields to correct them. Set action='delete' to remove an incorrect item. Add new items in the 'additions' list. Leave action='keep' for correct items.",
+  "line_items": [
+    {
+      "line_item_id": 1040,
+      "action": "keep",
+      "description": "Supply Ceiling Diffuser - Titus TMS, 24x24, Lay-in AC Tile (Mark D-1)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Sheet M2.0, Page 38/45 - Diffusers, Grilles and Registers Schedule; quantity not listed in schedule",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1041,
+      "action": "keep",
+      "description": "Supply Ceiling Diffuser - Titus TMS, 12x12, Lay-in AC Tile with Model TRM Frame (Mark D-2)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Sheet M2.0, Page 38/45 - Diffusers, Grilles and Registers Schedule; quantity not listed in schedule",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1042,
+      "action": "keep",
+      "description": "Return/Exhaust Grille - Titus 50F, Lay-in AC Tile, 1/2x1/2x1 Core (Mark G-1, Varies service)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Sheet M2.0, Page 38/45 - Diffusers, Grilles and Registers Schedule; quantity not listed in schedule",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1043,
+      "action": "keep",
+      "description": "Exhaust Grille - Titus 50F, Surface Mount AC Tile, 1/2x1/2x1 Core (Mark G-2)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Sheet M2.0, Page 38/45 - Diffusers, Grilles and Registers Schedule; quantity not listed in schedule",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1044,
+      "action": "keep",
+      "description": "Galvanized sheet metal rectangular supply/return ductwork (HVAC duct system)",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.1,
+      "source_reference": "Sheet M1.0, Page 37/45 - Mechanical Plan; duct layout shown on plan but linear footage not calculable from text",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1045,
+      "action": "keep",
+      "description": "Round ductwork - galvanized sheet metal",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.1,
+      "source_reference": "Sheet M1.0, Page 37/45 and M2.0, Page 38/45 - Mechanical Plan and duct details",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1046,
+      "action": "keep",
+      "description": "Flexible duct connections at diffusers (min 2 ft, max 5 ft, no more than one 90-degree bend)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Sheet M2.0, Page 38/45 - Flexible Duct detail note",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1047,
+      "action": "keep",
+      "description": "Volume dampers (opposed blade) at diffusers",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Sheet M2.0, Page 38/45 - Diffuser connection detail",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1048,
+      "action": "keep",
+      "description": "Duct insulation with vapor barrier tape at diffuser connections",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Sheet M2.0, Page 38/45 - Supply Air Diffuser detail note",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1049,
+      "action": "keep",
+      "description": "Duct hanger supports - galvanized steel strap hangers per hanger schedule",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Sheet M2.0, Page 38/45 - Duct Hanger Detail and Rectangular Duct Hanger Table; max 10-ft spacing",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1050,
+      "action": "keep",
+      "description": "Seismic bracing for ductwork - angle iron per seismic brace schedule",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Sheet M3.0, Page 39/45 - Seismic Brace Schedule",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1051,
+      "action": "keep",
+      "description": "Duct smoke detector - furnished by Electrical Contractor, installed by Mechanical Contractor",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Sheet M3.0, Page 39/45 - Duct Smoke Detector Detail, Note 1",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1052,
+      "action": "keep",
+      "description": "Turning vanes at duct elbows",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Sheet M2.0, Page 38/45 - Ductwork Details",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1053,
+      "action": "keep",
+      "description": "Drywall mounting frame for ceiling diffusers (24, 20, 18, or 12-inch sizes)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Sheet M3.0, Page 39/45 - Typical Drywall Mounting Frame Detail",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1054,
+      "action": "keep",
+      "description": "Channel reinforcing by GC around diffuser openings in drywall ceiling",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Sheet M3.0, Page 39/45 - Drywall Mounting Frame Detail; note states 'Channel Reinforcing by G.C.'",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1055,
+      "action": "keep",
+      "description": "Thermostat (T) - HVAC control",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Sheet M1.0, Page 37/45 - HVAC Symbol Legend",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1056,
+      "action": "keep",
+      "description": "Remote sensor (S) - HVAC control",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Sheet M1.0, Page 37/45 - HVAC Symbol Legend",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1057,
+      "action": "keep",
+      "description": "Electric water heater - A.O. Smith DEL-6, 2kW, 6-gal storage, 208V/1Ph (Mark HWH-1)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.85,
+      "source_reference": "Sheet P2.0, Page 43/45 - Electrical Water Heaters Schedule; Mark HWH-1, Location: Above LT-1",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1058,
+      "action": "keep",
+      "description": "Expansion tank - Amtrol ST-5, 8-inch dia x 12.5-inch, 150 PSI (Mark ET-1)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.85,
+      "source_reference": "Sheet P2.0, Page 43/45 - Expansion Tanks Schedule; Mark ET-1, serves domestic HW",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1059,
+      "action": "keep",
+      "description": "Domestic cold water piping - Type L copper, ASTM B88",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.1,
+      "source_reference": "Sheet P1.0, Page 42/45 - Piping Material Legend; quantity not visible from text",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1060,
+      "action": "keep",
+      "description": "Sanitary sewer piping above grade - cast iron hubless CISPI 301 or PVC ASTM F1488",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.1,
+      "source_reference": "Sheet P1.0, Page 42/45 - Piping Material Legend; quantity not visible from text",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1061,
+      "action": "keep",
+      "description": "Vent piping above grade - cast iron or copper DWV",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.1,
+      "source_reference": "Sheet P1.0, Page 42/45 - Piping Material Legend and Plumbing Symbol Legend",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1062,
+      "action": "keep",
+      "description": "Cleanouts - wall, grade, and above-ground types",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Sheet P1.0, Page 42/45 - Plumbing Symbol Legend (CO, GCO, WCO)",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1063,
+      "action": "keep",
+      "description": "Ball valves - bronze/brass, threaded, 2-inch and smaller (Jenkins 901A or equal)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Sheet P1.0, Page 42/45 - Valve Schedule",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1064,
+      "action": "keep",
+      "description": "Check valves - bronze, threaded, 2-inch and smaller (Jenkins 4092 or equal)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Sheet P1.0, Page 42/45 - Valve Schedule",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1065,
+      "action": "keep",
+      "description": "Pressure regulating valve (PRV) - domestic water",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Sheet P1.0, Page 42/45 - Plumbing Symbol Legend",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1066,
+      "action": "keep",
+      "description": "Water hammer arrester",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Sheet P2.0, Page 43/45 - Water Hammer Arrester Detail 2",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1067,
+      "action": "keep",
+      "description": "Pipe insulation (fiberglass per specifications)",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.1,
+      "source_reference": "Sheet P2.0, Page 43/45 - Pipe Insulation Detail 3",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1068,
+      "action": "keep",
+      "description": "Restroom plumbing fixtures - water closets (1.28 GPF flushometer valve type)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Sheet P1.0, Page 42/45 - Nonresidential Mandatory Measures / Water Reduction Fixture Flow Rates; Restroom 103 shown on plan",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1069,
+      "action": "keep",
+      "description": "Restroom plumbing fixtures - lavatory faucets nonresidential (0.5 GPM @ 60 PSI)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Sheet P1.0, Page 42/45 - Nonresidential Mandatory Measures; Restroom 103 shown on plan",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1070,
+      "action": "keep",
+      "description": "Urinals (0.125 GPF)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Sheet P1.0, Page 42/45 - Nonresidential Mandatory Measures / Water Reduction Fixture Flow Rates",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 1071,
+      "action": "keep",
+      "description": "Fire sprinkler system (per sprinkler specifications)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Sheet P3.0, Page 44/45 - Sprinkler Specifications; no quantities or head counts visible",
+      "reviewer_note": ""
+    }
+  ],
+  "additions": []
+}

@@ -1,0 +1,940 @@
+{
+  "project_id": "TAKEOFF-37",
+  "trade_scope": "unknown",
+  "input_files_used": [
+    "Landscvape Sheet L-1.pdf",
+    "Take 5 OC Sheffield OH Rev. E 05.30.2025.pdf"
+  ],
+  "ai_run": {
+    "run_id": "17bcac82-0f80-4d0b-8db9-ea900b42fb81",
+    "tools_or_models_used": [
+      "claude-sonnet-4-6",
+      "pdfplumber",
+      "PyMuPDF",
+      "Pillow"
+    ],
+    "assumptions": [
+      "Trade scope is general construction encompassing landscape and site work as shown on Landscape Sheet L-1.",
+      "The plant schedule on this chunk appears truncated; symbols VP (qty 12), BS (qty 4+3), GT (qty 1 additional shown on plan), BH, DF, HO, CO, TR, PC, WG, W, M are visible on the plan drawing but only GT, BM, and TB are listed in the visible plant schedule table.",
+      "Mulch cubic yardage cannot be calculated without knowing the total shrub bed area, which is not dimensioned in this document chunk.",
+      "Sod quantity of 301 SY is taken directly from the noted area on the plan and is considered authoritative per Landscape Note 8.",
+      "The Take 5 OC Sheffield OH Rev. E document content was not included in this chunk; no line items could be extracted from it in this pass.",
+      "Plant staking hardware (stakes, guy wires) included in staking line item as incidental.",
+      "Plastic netting for steep slopes is a conditional item and has not been included as a separate line item due to insufficient information on slope locations and extents.",
+      "Trade scope is 'general construction' as stated; items from all trades visible in documents are captured where relevant to GC scope (site, accessibility, structural, general notes).",
+      "The notation '12 ACCESSIBILE PARKING SPACES' and '4 ACCESSIBLE PARKING SIGNS' on Sheet A0.10 appear to be detail callout bubble numbers (referencing detail numbers on the sheet), not quantities of spaces/signs. However, '4 ACCESSIBLE PARKING SIGNS' is interpreted as a quantity given context.",
+      "This is a new construction Take 5 Oil Change facility (quick-lube automotive service), which is a small commercial building - estimated 1,000-2,000 SF footprint based on typical prototype.",
+      "Civil and landscape drawings referenced throughout (Sheets C-series, L-1) are not fully visible in this chunk; quantities for site concrete, paving, grading, and utilities deferred to those sheets.",
+      "Sheet A1.60 (Hardscape Plan) referenced for concrete walk quantities but not included in this document chunk.",
+      "Chunk 2 of 10 - many quantity-bearing sheets (floor plans, elevations, structural, civil) are likely in other chunks.",
+      "Special inspections are required per OBC and are a GC coordination responsibility per plan notes.",
+      "Trade scope 'general construction' is interpreted broadly to include mechanical/HVAC equipment and systems shown on sheets M-1 and M-2, as these are the only construction documents present in this chunk.",
+      "CF-1 and CF-2 are counted as 2 EA based on the schedule listing 'CF-1, 2' together with a single row.",
+      "TG-1 transfer grille is counted as 2 EA based on the plan notation '(TYP. 2)'.",
+      "Concentric adapter boxes are counted as 2 EA (one per gas unit heater GUH-1 and GUH-2), based on the plan notes.",
+      "Insulated subbase (Coded Note 9) is assumed to apply to GUH-1 and GUH-2 (2 EA).",
+      "Duct lengths for 8x8 transfer duct, 6-inch exhaust duct, 10x4 exhaust duct, condensate lines, and refrigerant lines could not be determined from the available plan content in this chunk.",
+      "Landscape sheet L-1.pdf content was not present in this chunk; no landscape items extracted.",
+      "All HVAC equipment items are assumed to be new furnish-and-install unless otherwise noted.",
+      "The TAB and duct leakage testing are treated as 1 LS each per project.",
+      "Trade scope is 'general construction' as stated; items extracted cover civil/site work, demolition, and general building construction visible in the civil and electrical specification sheets provided.",
+      "Electrical specification items (E6.0, E7.0) are included only at the general construction level (e.g., housekeeping pads, fire stopping, backboards, transformer pad) since these have direct general contractor involvement; detailed electrical quantities (conduit, wire, fixtures) are considered electrical trade scope and excluded.",
+      "Parking count of 6 total (5 standard + 1 ADA) is taken directly from Development Summary table on C2.",
+      "Building area of 1,715 SF and site area of 30,072 SF are taken directly from Development Summary on C2.",
+      "Lot coverage of 12,531.60 SF represents total impervious area (building + paving); actual paving area would be approximately 12,532 - 1,715 = 10,817 SF, but has not been broken out as a separate line item without confirmation.",
+      "Sign removal count of 2 is estimated from two separate callouts visible in the demolition legend description; actual count requires plan review.",
+      "Light pole removal count is not determinable from the text content provided.",
+      "Topsoil, seeding, concrete curbing, and pavement marking quantities require scaled plan measurements not available from text extraction.",
+      "Fire extinguisher quantity requires final building layout and fire marshal review.",
+      "The document chunk is 8 of 10; additional quantities may exist in other chunks.",
+      "Trade scope is 'general construction' as stated, encompassing plumbing rough-in and mechanical rough-in work visible on Sheet P-2.",
+      "Compressed air piping installation is included as GC scope per Note 3 on P-2.",
+      "FPHB count of 3 is based on visible FPHB symbols at entry areas and manager's office; actual count should be verified on full plan.",
+      "Floor drain and clean-out counts are estimated from visible symbols; full plan review may reveal additional fixtures.",
+      "Gas piping developed length of 50 LF is taken directly from the Gas Piping Data table on P-2.",
+      "Shut-off valve/dirt leg/gas cock/union sets assumed one per gas appliance (4 appliances: WH-1, WH-2, GUH-1, GUH-2).",
+      "Sheet LP-1 (Site Photometric Plan) content was present but no fixture quantities were extractable from the provided text.",
+      "Landscape sheet L-1 was referenced in source files but no landscape content was present in this chunk."
+    ],
+    "warnings": [
+      "Plant Schedule on Landscape Sheet L-1 appears incomplete in this chunk - multiple plant symbols are visible on the plan (BH, DF, HO, CO, TR, PC, WG, W, M, VP, BS) that do not have corresponding entries in the schedule table provided; additional schedule data may exist on other sheets or in subsequent chunks.",
+      "Take 5 OC Sheffield OH Rev. E 05.30.2025.pdf content was not rendered/included in this chunk; no takeoff items could be derived from that document in Chunk 1 of 10.",
+      "Contour elevations (688, 689, 687, 886, etc.) are visible but grading/earthwork quantities cannot be calculated without existing and proposed grade surfaces.",
+      "Setback lines (5' Side L.B., 20' B.S.B.L., Front L.B.) are noted but site dimensions are not fully legible, limiting ability to calculate bed or sod areas independently.",
+      "The plan scale is 1\"=20' which could allow scaled area takeoffs, but the digital PDF rendering of coordinates was not sufficient to perform scaling in this chunk.",
+      "Mulch volume cannot be quantified without bed area dimensions.",
+      "VP (12 EA shown on plan) and BS (quantities shown on plan as 4 and 3) are not in the plant schedule table in this chunk - these quantities are read from plan callouts and may be unreliable.",
+      "This is chunk 2 of 10 - the majority of quantity-bearing drawings (floor plan A1.00, site plan, structural sheets, etc.) are likely in other chunks; this chunk is primarily general notes and ADA accessibility detail sheets.",
+      "No actual plan view or dimensioned floor plan visible in this chunk; most quantities cannot be determined and are set to null.",
+      "The notation '12 ACCESSIBILE PARKING SPACES' on Sheet A0.10 is ambiguous - it may be a detail reference number (detail 12 = accessible parking spaces) rather than indicating 12 parking spaces; confidence adjusted accordingly.",
+      "Landscape Sheet L-1.pdf content was not included in the provided document text; no landscape items could be extracted.",
+      "Project notes reference 'California Building Code' sections multiple times despite being an Ohio project - this may indicate a template document with California boilerplate; contractor should verify applicable code jurisdiction.",
+      "Wood truss design drawings are a deferred submittal; truss quantities not determinable from this chunk.",
+      "Electrical scope items (transformer, pad, conduit) are included under GC base bid per Note 44 but exact quantities require electrical and civil drawings.",
+      "Site utility quantities, paving areas, and grading volumes all require civil drawings which are referenced but not present in this chunk.",
+      "Could not parse JSON from response: {\n  \"line_items\": [\n    {\n      \"description\": \"Trash Enclosure - CMU walls with vinyl fence panels, steel posts, metal gates (14'-0\\\" x 10'-0\\\" approx.)\",\n      \"quantity\": 1,\n      \"unit\": \"EA\",\n   ",
+      "Could not parse JSON from response: {\n  \"line_items\": [\n    {\n      \"description\": \"Prefinished Galvanized Metal Coping\",\n      \"quantity\": null,\n      \"unit\": \"LF\",\n      \"confidence\": 0.3,\n      \"source_reference\": \"Sheet A3.00, Keyno",
+      "This chunk (5 of 10) contains primarily HVAC mechanical plan (M-1) and specifications (M-2); no architectural, structural, civil, or landscape data visible — GC general construction items such as concrete, framing, and site work cannot be extracted from this chunk.",
+      "Landscape Sheet L-1.pdf content is referenced in source files but was not present in this chunk's document content.",
+      "Duct run lengths for all ductwork items are not determinable from the available plan description; field measurement or full plan review required.",
+      "Refrigerant line set length between CU-1 and DS-1 is not shown; must be field-verified.",
+      "GUH-2 is listed in the Gas Unit Heater schedule but only GUH-1 and GUH-2 are referenced; confirm total count is 2 EA.",
+      "EWH-2 location noted as 'Storage Room' — confirm this room exists in architectural drawings.",
+      "Roof curb quantity cannot be confirmed without a complete roof plan.",
+      "Section 230700 (HVAC Insulation) references quantities and types to be determined from mechanical drawings not fully visible in this chunk.",
+      "The 3\" FD (floor drain) shown on plan may be under plumbing scope, not mechanical/GC; flagged for trade coordination.",
+      "General Note 22 tasks the GC with providing platforms for mechanical equipment — scope and cost are undefined in this chunk.",
+      "Could not parse JSON from response: {\n  \"line_items\": [\n    {\n      \"description\": \"Water Closet (WC) - American Standard Cadet, floor mounted, with Olsonite #95 seat\",\n      \"quantity\": 1,\n      \"unit\": \"EA\",\n      \"confidence\": 0.8,\n ",
+      "Could not parse JSON from response: {\n  \"line_items\": [\n    {\n      \"description\": \"OSHA approved handrail (guard) system for roof mounted equipment within 10'-0\\\" of roof edge where parapet is less than 42\\\" high\",\n      \"quantity\": nu",
+      "This is chunk 8 of 10 — quantities from other chunks (e.g., grading/drainage, landscape, plumbing, full electrical plans) are not captured here and will be incomplete.",
+      "No SCOPE CONTEXT was provided; general construction scope was inferred from document types (civil site plan, electrical specs, demolition plan).",
+      "Demolition quantities (asphalt area, concrete area, sidewalk LF, light pole count) cannot be determined from text alone — scaled plan measurements are required.",
+      "Landscape plan (L1) and irrigation plan (IR1) are referenced but not included in this chunk; landscape/irrigation takeoff items are not captured.",
+      "Grading and drainage plan (C3) and erosion control plan (C4) are referenced but not included in this chunk; earthwork and erosion control quantities are not captured.",
+      "Sanitary sewer, water, electric, phone, and gas utility plans (C5, C6) are referenced but not included in this chunk.",
+      "The electrical specification sheets (E6.0, E7.0) are specification-only pages with no quantities or schedules; all electrical quantities (panels, fixtures, conduit, wire) require the actual electrical plan sheets.",
+      "Sheet C2 Development Summary shows building height of 19'-10\" (1 story) and building area of 1,715 SF +/- which is consistent with a Take 5 Oil Change prototype.",
+      "Existing building and improvements to be demolished are on parcels #03-00-001-000-054 & 193, owner GJMJ, LTD. — contractor should verify demolition scope includes all structures on both parcels.",
+      "Soil erosion control measures must be installed before demolition can proceed per Demolition Note #2 on C1.",
+      "Structural floor slab thickness must be verified in field before cutting — engineer must be notified if slab exceeds 4 inches per E6.0 specifications.",
+      "Could not parse JSON from response: {\n  \"line_items\": [\n    {\n      \"description\": \"Silt Fence #1 - Light Duty\",\n      \"quantity\": 125,\n      \"unit\": \"LF\",\n      \"confidence\": 0.95,\n      \"source_reference\": \"Erosion Control Sheet C4, P",
+      "This is chunk 10 of 10; quantities for piping lengths and fixture counts should be reconciled against all prior chunks.",
+      "Sheet LP-1 Site Photometric Plan is referenced but no lighting fixture quantities or types are visible in the extracted content.",
+      "Landscape sheet L-1 is listed as a source file but no landscape content appeared in this chunk; landscape takeoff items may be missing.",
+      "Piping lengths (CW, sanitary, gas, CA) cannot be accurately measured from the text extraction alone; scale drawings must be measured directly.",
+      "Number of FPHB units (3) is an estimate based on text symbols; verify against full plan drawing.",
+      "Oil interceptor riser SR-16 option should be confirmed as included or excluded with project team.",
+      "Incoming water service length and site utility connections are not shown on P-2; see site utility plan for continuation.",
+      "Exact routing of vent piping in attic is noted as contractor to verify prior to rough-in per plan notes.",
+      "Vision call failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0.content.0.image.source.base64: image exceeds 5 MB maximum: 5412244 bytes > 5242880 bytes'}, 'request_id': 'req_011CaYm1ym8E7bK3m8xZ7Km3'}"
+    ]
+  },
+  "line_items": [
+    {
+      "description": "Sod - Locally Grown Fescue Type (placed within 24 hours of harvest)",
+      "quantity": 301.0,
+      "unit": "SY",
+      "confidence": 0.95,
+      "source_reference": "Landscape Sheet L-1.pdf, Page 1 - 'AREA OF SOD: 301 SQUARE YARDS'"
+    },
+    {
+      "description": "Thornless Honeylocust Tree - Gleditsia Triacanthos var Inermis 'Sunburst', 2\" Cal., Cont./B&B, Well Branched (Key: GT)",
+      "quantity": 2.0,
+      "unit": "EA",
+      "confidence": 0.95,
+      "source_reference": "Landscape Sheet L-1.pdf, Page 1 - Plant Schedule, TREES section"
+    },
+    {
+      "description": "Green Gem Boxwood Shrub - Buxus Micro Phylla 'Green Gem', 30\" HT., Cont./B&B (Key: BM)",
+      "quantity": 8.0,
+      "unit": "EA",
+      "confidence": 0.95,
+      "source_reference": "Landscape Sheet L-1.pdf, Page 1 - Plant Schedule, SHRUBS section"
+    },
+    {
+      "description": "Repandens English Yew Shrub - Taxus Baccata 'Repandens', 30\" HT., Cont./B&B (Key: TB)",
+      "quantity": 12.0,
+      "unit": "EA",
+      "confidence": 0.95,
+      "source_reference": "Landscape Sheet L-1.pdf, Page 1 - Plant Schedule, SHRUBS section"
+    },
+    {
+      "description": "Shredded Hardwood Mulch for Shrub Beds - 2\" min to 3\" max depth",
+      "quantity": null,
+      "unit": "CY",
+      "confidence": 0.1,
+      "source_reference": "Landscape Sheet L-1.pdf, Page 1 - Landscape Notes / Mulch note; bed area not dimensioned on this chunk"
+    },
+    {
+      "description": "Excavation of Planting Beds and Pockets",
+      "quantity": null,
+      "unit": "CY",
+      "confidence": 0.1,
+      "source_reference": "Landscape Sheet L-1.pdf, Page 1 - Landscape Notes 2.B; depth and bed area not quantifiable from this chunk"
+    },
+    {
+      "description": "Plant Staking and Layout (trees and shrubs)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Landscape Sheet L-1.pdf, Page 1 - Landscape Notes 2.A; staking required for all trees and shrubs per plan locations"
+    },
+    {
+      "description": "90-Day Plant Maintenance (watering, pruning, weeding, etc.)",
+      "quantity": 90.0,
+      "unit": "DAY",
+      "confidence": 0.85,
+      "source_reference": "Landscape Sheet L-1.pdf, Page 1 - Landscape Notes 4.A; maintenance begins immediately after each plant is installed and continues for 90 days after last plant installed"
+    },
+    {
+      "description": "One-Year Plant Material Warranty / Replacement Guarantee",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.85,
+      "source_reference": "Landscape Sheet L-1.pdf, Page 1 - Landscape Notes 5.B; all plant material shall have a one-year warranty for replacement"
+    },
+    {
+      "description": "Annuals & Perennials (allowance - type and quantity TBD by owner and landscape contractor)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Landscape Sheet L-1.pdf, Page 1 - Annuals & Perennials note; quantities and color palette to be determined between property owner and landscape contractor"
+    },
+    {
+      "description": "Additional Plant Schedule Items (VP, BS, BH, DF, HO, CO, TR, PC, WG, W, M - keys visible on plan but not listed in plant schedule on this chunk)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Landscape Sheet L-1.pdf, Page 1 - Plan symbols visible (BH, DF, HO, CO, TR, PC, WG, W, M, VP, BS) but no corresponding entries in the Plant Schedule on this chunk; may be on additional sheets or schedule truncated"
+    },
+    {
+      "description": "Accessible Parking Spaces (ADA compliant, 96\" wide min car, 132\" wide min van)",
+      "quantity": 2.0,
+      "unit": "EA",
+      "confidence": 0.85,
+      "source_reference": "Sheet A0.10, Page 5/62 - notation '12 ACCESSIBLE PARKING SPACES' with label '4 ACCESSIBLE PARKING SIGNS'; quantity 2 per ADA table (1-25 total parking spaces = 1 required; project likely has <25 spaces based on small oil change facility footprint; however note on sheet reads '12 ACCESSIBLE PARKING SPACES' which may be a detail callout number not a quantity)"
+    },
+    {
+      "description": "Accessible Parking Signs (Van Accessible and standard ISA signs)",
+      "quantity": 4.0,
+      "unit": "EA",
+      "confidence": 0.85,
+      "source_reference": "Sheet A0.10, Page 5/62 - notation '4 ACCESSIBLE PARKING SIGNS' explicitly shown on sheet"
+    },
+    {
+      "description": "Curb Ramps (ADA compliant, 36\" min clear width, 1:12 max slope, with detectable warning surfaces)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.3,
+      "source_reference": "Sheet A0.10, Page 5/62 - detail callout '15 CURB RAMPS' shown; exact count not determinable from this chunk; civil drawings referenced for site layout"
+    },
+    {
+      "description": "Detectable Warning Surfaces (truncated dome pads at curb ramps)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.2,
+      "source_reference": "Sheet A0.10, Page 5/62 - detail callout '2 DETECTABLE WARNING SURFACES'; quantity/area not determinable without civil drawings"
+    },
+    {
+      "description": "Concrete Sidewalks/Walking Surfaces (expansion joints at 15'-0\" OC max, control joints at 5'-0\" OC max)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.2,
+      "source_reference": "Sheet A0.01, Page 4/62 - Site Note 7: 'Concrete walk shall receive expansion joints at 15'-0\" O.C. MAX and control joints at 5'-0\" O.C. MAX'; refer to hardscape plan Sheet A1.60 for quantities"
+    },
+    {
+      "description": "ADA Accessible Route (36\" min clear width, stable/firm/slip-resistant surface)",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.15,
+      "source_reference": "Sheet A0.10, Page 5/62 - Accessible Routes notes; exact routing length not determinable from this chunk"
+    },
+    {
+      "description": "Wood Roof Trusses (manufacturer design drawings with Ohio PE/Architect seal - deferred submittal)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Page 1/62 - Rev. E Review Comments, Section 106.1.1 item 2b; truss drawings provided with submittal but quantities not listed in this chunk"
+    },
+    {
+      "description": "Pipe Guards at New Utility Equipment",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.15,
+      "source_reference": "Sheet A0.01, Page 4/62 - General Note 35: 'Provide pipe guards at new utility equipment as required by utility and governing agencies; verify exact number type and location with utility companies prior to bid'"
+    },
+    {
+      "description": "Fire Lane Markings/Signs/Letters/Painting",
+      "quantity": null,
+      "unit": "LS",
+      "confidence": 0.2,
+      "source_reference": "Sheet A0.01, Page 4/62 - General Note 33: 'Contractor shall verify and provide in bid, all fire lane requirements (signs, letters, painting, etc.) as required by the fire department'"
+    },
+    {
+      "description": "Parking Stall Striping",
+      "quantity": null,
+      "unit": "LS",
+      "confidence": 0.2,
+      "source_reference": "Sheet A0.01, Page 4/62 - Site Note 6: 'All parking stall striping shall be per local jurisdiction standards'; quantity not determinable without civil/site plan from this chunk"
+    },
+    {
+      "description": "Temporary Pedestrian and Vehicular Protection Barricades/Guard Rails/Canopies (during construction)",
+      "quantity": null,
+      "unit": "LS",
+      "confidence": 0.2,
+      "source_reference": "Sheet A0.01, Page 4/62 - General Note 32"
+    },
+    {
+      "description": "Monument Sign Base (concrete/stone/brick) - rough-in and final connection by GC",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Sheet A0.01, Page 4/62 - General Note 45: 'Owner's sign vendor will provide monument sign base; general contractor shall provide rough-in and final connection'"
+    },
+    {
+      "description": "Electrical Service Transformer Pad, Primary & Secondary Conduits, and Secondary Cabling",
+      "quantity": null,
+      "unit": "LS",
+      "confidence": 0.2,
+      "source_reference": "Sheet A0.01, Page 4/62 - General Note 44: 'Contractor shall include cost of power company electrical transformer, pad, primary & secondary conduits, and secondary cabling in base bid (when applicable)'"
+    },
+    {
+      "description": "Special Inspections Program - Documentation and Reports to Building Official",
+      "quantity": 1.0,
+      "unit": "LS",
+      "confidence": 0.7,
+      "source_reference": "Pages 1-2/62 - Rev. E Review Comments, Sections 1704.2.1 and 1704.2.4; acknowledged as required prior to construction start"
+    },
+    {
+      "description": "Site Cut & Fill to Attain Finish Grades (including topsoil)",
+      "quantity": null,
+      "unit": "CY",
+      "confidence": 0.15,
+      "source_reference": "Sheet A0.01, Page 4/62 - General Note 43: 'Contractor is responsible for all site cut & fill to attain finish grades; include cost of any topsoil required in addition to that on site in base bid'; quantities on civil drawings not included in this chunk"
+    },
+    {
+      "description": "Restroom ADA Signage (geometric symbols, tactile characters, Braille - Men's, Women's, or Unisex)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Sheet A0.11, Page 6/62 - Restroom Signs notes and geometric symbol details; count not determinable from this chunk without architectural floor plan"
+    },
+    {
+      "description": "ADA Door Hardware (lever handles, 5 lb max force, 34\"-48\" AFF mount height)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.15,
+      "source_reference": "Sheet A0.11, Page 6/62 - Door Notes items 9-10; count not determinable without door schedule in this chunk"
+    },
+    {
+      "description": "Ductless Mini Split Indoor Unit - Daikin FTX09AXVJU, 3/4 Ton, Office (DS-1)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.9,
+      "source_reference": "M-1, Ductless Mini Split System Schedule"
+    },
+    {
+      "description": "Air Cooled Condensing Unit - Daikin RX09AXVJU, 3/4 Ton, Office (CU-1)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.9,
+      "source_reference": "M-1, Air Cooled Condensing Unit Schedule"
+    },
+    {
+      "description": "Concrete supporting pad for outdoor condensing unit CU-1",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.8,
+      "source_reference": "M-1, Ductless Mini Split System Schedule, Remark 7"
+    },
+    {
+      "description": "Vibration spring isolators for outdoor condensing unit CU-1 on prefabricated curb",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.8,
+      "source_reference": "M-1, Air Cooled Condensing Unit Schedule, Remark 2"
+    },
+    {
+      "description": "Condensate pump integral to indoor mini split unit DS-1",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.9,
+      "source_reference": "M-1, Ductless Mini Split System Schedule, Remark 8"
+    },
+    {
+      "description": "Exhaust Fan - Greenheck SP-LP0511, Ceiling, Toilet (EF-1), 75 CFM",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.9,
+      "source_reference": "M-1, Fan Schedule"
+    },
+    {
+      "description": "Exhaust Fan - Greenheck SP-LP0511, Ceiling, Back Room (EF-2), 100 CFM",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.9,
+      "source_reference": "M-1, Fan Schedule"
+    },
+    {
+      "description": "Exhaust Fan - Greenheck AER-E20C-610-VG, In-Line, Attic (EF-3), 210 CFM",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.9,
+      "source_reference": "M-1, Fan Schedule"
+    },
+    {
+      "description": "Circulation Fan - Dayton 2LY99, Ceiling, Service Area (CF-1 and CF-2), 1000 CFM each",
+      "quantity": 2.0,
+      "unit": "EA",
+      "confidence": 0.9,
+      "source_reference": "M-1, Fan Schedule"
+    },
+    {
+      "description": "Electric Wall Unit Heater - QMark CWH1101DSF, 1.0 kW, 120V/1Ph, Toilet (EWH-1), Recessed Wall",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.9,
+      "source_reference": "M-1, Unit Heater Schedule"
+    },
+    {
+      "description": "Electric Wall Unit Heater - QMark CWH1202DSF, 2.0 kW, 240V/1Ph, Storage Room (EWH-2), Recessed Wall",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.9,
+      "source_reference": "M-1, Unit Heater Schedule"
+    },
+    {
+      "description": "Gas Unit Heater - Reznor UDX30, 30 MBH, Service Bays (GUH-1, GUH-2), mounted at 12'-0\" AFF",
+      "quantity": 2.0,
+      "unit": "EA",
+      "confidence": 0.9,
+      "source_reference": "M-1, Gas Unit Heater Schedule"
+    },
+    {
+      "description": "Transfer Grille/Duct - Titus 350RL, 10x10, Surface Mounted (TG-1), 210 CFM",
+      "quantity": 2.0,
+      "unit": "EA",
+      "confidence": 0.85,
+      "source_reference": "M-1, Grille and Diffuser Schedule; Plan note TYP. 2"
+    },
+    {
+      "description": "8x8 Transfer Duct (sheet metal)",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.3,
+      "source_reference": "M-1 Mechanical Plan; quantity not dimensioned on available plan"
+    },
+    {
+      "description": "10x4 Exhaust Duct to exterior wall cap (EF-2)",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.3,
+      "source_reference": "M-1, Coded Note 3; length not determinable from available content"
+    },
+    {
+      "description": "6\" diameter round exhaust duct to exterior wall cap (EF-1)",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.3,
+      "source_reference": "M-1, Coded Note 2; length not determinable from available content"
+    },
+    {
+      "description": "4\" diameter flue pipe to concentric adapter at roof (GUH-1, GUH-2)",
+      "quantity": 2.0,
+      "unit": "EA",
+      "confidence": 0.8,
+      "source_reference": "M-1, Coded Note 10"
+    },
+    {
+      "description": "4\" diameter combustion air pipe to concentric adapter at roof (GUH-1, GUH-2)",
+      "quantity": 2.0,
+      "unit": "EA",
+      "confidence": 0.8,
+      "source_reference": "M-1, Coded Note 11"
+    },
+    {
+      "description": "Concentric adapter box at roof for gas unit heater venting/combustion air",
+      "quantity": 2.0,
+      "unit": "EA",
+      "confidence": 0.8,
+      "source_reference": "M-1 Plan, Coded Notes 10 & 11"
+    },
+    {
+      "description": "Floor Drain (FD)",
+      "quantity": 2.0,
+      "unit": "EA",
+      "confidence": 0.75,
+      "source_reference": "Sheet P-2, Plumbing Plans - FD symbols shown in Back Room and service area; additional 3-inch FDs also noted"
+    },
+    {
+      "description": "Condensate drain line insulation (per Coded Note 4 and schedule note)",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.3,
+      "source_reference": "M-1, Coded Note 4 and DS-1 schedule note; length not determinable"
+    },
+    {
+      "description": "Refrigerant line set from outdoor unit (CU-1) to indoor unit (DS-1), insulated",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.3,
+      "source_reference": "M-1, Coded Note 8; length not determinable from available content"
+    },
+    {
+      "description": "Interconnect wiring kit between indoor and outdoor mini split units (DS-1/CU-1)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.85,
+      "source_reference": "M-1, Ductless Mini Split System Schedule, Remark 6"
+    },
+    {
+      "description": "Hanger brackets for indoor mini split unit (DS-1)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.85,
+      "source_reference": "M-1, Ductless Mini Split System Schedule, Remark 7"
+    },
+    {
+      "description": "Programmable thermostat (Energy Star labeled) for mini split DS-1/CU-1",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.9,
+      "source_reference": "M-1, Ductless Mini Split System Schedule, Remark 2"
+    },
+    {
+      "description": "Low ambient control kit for condensing unit CU-1 (down to 0°F)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.85,
+      "source_reference": "M-1, Air Cooled Condensing Unit Schedule, Remark 3"
+    },
+    {
+      "description": "Anti-short cycle kit and time delay relay for mini split system",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.85,
+      "source_reference": "M-1, Ductless Mini Split System Schedule, Remark 4"
+    },
+    {
+      "description": "Insulated subbase for gas unit heaters GUH-1 and GUH-2",
+      "quantity": 2.0,
+      "unit": "EA",
+      "confidence": 0.8,
+      "source_reference": "M-1, Coded Note 9"
+    },
+    {
+      "description": "Roof curb (18-gauge galvanized, R-8 minimum insulation) for mechanical roof penetrations",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.3,
+      "source_reference": "M-2, Section Q - Roof Curbs; quantity not determinable from available content"
+    },
+    {
+      "description": "HVAC duct insulation (per Section 230700) - supply and return ductwork",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.2,
+      "source_reference": "M-2, Section 230700 HVAC Insulation; no quantities determinable from this chunk"
+    },
+    {
+      "description": "Pipe sleeves (Schedule 40 steel) at floor and wall penetrations",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "M-2 (Page 33/62), Section 230510 F - Pipe Sleeves; quantity not determinable"
+    },
+    {
+      "description": "Testing, Adjusting and Balancing (TAB) by independent AABC or NEBB certified contractor",
+      "quantity": 1.0,
+      "unit": "LS",
+      "confidence": 0.9,
+      "source_reference": "M-2, Section 200593 - Testing, Adjusting and Balancing"
+    },
+    {
+      "description": "Duct leakage test report by independent AABC or NEBB contractor",
+      "quantity": 1.0,
+      "unit": "LS",
+      "confidence": 0.9,
+      "source_reference": "M-2, Section 200593 Item 7"
+    },
+    {
+      "description": "Exhaust wall cap for EF-1, 6\" diameter (by fan manufacturer)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.85,
+      "source_reference": "M-1, Coded Note 2"
+    },
+    {
+      "description": "Exhaust wall cap for EF-2, 10x4 duct (by fan manufacturer)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.85,
+      "source_reference": "M-1, Coded Note 3"
+    },
+    {
+      "description": "Condensate drain line routed in wall and roof truss space (EWH-1 / DS-1 area)",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.25,
+      "source_reference": "M-1, Coded Note 4; length not determinable"
+    },
+    {
+      "description": "General Contractor - platforms and walking surfaces for mechanical unit access/maintenance",
+      "quantity": null,
+      "unit": "LS",
+      "confidence": 0.4,
+      "source_reference": "M-1, HVAC General Note 22; scope requires GC coordination, quantity not defined"
+    },
+    {
+      "description": "Building - New Oil Change Facility (single story)",
+      "quantity": 1715.0,
+      "unit": "SF",
+      "confidence": 0.95,
+      "source_reference": "Sheet C2 - Site Layout, Building Summary: Building Area 1,715 S.F. +/-"
+    },
+    {
+      "description": "Total Site Area",
+      "quantity": 30072.0,
+      "unit": "SF",
+      "confidence": 0.95,
+      "source_reference": "Sheet C2 - Site Layout, Development Summary: Total Site Area 30,072.17 +/- SQ. FT."
+    },
+    {
+      "description": "Lot Coverage (building and paved area)",
+      "quantity": 12532.0,
+      "unit": "SF",
+      "confidence": 0.9,
+      "source_reference": "Sheet C2 - Site Layout, Development Summary: Lot Coverage 12,531.60 SF (42%)"
+    },
+    {
+      "description": "Demolition - Remove Existing Building and Canopy, Foundation, Service Utilities, and All Other Existing Improvements",
+      "quantity": 1.0,
+      "unit": "LS",
+      "confidence": 0.85,
+      "source_reference": "Sheet C1 - Demolition Plan, Construction Legend and Parcel Notes"
+    },
+    {
+      "description": "Asphalt Pavement Removal (demolition)",
+      "quantity": null,
+      "unit": "SY",
+      "confidence": 0.2,
+      "source_reference": "Sheet C1 - Demolition Plan; areas shown on plan but exact quantities not provided in text"
+    },
+    {
+      "description": "Concrete Pavement Removal (demolition)",
+      "quantity": null,
+      "unit": "SY",
+      "confidence": 0.2,
+      "source_reference": "Sheet C1 - Demolition Plan; concrete pavement to be removed shown on plan, quantity not stated"
+    },
+    {
+      "description": "Concrete Sidewalk Removal (demolition)",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.2,
+      "source_reference": "Sheet C1 - Demolition Plan; concrete sidewalk to be removed shown on plan, quantity not stated"
+    },
+    {
+      "description": "Sign Removal (existing signage)",
+      "quantity": 2.0,
+      "unit": "EA",
+      "confidence": 0.4,
+      "source_reference": "Sheet C1 - Demolition Plan; two sign removal callouts visible in legend/plan, exact count estimated from legend references"
+    },
+    {
+      "description": "Light Pole Removal (existing)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Sheet C1 - Demolition Plan; light poles to be removed noted, count not extractable from text"
+    },
+    {
+      "description": "Parking Spaces - Standard (new construction)",
+      "quantity": 6.0,
+      "unit": "EA",
+      "confidence": 0.85,
+      "source_reference": "Sheet C2 - Site Layout, Development Summary: 6 spaces provided (1 ADA + 5 standard)"
+    },
+    {
+      "description": "ADA Accessible Parking Space",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.9,
+      "source_reference": "Sheet C2 - Site Layout, Development Summary: 1 ADA space minimum required"
+    },
+    {
+      "description": "Pavement Markings - Stripes, Directional Arrows (white paint, two coats)",
+      "quantity": null,
+      "unit": "LS",
+      "confidence": 0.3,
+      "source_reference": "Sheet C2 - Site Layout, General Notes #9; quantity not determinable from text"
+    },
+    {
+      "description": "Handicap Symbol Pavement Marking (per local code colors)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.5,
+      "source_reference": "Sheet C2 - Site Layout, General Notes #9"
+    },
+    {
+      "description": "Topsoil - Unpaved areas to receive minimum 4-inch topsoil",
+      "quantity": null,
+      "unit": "CY",
+      "confidence": 0.2,
+      "source_reference": "Sheet C2 - Site Layout, General Notes #8; unpaved area quantity not determinable from text"
+    },
+    {
+      "description": "Seeding / Grass Cover - Unpaved areas (per landscape plans)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.2,
+      "source_reference": "Sheet C2 - Site Layout, General Notes #8; refer to Sheet L1 Landscape Plan"
+    },
+    {
+      "description": "Site Access Point - Driveway onto Abbe Road",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.9,
+      "source_reference": "Sheet C2 - Site Layout, Development Summary: 1 Access Point onto Abbe Road"
+    },
+    {
+      "description": "Concrete Curbing (site curbs per plan)",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.2,
+      "source_reference": "Sheet C2 - Site Layout, General Notes #3: All dimensions involving curb radii shown to face of curb; quantities not stated"
+    },
+    {
+      "description": "Knox Box Key Box (commercial building requirement)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.9,
+      "source_reference": "Sheet C0 - City and Fire Dept Notes, Sheffield Village Fire Prevention Note #1"
+    },
+    {
+      "description": "Fire Extinguishers (placement at end of construction)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Sheet C0 - City and Fire Dept Notes, Sheffield Village Fire Prevention Note #2; quantity not stated"
+    },
+    {
+      "description": "Concrete Housekeeping Pads (4-inch high) for floor-mounted electrical equipment",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.3,
+      "source_reference": "Sheet E6.0 - Electrical Specifications, Section 260050 - Basic Electrical Materials and Methods, Mounting Accessories; quantity not determinable"
+    },
+    {
+      "description": "Plywood Backboard (3/4-inch) for surface-mounted electrical panels and equipment on block walls",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.3,
+      "source_reference": "Sheet E6.0 / E7.0 - Electrical Specifications; Section 262416 and Section 260050; quantity not determinable"
+    },
+    {
+      "description": "Fire Stopping Materials (UL Listed) at penetrations through fire-rated walls, floors, and ceilings",
+      "quantity": null,
+      "unit": "LS",
+      "confidence": 0.3,
+      "source_reference": "Sheet E6.0 - Electrical Specifications, Section 260533 - Execution Note #4; Sheet E7.0 Section 265119 Note P"
+    },
+    {
+      "description": "Transformer Pad (for pad-mount utility transformer per power company requirements)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.6,
+      "source_reference": "Sheet E6.0 - Electrical Specifications, Section 260050 - Electric Service Note #5"
+    },
+    {
+      "description": "Trenching and Backfill for Electrical Primary Service (per power company specifications)",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.2,
+      "source_reference": "Sheet E6.0 - Electrical Specifications, Section 260050 - Electric Service Note #1; quantity not stated"
+    },
+    {
+      "description": "Concrete Encasement for Electrical Service Conduits (where required by power company)",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.2,
+      "source_reference": "Sheet E6.0 - Electrical Specifications, Section 260050 - Electric Service Note #3"
+    },
+    {
+      "description": "Grounding Rod for Outside Lighting Pole (one per pole, with #6 ground wire)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.25,
+      "source_reference": "Sheet E6.0 - Electrical Specifications, Section 260526 - Grounding and Bonding Note B; number of poles not stated in text"
+    },
+    {
+      "description": "Instantaneous Water Heater WH-1, mounted under sink",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.9,
+      "source_reference": "Sheet P-2, Plumbing Plans - Entry/Service Bay area"
+    },
+    {
+      "description": "Instantaneous Water Heater WH-2, mounted above sink in Manager's Office, gas-fired",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.9,
+      "source_reference": "Sheet P-2, Plumbing Plans - Manager's Office"
+    },
+    {
+      "description": "Oil/Water Interceptor - Striem Model OS-25, 25 GPM, polyethylene construction, below or above grade",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.95,
+      "source_reference": "Sheet P-2, Plumbing Plans - oil interceptor specification note"
+    },
+    {
+      "description": "RPZ Backflow Preventer",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.9,
+      "source_reference": "Sheet P-2, Plumbing Plans - incoming water service note"
+    },
+    {
+      "description": "Pressure Reducing Valve on incoming water service",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.9,
+      "source_reference": "Sheet P-2, Plumbing Plans - incoming water service note"
+    },
+    {
+      "description": "Water Meter (where required) on 1-inch incoming water service",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.8,
+      "source_reference": "Sheet P-2, Plumbing Plans - incoming water service note"
+    },
+    {
+      "description": "1-inch CW Incoming Water Service, invert elevation -48 inches BFF",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.2,
+      "source_reference": "Sheet P-2, Plumbing Plans - incoming water note; length not determinable from this sheet"
+    },
+    {
+      "description": "3/4-inch Cold Water Supply Piping (interior distribution)",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.25,
+      "source_reference": "Sheet P-2, Plumbing Plans - CW distribution lines shown; exact lengths not determinable at this scale"
+    },
+    {
+      "description": "Frost-Proof Hose Bibs (FPHB)",
+      "quantity": 3.0,
+      "unit": "EA",
+      "confidence": 0.8,
+      "source_reference": "Sheet P-2, Plumbing Plans - FPHB symbols shown at entry and manager's office areas"
+    },
+    {
+      "description": "Hose Bib (HB), standard",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.8,
+      "source_reference": "Sheet P-2, Plumbing Plans - HB symbol shown in service bay area"
+    },
+    {
+      "description": "3/4-inch CW stub-out with ball valve at 10 ft AFF, centered between doors",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.9,
+      "source_reference": "Sheet P-2, Plumbing Plans - note: 3/4 inch CW supply with ball valve 3-6 from wall at 10 AFF"
+    },
+    {
+      "description": "Floor Clean Out (FCO)",
+      "quantity": 3.0,
+      "unit": "EA",
+      "confidence": 0.7,
+      "source_reference": "Sheet P-2, Plumbing Plans - FCO symbols shown on sanitary plan"
+    },
+    {
+      "description": "Ground Clean Out (GCO)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.7,
+      "source_reference": "Sheet P-2, Plumbing Plans - GCO symbol shown on sanitary plan"
+    },
+    {
+      "description": "Wall Clean Out (WCO)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.7,
+      "source_reference": "Sheet P-2, Plumbing Plans - WCO symbol shown on sanitary plan"
+    },
+    {
+      "description": "Water Closet (WC) in Toilet Room",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.9,
+      "source_reference": "Sheet P-2, Plumbing Plans - WC symbol in Toilet Room"
+    },
+    {
+      "description": "Lavatory (LAV) in Toilet Room",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.9,
+      "source_reference": "Sheet P-2, Plumbing Plans - LAV symbol in Toilet Room"
+    },
+    {
+      "description": "4-inch PVC Sanitary Sewer, transition from 4-inch to 6-inch at building exit",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.2,
+      "source_reference": "Sheet P-2, Plumbing Plans - sanitary plan note; lengths not determinable from this sheet"
+    },
+    {
+      "description": "3-inch PVC Pit Conduit with long radius sweeps, terminate 1-inch above floor",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.25,
+      "source_reference": "Sheet P-2, Plumbing Plans - pit conduit note in service bay area"
+    },
+    {
+      "description": "2-inch Vent Through Roof (VTR)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.75,
+      "source_reference": "Sheet P-2, Plumbing Plans - 2VTR shown on vent plan"
+    },
+    {
+      "description": "Compressed Air (CA) Piping System - furnish and install (equipment by Owner); piping in service bays",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.2,
+      "source_reference": "Sheet P-2, Plumbing Plans - Note 3: CA equipment furnished by owner, installed by GC; CA symbols shown in service bays"
+    },
+    {
+      "description": "Natural Gas Piping, 3/4-inch, interior distribution to water heaters and unit heaters",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.25,
+      "source_reference": "Sheet P-2, Plumbing Plans - gas piping data note: 50 ft estimated developed length, 80 ft total equivalent length, 60 MBH overall"
+    },
+    {
+      "description": "Gas Meter rough-in and connection per local utility requirements",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.85,
+      "source_reference": "Sheet P-2, Plumbing Plans - gas meter note"
+    },
+    {
+      "description": "Shut-off Valve, Dirt Leg, Gas Cock, and Union at each gas appliance connection (typical)",
+      "quantity": 4.0,
+      "unit": "EA",
+      "confidence": 0.7,
+      "source_reference": "Sheet P-2, Plumbing Plans - typical gas connection note at WH-1, WH-2, GUH-1, GUH-2"
+    },
+    {
+      "description": "Heat Tape on water piping exposed in service bays, attic, and storage room",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.2,
+      "source_reference": "Sheet P-2, Plumbing Plans - Note 1: provide heat tape on all water piping run exposed in service bay, attic, and storage room"
+    },
+    {
+      "description": "Seal all pit penetrations (labor and material)",
+      "quantity": null,
+      "unit": "LS",
+      "confidence": 0.6,
+      "source_reference": "Sheet P-2, Plumbing Plans - Note 4: seal all pit penetrations"
+    },
+    {
+      "description": "Site Photometric Plan - Exterior Lighting Layout (LP-1)",
+      "quantity": null,
+      "unit": "LS",
+      "confidence": 0.1,
+      "source_reference": "Sheet LP-1, Site Photometric Plan - scale 1/16 inch = 1 ft; no fixture counts or quantities visible in this content chunk"
+    }
+  ],
+  "evaluation_when_gold_available": {
+    "matched_items": 0,
+    "missing_items": [],
+    "extra_items": [],
+    "quantity_differences": [],
+    "overall_notes": "No gold output available for this challenge project."
+  }
+}

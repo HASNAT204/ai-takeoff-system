@@ -1,0 +1,823 @@
+{
+  "project_id": "TAKEOFF-16",
+  "trade_scope": "Painting; Plumbing",
+  "input_files_used": [
+    "PRASADA NORTH_2412_NEW_250624_PERMIT.pdf"
+  ],
+  "ai_run": {
+    "run_id": "fe992bf5-7837-465f-bbf6-1713f11a6655",
+    "tools_or_models_used": [
+      "claude-sonnet-4-6",
+      "pdfplumber",
+      "PyMuPDF",
+      "Pillow"
+    ],
+    "assumptions": [
+      "Trade scope is Painting and Plumbing as stated.",
+      "This is Chunk 1 of 10; detailed plumbing plans (P-100, P-101) and finish/paint schedules (A-121, A-602, A-801–A-804 specs) are not yet available and will likely appear in later chunks.",
+      "The project is a 5,013 SF interior tenant fit-out for Sephora Store #2412 at Prasada North, Surprise, AZ.",
+      "Water closet count of 2 and lavatory count of 2 per code data table are interpreted as the proposed new fixture quantities to be installed.",
+      "Wheel stop painting and ADA parking painting items are exterior site work visible on the site plan sheet G-001.2 and are included under painting scope.",
+      "Tool washing sink (item 27 in backstage schedule) is flagged as Canada-only and likely not applicable to this AZ project.",
+      "Painting quantities for interior walls, ceilings, and partitions cannot be calculated from Chunk 1 alone; finish plan (A-121) and finish schedule (A-602) needed.",
+      "The drain pump requirement is conditional on field verification of sanitary invert; included as a potential line item.",
+      "Plumbing rough-in for Beauty Studio and Skincare Studio included as plumbing scope items per responsibility schedule notes.",
+      "Paint quantities (SF) cannot be calculated from the plan views and notes alone in this chunk; wall heights, perimeters, and door/window openings require full measurement from scaled drawings.",
+      "Total store area is 5,013 SF per multiple sheet titles; Sales Area room tag shows 5401 SF which appears to be a fixture/label number, not SF area.",
+      "Striped tile area in Sales is noted as 3,922 SF for reference on A-122; painting of walls is separate from flooring.",
+      "Plumbing items (Hi-Lo drinking fountain, drain pump, loop vent) are referenced to plumbing drawings not included in this chunk; quantities assumed as 1 EA each based on singular keynote references.",
+      "FRP-1 is a fiberglass reinforced panel product applied to backstage walls to 48\" AFF - included under painting/finishing trade scope as it is a wall finish applied by finish contractor.",
+      "Wallcovering WC-7 and WC-10 are included under painting trade scope as they are typically installed by painting/finish contractors.",
+      "Paint designations P-2, P-3, P-4A, P-4B, P-13, P-15 refer to specific paint colors/finishes listed in a finish schedule not fully visible in this chunk.",
+      "Level 4 and Level 5 GWB finish (drywall finishing) is included under painting trade scope as it is preparatory work typically performed by the painting subcontractor.",
+      "Toilet room and accessible toilet room dimensions are not provided in this chunk; VS-1 flooring SF is estimated as unknown.",
+      "Drain pump for Beauty Studio sink implies a plumbing rough-in connection exists or will be provided.",
+      "Trade scope is Painting and Plumbing as stated; all non-relevant trades (framing, signage, millwork, etc.) have been excluded.",
+      "Two accessible toilet rooms (107 and 108) are present based on plan references on A-401; water closets and lavatories split between the two rooms (1 each per room = 2 total each).",
+      "Kitchen sink in Backstage area (symbol 3 on A-401) is considered a plumbing fixture included in plumbing scope.",
+      "Paint finishes referenced on backstage elevations (P-3, P-13, P-4A, P-15, P-2, PL-1) are included as painting scope items.",
+      "FRP-1 wainscot is a separate finish material (not paint) and has been excluded from painting line items.",
+      "Quantities for painting items could not be calculated from the provided document chunk as room dimensions and full wall elevations are not fully present.",
+      "Hot water and drain line insulation is considered plumbing scope.",
+      "Waterproof membrane under toilet room floors is considered plumbing/wet area prep scope.",
+      "Storefront area is 5,013 SF per project cover sheet notation.",
+      "Painting scope includes all surface coatings, sealers, primers, touch-ups, and protective coatings referenced in the specifications.",
+      "Plumbing scope includes drain lines, water supply connections, and temporary water services referenced in the documents.",
+      "Total tenant area of 5,013 SF noted on drawings (sheet A-801) and used as a reference for potential painted/sealed floor area, but actual painting quantities are not broken out.",
+      "Quantities for most painting items are not determinable from this specification chunk alone — drawing sheets with room finishes schedules and floor plans are needed.",
+      "Plumbing-specific rough-in quantities, fixture counts, and pipe lengths are not included in this specification chunk; a mechanical/plumbing drawing sheet was not present.",
+      "Clear sealer and curing compound are treated as painting-trade items since they are applied coatings.",
+      "Shop paint and field touch-up paint on structural steel, hollow metal, and sheet metal are included under the painting scope.",
+      "Hydraulic cement underlayment primer is included as a painting-adjacent item (applied coating) per painting subcontractor coordination.",
+      "Sealer/water repellent on stone veneer is a painting trade item per typical division of labor.",
+      "Painting trade scope includes all items under Section 099100 (Interior Painting), Section 099113 (Exterior Paint), and painting-related items in other sections (e.g., metal coatings, opaque painted glass, concealed surface priming).",
+      "Plumbing trade scope is specified but no explicit plumbing specification sections (e.g., mechanical/plumbing fixtures, piping, rough-in) appear in this document chunk. Access panels are noted as potentially relevant to plumbing access.",
+      "Overall project area is 5,013 SF per the project area note on the sheet; this is the gross building area and does not directly translate to painted surface areas without further room-by-room breakdown.",
+      "Quantities for all painting items are null because no room schedules, finish schedules with areas, or elevation dimensions are provided in this document chunk.",
+      "The document chunk is specification text (Chunk 6 of 10), not a drawing with measured quantities; takeoff quantities would require reference to drawing sheets.",
+      "Benjamin Moore is specified as the basis of design for paints; substitutions are not indicated as acceptable.",
+      "Painting of concrete masonry, metal, wood, gypsum board, and other substrates is all included under the painting scope per Section 099100.",
+      "The provided drawing sheets (S-100, S-200, S-201, S-300) are structural sheets; they contain minimal painting or plumbing-specific information.",
+      "Project total area is 5,019 SF per title block on S-100 and S-300 - used as basis for rough interior painting area reference.",
+      "Plumbing pipe trench detail on S-201 indicates underground plumbing work is required, but pipe sizes, quantities, and routing are not visible on structural drawings.",
+      "Painting scope likely defined on architectural or finish schedule sheets not included in this batch.",
+      "Plumbing scope likely defined on plumbing/mechanical sheets not included in this batch.",
+      "RTU units shown on S-300 roof framing plan are labeled 'by others' for mechanical; condensate and roof drain plumbing quantities cannot be determined from these sheets."
+    ],
+    "warnings": [
+      "Plumbing plan P-100 and P-101 are referenced in the drawing index but not included in Chunk 1; detailed plumbing fixture counts, pipe sizes, and routing are unavailable.",
+      "Finish schedule (A-602) and paint specifications (A-801 through A-804) are not in Chunk 1; interior paint quantities and paint types/finishes cannot be confirmed.",
+      "The Finish Plan (A-121) is referenced but not included in this chunk; painted wall areas, accent walls, and specialty paint items cannot be quantified.",
+      "Chalkboard paint/magnetic primer area is unquantifiable without backstage floor plan details from A-401/A-402.",
+      "Number of accessible parking stalls and wheel stops requiring painting is not confirmed in the drawings provided; site plan is noted 'for reference only'.",
+      "The drain pump is conditional on field verification per General Note 1 on G-001.1.",
+      "Plumbing accessories schedule referenced as 18/A-403 is not in Chunk 1.",
+      "All plumbing fixture rough-in details, trap sizes, pipe materials, and vent configurations require P-100/P-101 review in later chunks.",
+      "Paint scope for 'mall neutral pier and bulkhead' depends on landlord coordination and actual patched areas - not quantifiable from Chunk 1.",
+      "Exterior painting items (wheel stops, ADA markings) may be landlord scope depending on lease/work letter; work letter tracking on G-001.1 references 07.17.2023 work letter date.",
+      "Paint finish schedule (colors, sheens, manufacturer specs) referenced on sheet A-602 is not included in this chunk - cannot confirm exact product specifications.",
+      "Plumbing drawings are referenced multiple times but not included in this document chunk; full plumbing scope (rough-in, fixtures, connections) cannot be determined from architectural sheets alone.",
+      "Hi-Lo drinking fountain is the only plumbing fixture explicitly called out on architectural plans; additional plumbing fixtures in toilet rooms (107, 108) and break area (103) are likely present but not enumerated in this chunk.",
+      "Beauty Studio sink/plumbing rough-in scope is unclear; only the drain pump is explicitly called out as a plumbing item on architectural drawings.",
+      "Wall paint SF quantities are null throughout due to insufficient dimensional data for wall surfaces in this chunk; full takeoff requires scaled plan measurement or finish schedule square footage data.",
+      "FRP-1 (fiberglass reinforced panels) scope at backstage walls to 48\" AFF is referenced but LF/SF quantities cannot be determined without full backstage wall perimeter dimensions.",
+      "WC-10 wallcovering at Beauty Studio wall - extent/SF cannot be calculated; Beauty Studio wall dimensions are partially shown but full wall schedule not available.",
+      "The document references chilled and hot water lines modification per mechanical drawings - this may or may not fall under plumbing trade depending on project delivery structure.",
+      "Existing roof drain leaders and overflow drains to remain and be protected - GC scope only; no new plumbing work explicitly noted for these items.",
+      "Waterproofing membrane at wet areas (toilet rooms) SF cannot be determined without toilet room dimensions which are not provided in this chunk.",
+      "Drain pump for Beauty Studio sink implies a sink fixture exists but the sink fixture itself is not called out on architectural drawings in this chunk - likely on plumbing drawings.",
+      "Plumbing drawings (P.101 and plumbing sheets) are referenced but not included in this document chunk - fixture specifications, pipe sizes, and detailed quantities are not available.",
+      "Room dimensions for toilet rooms 107 and 108 are not fully legible in this chunk - painting SF quantities for P-2 and PL-1 cannot be calculated.",
+      "Paint color/finish schedule is not included in this chunk - only paint codes (P-2, P-3, P-4A, P-13, P-15) are referenced; full schedule needed for specification of paint products and sheen levels.",
+      "Backstage wall dimensions are partially shown but not fully dimensioned in the provided elevations - P-3 and P-13 SF quantities are estimates only.",
+      "The drinking fountain (symbol 13, A-403) is called out as ADA compliant Hi/Lo unit - confirm with plumbing drawings for exact model and rough-in requirements.",
+      "Mop sink (symbol 10) location and size are referenced to plumbing drawings not included in this chunk.",
+      "General Note 1 on A-403 requires GC to provide fire-rated FSC-certified wood blocking for plumbing accessories - this is carpentry scope but should be coordinated with plumbing.",
+      "Slab penetration sleeves and caulking quantity cannot be determined without plumbing rough-in drawings.",
+      "This is chunk 3 of 10 - additional painting and plumbing items may appear in other chunks (finish schedule, plumbing sheets, RCP, etc.).",
+      "Could not parse JSON from response: {\n  \"line_items\": [\n    {\n      \"description\": \"Paint P-1 - Benjamin Moore ECO Spec WB #373 'Super White' Flat - GWB Ceilings & Soffits\",\n      \"quantity\": null,\n      \"unit\": \"SF\",\n      \"confidence\"",
+      "No painting drawings, finish schedules, or room data sheets were included in this chunk — all painting quantities are null or low-confidence estimates.",
+      "No plumbing drawings, fixture schedules, riser diagrams, or plumbing specifications were present in this chunk — plumbing quantities cannot be determined.",
+      "The document chunk (5 of 10) appears to be primarily general conditions, division 01 specifications, and structural/architectural specs — plumbing and painting divisions (typically 09 and 22) are not present.",
+      "Store area of 5,013 SF noted on sheet A-801 but cannot be used reliably to calculate painting quantities without a finish schedule.",
+      "The mention of 'drain lines for proper slope' in the mechanical inspection checklist is the only direct plumbing reference; no plumbing specification sections were found in this chunk.",
+      "Interior painting specifications (Division 09 Section 099000 or similar) are not present in this chunk — painting scope cannot be fully quantified.",
+      "Multiple referenced drawings (e.g., stone veneer details, door schedules) are not included — quantities for associated painting items cannot be confirmed.",
+      "Curing compound and clear sealer may fall under concrete or flooring trade depending on project labor division — classified under painting here per standard practice but should be confirmed with GC.",
+      "No plumbing-specific specification sections (piping, fixtures, drains, water heaters, etc.) appear in this chunk (Chunk 6 of 10); plumbing items may be in other chunks.",
+      "All painting quantities are null — no finish schedule or room-by-room areas are provided in this chunk. Quantities must be derived from architectural drawings not included here.",
+      "Project area of 5,013 SF is noted on the sheet but represents gross floor area, not painted surface area; do not use directly as painting quantity.",
+      "Interior paint color selections are referenced as 'selected by the Architect' or 'refer to drawings' — full color/finish schedule not present in this chunk.",
+      "Level 5 gypsum board finish areas are not delineated in this chunk; refer to finish schedule on drawings.",
+      "Metal surface areas for industrial maintenance coatings cannot be quantified without structural/steel drawings.",
+      "Access panel quantities are listed as 'as noted on drawings' and 'as required by local code' — no count available in this chunk.",
+      "Opaque painted glass and specialty glass panel quantities require glazing schedule from drawings not present in this chunk.",
+      "The painting specification references multiple substrate types (concrete, masonry, metal, wood, gypsum, plaster, EIFS) — each requires separate surface area takeoff from drawings.",
+      "Could not parse JSON from response: {\n  \"line_items\": [\n    {\n      \"description\": \"Interior wall painting - Gypsum board, first coat: Benjamin Moore Fresh Start #023 primer\",\n      \"quantity\": null,\n      \"unit\": \"SF\",\n      \"confidenc",
+      "Could not parse JSON from response: {\n  \"line_items\": [\n    {\n      \"description\": \"Painting of exposed gas piping on roof with rust-inhibiting paint\",\n      \"quantity\": null,\n      \"unit\": \"LF\",\n      \"confidence\": 0.2,\n      \"source_r",
+      "Could not parse JSON from response: {\n  \"line_items\": [\n    {\n      \"description\": \"Duplex receptacle for drain pump DP-1, GFI circuit breaker connection\",\n      \"quantity\": 1,\n      \"unit\": \"EA\",\n      \"confidence\": 0.85,\n      \"source",
+      "Could not parse JSON from response: {\n  \"line_items\": [\n    {\n      \"description\": \"Painting of electrical conduits (by General Contractor per electrical spec note)\",\n      \"quantity\": null,\n      \"unit\": \"EA\",\n      \"confidence\": 0.1,\n",
+      "NO painting or plumbing-specific drawings are included in the provided pages (S-100, S-200, S-201, S-300 are all structural sheets). Quantities for both trades cannot be determined from these sheets.",
+      "Painting takeoff requires architectural finish plans, room schedules, and elevation sheets - none provided.",
+      "Plumbing takeoff requires plumbing plans, fixture schedules, and riser diagrams - none provided.",
+      "Detail A on S-201 shows a pipe and trench parallel to footing, confirming underground plumbing exists, but routing length, pipe diameter, and number of runs are not determinable from this sheet.",
+      "All line items set to null quantity due to insufficient scope-relevant information in the provided structural drawing pages.",
+      "Recommend requesting architectural, plumbing, and finish schedule sheets for a proper takeoff of Painting and Plumbing trades."
+    ]
+  },
+  "line_items": [
+    {
+      "description": "Paint - Interior walls and partitions (general painting scope per responsibility schedule item 21)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.2,
+      "source_reference": "G-002, Responsibility Schedule Item #21 (PAINT); quantity not determinable from Chunk 1 - wall areas require construction plan and finish schedule review"
+    },
+    {
+      "description": "Paint - Precast concrete wheel stop, white, (2) coats typical",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "G-001.2, Detail 4 - Precast Concrete Wheel Stop note; quantity not shown in Chunk 1"
+    },
+    {
+      "description": "Paint - Accessible parking stall border and symbol, 'Traffic White' (2) coats typical",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "G-001.2, Detail 1 - Painted Accessibility Symbol; quantity of stalls not confirmed in Chunk 1"
+    },
+    {
+      "description": "Paint - 4\" wide 'Traffic Blue' paint line at accessible stall and path of travel, (2) coats typical",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.2,
+      "source_reference": "G-001.2, Detail 3 - General ADA Parking Stall Details; linear footage not determinable from Chunk 1"
+    },
+    {
+      "description": "Paint - 'Traffic Blue' background on accessible parking pipe post/bollard, (2) coats typical",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "G-001.2, Detail 5 - Accessible Van Parking Signage; quantity not confirmed"
+    },
+    {
+      "description": "Paint - 12\" min. high lettering painted white (2) coats at accessible parking stalls",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "G-001.2, Detail 3 - General ADA Parking Stall Details"
+    },
+    {
+      "description": "Chalkboard paint / Magnetic primer at backstage area",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.2,
+      "source_reference": "G-002, Responsibility Schedule - Stockroom/Break Area/Hallway Item #20 (CHALKBOARD PAINT / MAGNETIC PRIMER); area not determinable from Chunk 1"
+    },
+    {
+      "description": "Paint - Mall neutral pier and bulkhead patch, repair and paint per landlord standards",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.15,
+      "source_reference": "G-002, Storefront/Entry Section Item #9; area not determinable from Chunk 1"
+    },
+    {
+      "description": "Water closets (toilets) - new installation",
+      "quantity": 2.0,
+      "unit": "EA",
+      "confidence": 0.8,
+      "source_reference": "G-001.1, Code Data - Plumbing Facilities table: Water Closets Required 1, Proposed 2"
+    },
+    {
+      "description": "Lavatories (sinks) - new installation",
+      "quantity": 2.0,
+      "unit": "EA",
+      "confidence": 0.8,
+      "source_reference": "G-001.1, Code Data - Plumbing Facilities table: Lavatories Required 1, Proposed 2"
+    },
+    {
+      "description": "Mop sink - new installation",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.8,
+      "source_reference": "G-001.1, Code Data - Plumbing Facilities table: Mop Sink Required 1, Proposed 1"
+    },
+    {
+      "description": "Drinking fountain - new installation",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.8,
+      "source_reference": "G-001.1, Code Data - Plumbing Facilities table: Drinking Fountains Required 1, Proposed 1"
+    },
+    {
+      "description": "Kitchen sink at break area millwork",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.6,
+      "source_reference": "G-002, Responsibility Schedule - Stockroom/Break Area/Hallway Items #15 (KITCHEN SINK); one break area shown on plan"
+    },
+    {
+      "description": "Plumbing fixtures at break area and kitchen (general allowance - includes rough-in, supply, waste, vent)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "G-002, Responsibility Schedule - Stockroom/Break Area/Hallway Item #8 (PLUMBING FIXTURES AT BREAK AREA AND KITCHEN); fixture count/types require plumbing plan P-100"
+    },
+    {
+      "description": "Drain pump (if gravity drain cannot be achieved) - verify invert of existing sanitary system",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "G-001.1, General Note #1 under Plumbing: 'Contractor to verify invert of existing sanitary system. If gravity drain can be achieved, omit drain pump...'"
+    },
+    {
+      "description": "Remove existing plumbing fixtures and cap supply, sanitary, and vent lines back to riser/stack",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.3,
+      "source_reference": "D-101, Demolition Key Note #6: 'Existing plumbing fixtures to be removed. Supply, sanitary and/or vent lines to be removed back to the riser/stack and capped.'"
+    },
+    {
+      "description": "Plumbing rough-in for Beauty Studio (plumbing, electrical, conduit for data)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "G-002, Sales Area Responsibility Schedule Item #16: 'GC to provide plumbing, electrical and conduit for data as required'"
+    },
+    {
+      "description": "Plumbing rough-in for Skincare Studio",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "G-002, Sales Area Responsibility Schedule Item #17: 'GC to provide electrical, data and plumbing as required'"
+    },
+    {
+      "description": "Tool washing sink and millwork (Canada locations only - likely N/A for AZ project)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "G-002, Backstage Area Item #27: 'Tool Washing Sink and Millwork - Required at CAN locations only'; project is in Surprise, AZ - likely not applicable"
+    },
+    {
+      "description": "Plumbing stack, riser, and schematics work per P-101",
+      "quantity": null,
+      "unit": "LS",
+      "confidence": 0.1,
+      "source_reference": "G-001.1, Drawing Index: P-101 Plumbing Stack, Riser, and Schematics; details not available in Chunk 1"
+    },
+    {
+      "description": "Plumbing accessories - toilet room accessories (cut sheets required, per accessory schedule 18/A-403)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "G-002, Toilet Room(s) Responsibility Schedule Item #1: Accessories; schedule not visible in Chunk 1"
+    },
+    {
+      "description": "Dyson hand dryer - plumbing/electrical coordination (cut sheets required)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "G-002, Toilet Room(s) Responsibility Schedule Item #4: Dyson Hand Dryer"
+    },
+    {
+      "description": "Recessed hygiene station - GC to provide rough opening and power",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "G-002, Sales Area Responsibility Schedule Item #13"
+    },
+    {
+      "description": "Water cooler / water bubbler (XO Water) - plumbing connection",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.4,
+      "source_reference": "G-002, Backstage Area Responsibility Schedule Item #10 (Water Cooler) and vendor contact for XO Water"
+    },
+    {
+      "description": "Relocate existing service lines (sprinkler main, domestic water, sewer, gas) if required to accommodate new work",
+      "quantity": null,
+      "unit": "LS",
+      "confidence": 0.1,
+      "source_reference": "D-101, General Note #12: 'GC shall relocate any existing service lines such as sprinkler main, domestic water, sewer line, gas line etc., if required'"
+    },
+    {
+      "description": "Paint - Walls below paint line (P-3, flat/eggshell, white/light color) - Sales Area, Hallway, Back-of-House rooms",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.3,
+      "source_reference": "A-121 Finish Plan, A-201 Interior Elevations - P-3 designated at walls below paint line (12'-0\" AFF) in Sales Area, Backstage, Break Room, Stock Room, Office, Hallway; exact SF requires wall perimeter calculations not available in this chunk"
+    },
+    {
+      "description": "Paint - Walls above paint line to deck/beams (P-13, black) - Sales Area open ceiling throughout",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.3,
+      "source_reference": "A-121 Finish Plan, A-201 Interior Elevations - P-13 designated above paint line (12'-0\" AFF) and B.O. deck/beams throughout Sales Area; exact SF not calculable from this chunk"
+    },
+    {
+      "description": "Paint - Accent wall color P-4A (black) at Back Wrap wall below paint line and 6\" linear end panel zones",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.3,
+      "source_reference": "A-121 Finish Plan, A-201 Interior Elevations - P-4A at back wrap wall below PT line; 6\" of wall including blocking at each linear end panel painted P-4A"
+    },
+    {
+      "description": "Paint - Walls P-2 in Toilet Room 107 and Accessible Toilet Room 108 below paint line",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.35,
+      "source_reference": "A-121 Finish Plan - P-2 / FRP-1 at walls in rooms 107 and 108; exact SF not determinable without wall dimensions"
+    },
+    {
+      "description": "Paint - P-15 accent paint (refer to elevations) at specific wall area in Sales Area",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.2,
+      "source_reference": "A-121 Finish Plan - P-15 noted at a specific wall location in Sales Area; no dimensions provided in this chunk"
+    },
+    {
+      "description": "Paint - Structural columns, 4 sides: P-13 above paint line, P-4A below paint line (WC-7 column noted in Sales Area)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.3,
+      "source_reference": "A-121 Finish Plan - Column finish noted as P-13 above PT line / P-4A below PT line; WC-7 also noted at column; column count not fully determinable from this chunk"
+    },
+    {
+      "description": "Paint - FRP-1 corner guards / wall edge treatment at all exposed backstage walls to 48\" AFF (coordinate with FRP scope)",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.2,
+      "source_reference": "A-121 Finish Plan General Note 13 / Key Note 5 - FRP-1 at backstage walls to 48\" AFF; LF not calculable from available data"
+    },
+    {
+      "description": "Paint - Access panels painted to match adjacent wall finish (24\"x24\" Bauco Plus II)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.35,
+      "source_reference": "A-111 Reflected Ceiling Plan note - 24\"x24\" access panel installed above door, paint to match adjacent wall finish; count not determinable from this chunk"
+    },
+    {
+      "description": "Paint - GWB Level 5 finish at Sales Floor walls receiving black/white stripes or semigloss/gloss finishes",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.25,
+      "source_reference": "A-201 General Note 3 - Level 5 finish required at walls within Sales Floor receiving black and white stripes or semigloss/gloss paint; area not quantifiable from this chunk"
+    },
+    {
+      "description": "Paint - GWB Level 4 finish at walls receiving P-4A (black) and full-height P-3 (white)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.25,
+      "source_reference": "A-201 General Note 1 - Level 4 finish at GWB scheduled for P-4A and full-height P-3; area not quantifiable from this chunk"
+    },
+    {
+      "description": "Paint - Existing ceiling patched and repaired to accept new finish; paint per mall standards (open ceiling area)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.25,
+      "source_reference": "A-111 Reflected Ceiling Plan note - Existing ceiling to remain, patch and repair as required to accept new finish, paint per mall standards"
+    },
+    {
+      "description": "Paint - Paper scrim to conceal batt insulation at open ceiling prior to applying paint",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.2,
+      "source_reference": "A-111 Reflected Ceiling Plan note - When existing deck condition contains exposed batt insulation, GC to provide paper scrim to conceal batt insulation prior to applying paint"
+    },
+    {
+      "description": "Primer coat (1 coat) on painted GWB walls - all painted GWB surfaces",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.35,
+      "source_reference": "A-121 Finish Plan General Note 6 - Painting application schedule: 1 coat primer + 2 coats paint finish on GWB"
+    },
+    {
+      "description": "Paint finish coat (2 coats) on painted GWB walls per finish schedule",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.35,
+      "source_reference": "A-121 Finish Plan General Note 6 - Painting application schedule: 2 coats paint finish per finish schedule"
+    },
+    {
+      "description": "Wallcovering WC-10 at Beauty Studio wall (below 9'-6\" AFF), railroad pattern horizontal",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.3,
+      "source_reference": "A-121 Finish Plan, A-201 Interior Elevations - WC-10 at Beauty Studio wall below 9'-6\" AFF; A-201 General Note 2 specifies railroad pattern horizontal; dimensions not fully calculable"
+    },
+    {
+      "description": "Wallcovering WC-7 at columns and storefront exterior elevation walls",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.25,
+      "source_reference": "A-121 Finish Plan (column finish WC-7), A-301.2 Storefront Elevation - WC-7 shown on exterior storefront elevation; SF not determinable"
+    },
+    {
+      "description": "Hi-Lo Drinking Fountain (plumbing) - refer to plumbing drawings; GC to provide blocking in wall",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.7,
+      "source_reference": "A-101 Construction Plan Key Note 6 - Hi-Lo drinking fountain, refer to plumbing drawings and G-004 for accessible installation heights/location; GC to provide blocking in wall as required"
+    },
+    {
+      "description": "Drain pump for Beauty Studio sink - refer to plumbing drawings",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.7,
+      "source_reference": "A-101 Construction Plan Key Note 11 - Drain pump for beauty studio sink, refer to plumbing drawings"
+    },
+    {
+      "description": "Loop vent - Skin Care Studio (plumbing)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.65,
+      "source_reference": "A-102 Architectural Power Plan Symbol Legend - Loop vent (Skin Care Studio), see plumbing drawings; shown on architectural power plan"
+    },
+    {
+      "description": "Waterproofing membrane at wet areas (Toilet Room 107, Accessible Toilet Room 108) - extend minimum 6\" AFF up all walls",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.35,
+      "source_reference": "A-121 Finish Plan Key Note 7 - Provide waterproofing membrane at all wet areas, extend minimum 6\" AFF up all walls; SF not calculable without room dimensions"
+    },
+    {
+      "description": "Vinyl Sheet Flooring VS-1 at Toilet Room 107 and Accessible Toilet Room 108",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.35,
+      "source_reference": "A-121 Finish Plan - VS-1 (vinyl sheet flooring) designated as floor finish in rooms 107 and 108; room SF not provided in this chunk"
+    },
+    {
+      "description": "Domestic water supply/return line relocation or modification as required to accommodate new work",
+      "quantity": null,
+      "unit": "LS",
+      "confidence": 0.2,
+      "source_reference": "D-102 Demolition Plan General Note 12 - GC shall relocate existing service lines including domestic water if required to accommodate new work; scope undefined"
+    },
+    {
+      "description": "Sewer/drain line relocation as required to accommodate new work",
+      "quantity": null,
+      "unit": "LS",
+      "confidence": 0.2,
+      "source_reference": "D-102 Demolition Plan General Note 12 - GC shall relocate existing service lines including sewer line if required; scope undefined"
+    },
+    {
+      "description": "Existing roof and overflow drain leaders to remain - protect during construction",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.25,
+      "source_reference": "A-101 Construction Plan Key Note 19 - Existing roof and overflow drain leaders to remain, GC to protect during construction; count not determinable"
+    },
+    {
+      "description": "Existing chilled and hot water supply/return lines to remain - modify as required for new design per mechanical drawings",
+      "quantity": null,
+      "unit": "LS",
+      "confidence": 0.2,
+      "source_reference": "D-102 Demolition Plan Note 6 - Existing chilled and hot water supply/return lines to remain, modify as required for new design, refer to mechanical drawings"
+    },
+    {
+      "description": "Water Closet (ADA accessible) - per Plumbing Schedule/P.101",
+      "quantity": 2.0,
+      "unit": "EA",
+      "confidence": 0.9,
+      "source_reference": "Sheet A-403, Toilet Accessory Schedule, Symbol 1 - Total Quantity 2"
+    },
+    {
+      "description": "Lavatory - per Plumbing Schedule/P.101",
+      "quantity": 2.0,
+      "unit": "EA",
+      "confidence": 0.9,
+      "source_reference": "Sheet A-403, Toilet Accessory Schedule, Symbol 2 - Total Quantity 2"
+    },
+    {
+      "description": "Mop Sink - per Plumbing Drawings",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.9,
+      "source_reference": "Sheet A-403, Toilet Accessory Schedule, Symbol 10 - Total Quantity 1"
+    },
+    {
+      "description": "ADA Compliant Drinking Fountain (Hi/Lo) with cane detection rails (Bobrick 819298) - per Plumbing Sheets for spec",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.9,
+      "source_reference": "Sheet A-403, Toilet Accessory Schedule, Symbol 13 - Total Quantity 1; Hi/Lo Water Fountain Details on A-403"
+    },
+    {
+      "description": "Kitchen Sink (Backstage area) - per Fixture & Equipment Schedule",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.9,
+      "source_reference": "Sheet A-401, Fixture & Equipment Schedule, Symbol 3 - Quantity 1"
+    },
+    {
+      "description": "Hot water supply line insulation (toilet rooms) - insulate hot water line and drain line, typical",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.2,
+      "source_reference": "Sheet A-403, Toilet Room Elevations note: 'INSULATE HOT WATER LINE & DRAIN LINE, TYP.' - quantity not determinable from drawings provided"
+    },
+    {
+      "description": "Waterproof membrane (30 mil polyethylene cleavage membrane equal to Nobleseal TS) under toilet room floor finish, extend up walls min. 12\" - at both toilet rooms",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.3,
+      "source_reference": "Sheet A-403, General Notes Note 2; toilet room dimensions not explicitly provided in this chunk"
+    },
+    {
+      "description": "Slab penetrations - sleeved and caulked as required (plumbing rough-in)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Sheet A-403, General Notes Note 5 - quantity not determinable from drawings provided"
+    },
+    {
+      "description": "Paint finish P-13 above paint line (12'-0\" AFF to B.O. Deck 17'-0\" AFF) - Backstage/Hallway walls",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.3,
+      "source_reference": "Sheet A-402, Backstage Elevations - P-13 noted above paint line at 12'-0\" AFF; extents not fully dimensioned in this chunk"
+    },
+    {
+      "description": "Paint finish P-3 below paint line (FRP-1 top at 4'-0\" AFF to paint line at 12'-0\" AFF) - Backstage/Hallway walls",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.3,
+      "source_reference": "Sheet A-402, Backstage Elevations - P-3 noted below paint line; extents not fully dimensioned in this chunk"
+    },
+    {
+      "description": "Paint finish P-4A - Storefront canopy area (below paint line at exterior storefront)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.2,
+      "source_reference": "Sheet A-302, Storefront Sections (Exterior) - P-4A below paint line noted; extents not determinable from this chunk"
+    },
+    {
+      "description": "Paint finish P-15 (Chalkboard Paint / Magnetic Primer) - 1 location per Fixture & Equipment Schedule",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.7,
+      "source_reference": "Sheet A-401, Fixture & Equipment Schedule Symbol 14 - Quantity 1; also noted on A-402 Backstage Elevations"
+    },
+    {
+      "description": "Paint finish P-2 (Toilet Room walls - above FRP to ceiling at 8'-0\" AFF)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.3,
+      "source_reference": "Sheet A-403, Toilet Room Elevations - P-2 TYP noted on multiple elevations above FRP-1 wainscot to ceiling; room dimensions not fully provided in this chunk"
+    },
+    {
+      "description": "Paint finish PL-1 (White PL-1) - Toilet Room upper wall/cabinet areas",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.2,
+      "source_reference": "Sheet A-403, Toilet Room Elevations - PL-1 noted on multiple elevation details"
+    },
+    {
+      "description": "Exposed plywood edges painted - GC to paint exposed plywood edges above FRP (mirror blocking area)",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.2,
+      "source_reference": "Sheet A-402, Backstage Elevation note: 'EXPOSED PLYWD EDGES TO BE PAINTED'"
+    },
+    {
+      "description": "Paint touch-up for galvanized surfaces — zinc-rich primer coordinated with painted top coats",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Page 37/58 — Section 051200 Structural Steel Framing, item 10"
+    },
+    {
+      "description": "Low VOC bituminous paint applied to metal surfaces in contact with concrete or masonry",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Page 37/58 — Section 051200 Structural Steel Framing, item 14"
+    },
+    {
+      "description": "Rust-inhibitive shop paint (primer) on hollow metal door frames and steel supports",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Page 37/58 — Section 081113 Hollow Metal Doors and Frames, item 8; also Section 076000 sheet metal supports"
+    },
+    {
+      "description": "Finish paint on hollow metal doors and frames — manufacturer standard rust-inhibitive compatible with finish coat",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Page 37/58 — Section 081113 Hollow Metal Doors and Frames, item 8"
+    },
+    {
+      "description": "Interior vacuum cleaning prior to painting — use HEPA filter vacuums (pre-painting prep)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Page 37/58 — Section 017400 Cleaning and Construction Waste Management, item 10"
+    },
+    {
+      "description": "Repair, patch, and touch-up marred surfaces to specified finish to match adjacent surfaces",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Page 37/58 — Section 017400 Cleaning and Construction Waste Management, item 13"
+    },
+    {
+      "description": "Clear sealer at interior concrete slab locations — Curecrete Chemicals Ashford Formula or Prosoco Consolideck LS or equal",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.2,
+      "source_reference": "Page 37/58 — General notes item D (Clear Sealer at Interior Locations); total tenant area noted as 5,013 SF but sealer area cannot be confirmed without flooring plan"
+    },
+    {
+      "description": "Curing compound — liquid membrane-forming with fugitive dye, ASTM C309 Type I, applied to concrete slab",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.15,
+      "source_reference": "Page 37/58 — General notes item E (Curing Compound)"
+    },
+    {
+      "description": "Sealer/water repellent coating (breather type, non-film forming) applied to stone masonry veneer — per stone supplier recommendation",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Page 37/58 — Section 044313 Stone Masonry Veneer, item 6 and item 15"
+    },
+    {
+      "description": "Shop assembled finish carpentry/woodwork — touch up finish, remove and refinish damaged or soiled areas",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Page 37/58 — Section 062000 Finish Carpentry, item 16"
+    },
+    {
+      "description": "Plumbing drain lines above ceiling — verify proper slope (mechanical above ceiling inspection checklist)",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.1,
+      "source_reference": "Page 37/58 — Mechanical Above Ceiling Inspection Checklist: 'Check drain lines for proper slope'"
+    },
+    {
+      "description": "Temporary water services for drinking and construction purposes during construction period",
+      "quantity": null,
+      "unit": "LS",
+      "confidence": 0.2,
+      "source_reference": "Page 37/58 — Section 015000 Temporary Facilities and Controls, item 6"
+    },
+    {
+      "description": "Water supply — fresh, clean, free of oil for concrete mixing (potable water for construction)",
+      "quantity": null,
+      "unit": "GAL",
+      "confidence": 0.1,
+      "source_reference": "Page 37/58 — General Notes item C (Water specification for concrete)"
+    },
+    {
+      "description": "Hydraulic cement self-leveling underlayment primer — Level-Quick Concentrated Latex Primer by Custom Building Products",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.15,
+      "source_reference": "Page 37/58 — Section 035416 Hydraulic Cement Underlayment, item 4A; area up to 5,013 SF but actual coverage indeterminate without floor plan"
+    },
+    {
+      "description": "Cementitious floor fill (self-leveling underlayment) — Level-Quick Self-Leveling Underlayment by Custom Building Products at hard surface flooring areas and perimeter fixtures out of level",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.2,
+      "source_reference": "Page 37/58 — Section 035416 Hydraulic Cement Underlayment, items 1 and 4B; exact coverage unknown without flooring plan; store area is 5,013 SF"
+    },
+    {
+      "description": "Exterior Paint - 1st Coat: Benjamin Moore Ultra Spec High Build Masonry Primer N609 (47.5 G/L) - Primers/Sealers for High Performance Systems",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Section 099113 - Exterior Paint, Page 38/58; no area quantity provided in this chunk"
+    },
+    {
+      "description": "Exterior Paint - 2nd Coat: Benjamin Moore Exterior Regal Select High Build Low Lustre N401, Super White OC-152 (40 G/L)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Section 099113 - Exterior Paint, Page 38/58; no area quantity provided in this chunk"
+    },
+    {
+      "description": "Interior Paint - Surface Preparation and Painting of exposed interior surfaces (all architectural paints per Section 099100)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Section 099100 - Painting, Page 38/58; overall project area listed as 5,013 SF but interior painted surface area not broken out"
+    },
+    {
+      "description": "Industrial Maintenance Coating - Ferrous Metal: Corotech 100% Solids Epoxy Pre-Primer V155 (surface prep per SSPC-SP6 commercial blast or SSPC-SP2/SP3 if blast not possible)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Section 099113 - Exterior Paint / Industrial Maintenance Coatings - Metal, Page 38/58; no metal surface area quantified"
+    },
+    {
+      "description": "Industrial Maintenance Coating - Ferrous Metal: Corotech Moisture Tolerant Quick Set Epoxy Sealer V156",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Section 099113 - Exterior Paint / Industrial Maintenance Coatings - Metal, Page 38/58; no metal surface area quantified"
+    },
+    {
+      "description": "Industrial Maintenance Coating - Non-Ferrous Metal (Galvanized & Aluminum): Corotech Waterborne Bonding Primer V175",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Section 099113 - Exterior Paint / Non-Ferrous Metal, Page 38/58; no area quantified"
+    },
+    {
+      "description": "Painting - Spot Prime damaged primer areas: Sand smooth, reclean, and spot-prime with compatible primer and finish coats (per door hardware installation notes)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Section 087100 - Door Hardware, Item 16, Page 38/58; extent of damaged primer areas not quantified"
+    },
+    {
+      "description": "Interior Painting - Gypsum Board Level 5 Finish: Thin skim coat of joint compound to entire surface, smooth and free of marks (areas where Level 5 is scheduled)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.2,
+      "source_reference": "Section 092116 - Gypsum Board Assemblies, Item 17, Page 38/58; Level 5 areas not quantified in this chunk"
+    },
+    {
+      "description": "Concealed Aluminum Surface Prime Coat: Low VOC bituminous paint on aluminum surfaces in contact with masonry, concrete, or steel; also prime steel anchor parts",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Section 084113 - Aluminum-Framed Entrances and Storefronts, Item 15, Page 38/58; concealed surface area not quantified"
+    },
+    {
+      "description": "Opaque Painted Glass - ICD High Performance Coatings Opaci-Coat 300 Water-Based Silicone Elastomeric Coating, minimum 6.5 mils DFT (solvent-free, lead-free)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Section 088000 - Glazing, Opaque Painted Glass item, Page 38/58; glass panel area not provided in this chunk"
+    },
+    {
+      "description": "Black or White Glass Panel - Clear glass with opaque painted finish at non-exposed face, 1/4 inch thick, Category II safety backing tape film",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Section 088000 - Glazing, Black or White Glass item, Page 38/58; quantity not stated"
+    },
+    {
+      "description": "Plumbing - Access Doors and Frames: Bauco Plus II Single Leaf Wall and Ceiling Access Panel with concealed touch latch (plumbing access - coordinate with plumbing trade)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Section 083113 - Access Doors and Frames, Page 38/58; quantity and sizes noted as 'as shown on drawings' - drawings not provided in this chunk"
+    },
+    {
+      "description": "Painting - Interior partition walls (light gauge metal stud framing area, estimated finish painting based on 5,019 SF tenant area)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "S-100 General Notes sheet; project area listed as 5,019 SF - no painting scope visible in structural drawings"
+    },
+    {
+      "description": "Plumbing - Trench excavation and backfill for underground pipe (pipe parallel to footing detail)",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.15,
+      "source_reference": "S-201 Details, Detail A - Typical Pipe and Trench Parallel to Footing; dimensions not legible at this resolution"
+    },
+    {
+      "description": "Plumbing - Free-draining gravel at trench pipe bedding",
+      "quantity": null,
+      "unit": "CY",
+      "confidence": 0.1,
+      "source_reference": "S-201 Details, Detail A - Section showing free draining gravel called out at pipe trench"
+    },
+    {
+      "description": "Plumbing - Concrete slab repair / replacement at trench (remove and replace concrete for trench work)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.15,
+      "source_reference": "S-201 Details, Detail A - note references 'remove & replace conc for trench work, 4\" conc slab, VIF'"
+    },
+    {
+      "description": "Plumbing - Underground drain pipe (size not specified in structural drawings)",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.1,
+      "source_reference": "S-201 Details, Detail A - pipe shown in trench section; pipe sizing and routing not provided in structural sheets"
+    },
+    {
+      "description": "Painting - Roof framing / structural steel painting or coating (if required by spec)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "S-300 Roof Framing Plan; no painting callouts visible on structural sheets"
+    }
+  ],
+  "evaluation_when_gold_available": {
+    "matched_items": 0,
+    "missing_items": [],
+    "extra_items": [],
+    "quantity_differences": [],
+    "overall_notes": "No gold output available for this challenge project."
+  }
+}

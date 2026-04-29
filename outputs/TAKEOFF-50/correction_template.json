@@ -1,0 +1,688 @@
+{
+  "project_id": "TAKEOFF-50",
+  "run_id": "cfaf1fdc-8f27-4ab4-b2be-a174763c4c32",
+  "instructions": "Review each line item below. Set action='edit' and change fields to correct them. Set action='delete' to remove an incorrect item. Add new items in the 'additions' list. Leave action='keep' for correct items.",
+  "line_items": [
+    {
+      "line_item_id": 350,
+      "action": "keep",
+      "description": "Porcelain Wall Tile PT-02 (Daltile Color Wheel Classic Color, Matte Arctic White 0790, 6x6) - Staff Toilet Room 3C-170, wall finish all four sides",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.3,
+      "source_reference": "AE-800 Finish Schedules / Finish Schedule (Renovation) - Room 3C-170; PT-02 specified on all four walls and wainscot. Room area = 56 SF; wall SF not calculable without room dimensions.",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 351,
+      "action": "keep",
+      "description": "Porcelain Wall Tile PT-03 (Daltile Color Wheel Classic Color, Matte Arctic White 0790, 4.25x4.25) - Entry 3C-175B accent wall",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.3,
+      "source_reference": "AE-800 Finish Schedules / Finish Schedule (Renovation) - Room 3C-175B (Entry, 32 SF); PT-03 noted on plan. Exact wall area not calculable without room dimensions.",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 352,
+      "action": "keep",
+      "description": "Porcelain Tile Floor PT-01 (Daltile Volume 1.0, Glazed Porcelain w/ Stepwise Technology, VL74, 6x6) - Staff Toilet Room 3C-170 floor",
+      "quantity": 56.0,
+      "unit": "SF",
+      "confidence": 0.7,
+      "source_reference": "AE-800 Finish Schedules / Finish Schedule (Renovation) - Room 3C-170 floor finish = PT-01; room area listed as 56 SF.",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 353,
+      "action": "keep",
+      "description": "Quarry Tile Floor QT-01 (Daltile Quarry Tile Paver, Gray OQ-92, 6x6 w/ cove base) - Housekeeping Room 3C-171 floor",
+      "quantity": 47.0,
+      "unit": "SF",
+      "confidence": 0.75,
+      "source_reference": "AE-800 Finish Schedules / Finish Schedule (Renovation) - Room 3C-171 (Hskpg.) floor finish = QT-01; room area listed as 47 SF.",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 354,
+      "action": "keep",
+      "description": "Quarry Tile Base QT-01 (Daltile Quarry Tile, cove base) - Housekeeping Room 3C-171 base finish all walls",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.3,
+      "source_reference": "AE-800 Finish Schedules / Finish Schedule (Renovation) - Room 3C-171 base finish = QT-01; room perimeter not calculable without dimensions.",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 355,
+      "action": "keep",
+      "description": "Porcelain Wall Tile PT-02 (Daltile Color Wheel Classic Color, Matte Arctic White 0790, 6x6) - Alcove 3C-169 wainscot (as wall protection / wainscot noted per plan)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.25,
+      "source_reference": "AE-800 Finish Schedules / Finish Schedule (Renovation) - Room 3C-169 (Alcove, 40 SF); PT-02 shown on plan near Bay 15. Exact scope unclear; confidence low.",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 356,
+      "action": "keep",
+      "description": "Porcelain Wall Tile PT-03 (Daltile Color Wheel Classic Color, Matte Arctic White 0790, 4.25x4.25) - Hallway 3C-169A and adjacent areas per plan notation",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.25,
+      "source_reference": "AE-800 Finish Schedules / 3rd Floor Department Finish Plan - PT-03 keynote shown near Hallway 3C-169A (73 SF) and Bay 15 area. Extent not fully dimensioned.",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 357,
+      "action": "keep",
+      "description": "Ceramic/Porcelain Tile - Section 09 30 13 specification scope (all tile work per spec)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Table of Contents Section 00 01 10 - Division 09 Finishes, Section 09 30 13 Ceramic/Porcelain Tiling, dated 07-25.",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 358,
+      "action": "keep",
+      "description": "Cementitious Backer Units (tile backer board) at toilet/shower room walls with tile finishes",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "AE-900, Page 25/46, Wallboard Schedule Note 06c: 'TILE FINISHES: CEMENTITIOUS BACKER UNITS' in toilet/shower rooms",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 359,
+      "action": "keep",
+      "description": "Ceramic tile wall finish at toilet/shower rooms (per finish schedule reference)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "AE-900, Page 25/46, Wallboard Schedule Note 06c references tile finishes in toilet/shower rooms; finish schedule not included in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 360,
+      "action": "keep",
+      "description": "Ceramic veneer wall panel (exterior parapet detail)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "AE-907, Page 26/46, Parapet Detail (Ceramic Wall Panel), Detail 17 at 3\"=1'-0\"",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 361,
+      "action": "keep",
+      "description": "Ceramic/Porcelain Tile - Floor and Wall (Specification Section 09 30 13 referenced; quantities not yet detailed in this document chunk)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "VAPHCS Specs 100Pct BID Set REV 3.pdf, Page 3/1544, Table of Contents - Division 09, Section 09 30 13 Ceramic/Porcelain Tiling",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 362,
+      "action": "keep",
+      "description": "Ceramic/Porcelain Tile - Samples submittal (Section 09 30 13)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Submittal Register 09 30 13-01, Page 70/1544",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 363,
+      "action": "keep",
+      "description": "Ceramic/Porcelain Tile - Product Data submittal (Section 09 30 13)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Submittal Register 09 30 13-02, Page 70/1544",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 364,
+      "action": "keep",
+      "description": "Ceramic/Porcelain Tile - Certification submittal (Section 09 30 13)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Submittal Register 09 30 13-03, Page 70/1544",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 365,
+      "action": "keep",
+      "description": "Ceramic/Porcelain Tile - Installer Qualifications submittal (Section 09 30 13)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Submittal Register 09 30 13-04, Page 70/1544",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 366,
+      "action": "keep",
+      "description": "Subsurface Preparation for Floor Finishes - related to tile substrate preparation (Section 09 05 16)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Submittal Register 09 05 16, Page 70/1544",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 367,
+      "action": "keep",
+      "description": "Interior sealant at joints between bathtubs and ceramic tile; joints between shower receptors and ceramic tile; joints formed where nonplanar tile surfaces meet",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.1,
+      "source_reference": "Section 07 92 00 Joint Sealants, Part 2, 2.1.C.4.g, Page 427/1544",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 368,
+      "action": "keep",
+      "description": "Interior sealant at joints formed between tile floors and tile base cove; joints between tile and dissimilar materials; joints occurring where substrates change",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.1,
+      "source_reference": "Section 07 92 00 Joint Sealants, Part 2, 2.1.C.4.h, Page 427/1544",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 369,
+      "action": "keep",
+      "description": "Floor joint sealant at control and expansion joints in ceramic tile floors",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.1,
+      "source_reference": "Section 07 92 00 Joint Sealants, Part 2, 2.1.B.2.b, Page 426/1544",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 370,
+      "action": "keep",
+      "description": "Interior sealant behind escutcheon plates at valve pipe penetrations and showerheads in showers (tile scope interface)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Section 07 92 00 Joint Sealants, Part 2, 2.1.C.4.i, Page 427/1544",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 371,
+      "action": "keep",
+      "description": "Ceramic/Porcelain Tile - Interior Floor Tile (Porcelain Paver Tile, nominal 8mm / 5/16 inch thick, dust pressed, cushion edges, matte finish with raised ridges, slip resistant, DCOF \u2265 0.42)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Section 09 30 13 Part 2.1E, Page 547/1544 - quantity not provided in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 372,
+      "action": "keep",
+      "description": "Ceramic/Porcelain Tile - Unglazed Ceramic Mosaic Floor/Wall Tile (nominal 6mm / 1/4 inch thick, cushion edges, Class IV or V abrasion resistance per ASTM C1027)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Section 09 30 13 Part 2.1B, Page 547/1544 - quantity not provided in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 373,
+      "action": "keep",
+      "description": "Ceramic/Porcelain Tile - Unglazed Quarry Tile (nominal 13mm / 1/2 inch thick, square edges)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Section 09 30 13 Part 2.1C, Page 547/1544 - quantity not provided in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 374,
+      "action": "keep",
+      "description": "Ceramic/Porcelain Tile - Glazed Wall Tile (cushion edges, glazed finish)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Section 09 30 13 Part 2.1D, Page 547/1544 - quantity not provided in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 375,
+      "action": "keep",
+      "description": "Ceramic Tile Trim Shapes - Bullnose Cap and Cove Base (various sizes to match adjoining tile, internal and external corners)",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.1,
+      "source_reference": "Section 09 30 13 Part 2.1F, Pages 547-548/1544 - quantity not provided in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 376,
+      "action": "keep",
+      "description": "Cementitious Backer Units (CBU) - ASTM C1325 Type A, for showers and wet areas",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Section 09 30 13 Part 2.2A, Page 548/1544 - quantity not provided in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 377,
+      "action": "keep",
+      "description": "Reinforcing Tape for Cementitious Backer Unit Joints - Vinyl coated woven glass fiber mesh tape, 50mm (2 inch) wide",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.1,
+      "source_reference": "Section 09 30 13 Part 2.3A, Page 548/1544 - quantity not provided in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 378,
+      "action": "keep",
+      "description": "Screws for Cementitious Backer Units - corrosion resistant, min 11mm (7/16 inch) diameter head with galvanized steel washers, ASTM C954/C1002",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Section 09 30 13 Part 2.4A-B, Page 549/1544 - quantity not provided in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 379,
+      "action": "keep",
+      "description": "Setting Material - Latex-Portland Cement Mortar (ANSI A118.4), prepackaged dry-mortar mix with EVA additive, for floor and wall tile",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Section 09 30 13 Part 2.5C, Page 549/1544 - quantity not provided in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 380,
+      "action": "keep",
+      "description": "Setting Material - Dry-Set Portland Cement Mortar (ANSI A118.1), non-sagging for wall applications",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Section 09 30 13 Part 2.5D, Page 549/1544 - quantity not provided in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 381,
+      "action": "keep",
+      "description": "Setting Material - Chemical-Resistant Epoxy Resin Bond Coat (ANSI A118.3)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Section 09 30 13 Part 2.5F.1, Page 549/1544 - quantity not provided in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 382,
+      "action": "keep",
+      "description": "Elastomeric Waterproofing Membrane and Bond Coat - One component polyurethane liquid applied, ANSI A118.10, for wet areas below tile (Shore A 40-60, elongation 300-600%, no VOC)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Section 09 30 13 Part 2.5G, Pages 549-550/1544 - quantity not provided in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 383,
+      "action": "keep",
+      "description": "Waterproofing Isolation Membrane (Sheet System) - Chlorinated Polyethylene (CPE/CM) composite sheet, ASTM D5109 Type II Grade I, non-woven polyester fiber reinforced both sides, for wet area isolation and waterproofing below tile",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Section 09 30 13 Part 2.5H, Page 550/1544 - quantity not provided in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 384,
+      "action": "keep",
+      "description": "Marble Thresholds - Interior (referenced in section description, type and locations not detailed in this chunk)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Section 09 30 13 Part 1.1A, Page 542/1544 - quantity and details not provided in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 385,
+      "action": "keep",
+      "description": "Marble Window Stools (referenced in section description, type and locations not detailed in this chunk)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Section 09 30 13 Part 1.1A, Page 542/1544 - quantity and details not provided in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 386,
+      "action": "keep",
+      "description": "Terrazzo Divider Strips (referenced in section description, type and locations not detailed in this chunk)",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.1,
+      "source_reference": "Section 09 30 13 Part 1.1A, Page 542/1544 - quantity and details not provided in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 387,
+      "action": "keep",
+      "description": "Crack Isolation Membrane for Thin-Set Ceramic Tile - ANSI A118.12 / TCNA A108.17 (referenced in submittals and publications)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Section 09 30 13 Part 1.3C.13 and Part 1.7B, Pages 542-545/1544 - quantity not provided in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 388,
+      "action": "keep",
+      "description": "Organic Adhesive for Ceramic Tile Installation - ANSI A136.1 Type 1",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Section 09 30 13 Part 2.5E, Page 549/1544 - quantity not provided in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 389,
+      "action": "keep",
+      "description": "Porcelain Tile - Corridor/Kitchen/Storage Floor (Class V abrasion, 12000 revolutions per ASTM C1027, slip resistant DCOF \u2265 0.42)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Section 09 30 13 Part 2.1A.2.b, Page 546/1544 - quantity not provided in this chunk; location type noted only",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 390,
+      "action": "keep",
+      "description": "Porcelain/Ceramic Tile - Remaining Areas Floor (Class IV abrasion, 6000 revolutions per ASTM C1027, slip resistant DCOF \u2265 0.42)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Section 09 30 13 Part 2.1A.2.c, Page 546/1544 - quantity not provided in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 391,
+      "action": "keep",
+      "description": "Subsurface Preparation for Tile Areas - Cementitious Self-Leveling Underlayment (high-early strength grout, min 2200 psi @ 24hr, 1 inch lifts)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Section 09 05 16 Part 2.2J / Grout Resurfacing Base, Pages 519-520/1544 - applicable to tile substrate preparation; quantity not provided in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 392,
+      "action": "keep",
+      "description": "Tile Installer Labor - Interior ceramic/porcelain tile installation (floor and wall), company with minimum 3 years experience required",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Section 09 30 13 Part 1.5A, Page 543/1544 - quantity not provided in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 393,
+      "action": "keep",
+      "description": "Ceramic/Porcelain Floor Tile \u2013 general field tile installation (thin-set or mortar bed, all floor areas)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Spec Section 09 30 13, Pages 551-564; quantity not provided in this chunk \u2013 refer to architectural finish schedule and floor plans",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 394,
+      "action": "keep",
+      "description": "Ceramic/Porcelain Wall Tile \u2013 general field tile installation (walls/partitions from floor to ceiling or wainscot height)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Spec Section 09 30 13 \u00a73.7.D.9, Page 559; quantity not provided in this chunk \u2013 refer to architectural finish schedule and wall elevations",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 395,
+      "action": "keep",
+      "description": "Quarry Tile Floor \u2013 chemical-resistant bond coat application (kitchen/wet areas)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Spec Section 09 30 13 \u00a73.7.C.2, Page 558; quantity not provided \u2013 refer to finish schedule",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 396,
+      "action": "keep",
+      "description": "Ceramic Mosaic Floor Tile \u2013 installed over mortar bed in depressed slab areas",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Spec Section 09 30 13 \u00a73.7.C.1, Page 558; quantity not provided \u2013 refer to finish schedule and floor plans",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 397,
+      "action": "keep",
+      "description": "Porcelain Paver Tile \u2013 floor installation with latex portland cement bonding mortar",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Spec Section 09 30 13 \u00a73.9, Page 561; quantity not provided \u2013 refer to finish schedule",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 398,
+      "action": "keep",
+      "description": "Tile Base \u2013 ceramic/porcelain cove base at floor-wall intersections",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.1,
+      "source_reference": "Spec Section 09 30 13 \u00a73.7.D.9 and general base references; quantity not provided \u2013 refer to finish schedule and room layouts",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 399,
+      "action": "keep",
+      "description": "Marble Window Stools \u2013 Group A or B, polished finish, size per construction documents",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Spec Section 09 30 13 \u00a72.8, Page 552; quantity/size not provided in this chunk \u2013 refer to architectural drawings for window count",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 400,
+      "action": "keep",
+      "description": "Portland Cement Mortar Bed for Floors \u2013 32 mm (1-1/2 inch) minimum thickness, including mortar fill in depressed slabs",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Spec Section 09 30 13 \u00a73.7.B, Page 558; quantity not provided \u2013 refer to floor plans for depressed slab areas",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 401,
+      "action": "keep",
+      "description": "Welded Wire Fabric Reinforcing for Floor Mortar Bed \u2013 ASTM A1064, MW3xMW3 (2x2-W0.5xW0.5)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Spec Section 09 30 13 \u00a72.12, Page 552; quantity not provided \u2013 same area as mortar bed floors",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 402,
+      "action": "keep",
+      "description": "Elastomeric Waterproofing Membrane for Tile Floors \u2013 two-coat system, 1.3 to 1.9 mm total (50-75 mils), ANSI A108.10",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Spec Section 09 30 13 \u00a73.13.B, Page 562; quantity not provided \u2013 refer to floor plans for membrane-scheduled areas",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 403,
+      "action": "keep",
+      "description": "Cementitious Backer Units (CBU) \u2013 installed on wall framing in wet areas prior to tile",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Spec Section 09 30 13 \u00a73.4, Page 556; quantity not provided \u2013 refer to wet area wall layouts",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 404,
+      "action": "keep",
+      "description": "Patching and Leveling Compound \u2013 portland cement base, polymer-modified, self-leveling, for floor substrate prep",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Spec Section 09 30 13 \u00a72.7 and \u00a73.3.B, Pages 551-554; quantity not determined without floor plans",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 405,
+      "action": "keep",
+      "description": "Polyethylene Sheet Cleavage Membrane \u2013 6 mil, ASTM D4397, in depressed slab where waterproof membrane not scheduled",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Spec Section 09 30 13 \u00a72.13 and \u00a73.3.E, Page 554; quantity not provided \u2013 refer to floor plans",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 406,
+      "action": "keep",
+      "description": "Metal Divider Strips \u2013 terrazzo type, heavy top, 3/16 inch wide top x 1-1/2 inch leg, stainless steel or brass, at tile-to-tile and tile-to-other-floor transitions",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.1,
+      "source_reference": "Spec Section 09 30 13 \u00a72.9 and \u00a73.6, Pages 552 and 557; quantity not provided \u2013 refer to floor plans for transition locations",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 407,
+      "action": "keep",
+      "description": "High Performance Tile Grout (ANSI A118.7) \u2013 for glazed wall tile, mosaic tile, paver tile",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Spec Section 09 30 13 \u00a72.6.D and \u00a73.14.A.1, Pages 551 and 562; quantity not provided \u2013 follows tile area quantities",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 408,
+      "action": "keep",
+      "description": "Water-Cleanable Epoxy Grout (ANSI A118.3) \u2013 for quarry tile in refrigerated rooms and kitchen areas",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Spec Section 09 30 13 \u00a72.6.E and \u00a73.14.A.2.a, Pages 551 and 562; quantity not provided \u2013 refer to finish schedule for kitchen/refrigerated room areas",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 409,
+      "action": "keep",
+      "description": "Latex-Portland Cement Mortar Setting Material \u2013 for wall tile over concrete, masonry, and backer board",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Spec Section 09 30 13 \u00a73.7.C.5-6, Page 558; quantity follows wall tile areas",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 410,
+      "action": "keep",
+      "description": "Metal Lath \u2013 applied to framing for wall tile mortar bed in wet areas",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Spec Section 09 30 13 \u00a73.3.F.4, Page 555; quantity not provided \u2013 refer to wet area wall framing plans",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 411,
+      "action": "keep",
+      "description": "Scratch and Leveling Coat (Portland Cement) \u2013 over metal lath, 5/8 to 3/4 inch thick over studs",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Spec Section 09 30 13 \u00a73.3.F.4.c, Page 555; quantity follows metal lath area",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 412,
+      "action": "keep",
+      "description": "Tile Movement/Expansion Joint Sealant Prep \u2013 rake out grout full depth at expansion joints, isolation joints, and control joints",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.1,
+      "source_reference": "Spec Section 09 30 13 \u00a73.15, Page 563; quantity not provided \u2013 refer to floor and wall plans for joint locations",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 413,
+      "action": "keep",
+      "description": "Mortar Bed Slope to Drain \u2013 Portland cement mortar bed sloped at min 1/8 inch per foot in depressed slab shower/wet areas",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Spec Section 09 30 13 \u00a73.3.C and \u00a73.8.C, Pages 554 and 561; number of drain locations not provided \u2013 refer to plumbing/floor plans",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 414,
+      "action": "keep",
+      "description": "Fiberglass Mesh Tape with Latex-Portland Cement Mortar \u2013 at CBU joints and corners",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.1,
+      "source_reference": "Spec Section 09 30 13 \u00a73.4.G.1, Page 556; quantity follows CBU joint perimeter",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 415,
+      "action": "keep",
+      "description": "Stainless Steel Dowels \u2013 for marble window stool anchorage, minimum 2 per stool",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Spec Section 09 30 13 \u00a73.5, Page 557; quantity depends on number of window stools \u2013 refer to architectural drawings",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 416,
+      "action": "keep",
+      "description": "Ceramic/Porcelain Tile - Toilet and Bath Accessories backing/substrate reference (Section 09 30 13 referenced in Section 10 28 00 for ceramic toilet and bath accessories)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Section 10 28 00, Part 1.2 Related Work, Page 653/1544 - references Section 09 30 13 CERAMIC/PORCELAIN TILING for ceramic toilet and bath accessories; no quantities provided in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 417,
+      "action": "keep",
+      "description": "Ceramic tile wainscot - mirror filler at walls having ceramic tile wainscots not flush with wall above (fillers behind mirrors)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Section 10 28 00, Part 2.10 Metal Framed Mirrors, Item C.3.a, Page 658/1544 - references ceramic tile wainscots as existing condition requiring mirror fillers; no tile quantities stated",
+      "reviewer_note": ""
+    }
+  ],
+  "additions": []
+}

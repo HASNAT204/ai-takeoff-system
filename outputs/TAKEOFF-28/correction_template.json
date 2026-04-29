@@ -1,0 +1,2057 @@
+{
+  "project_id": "TAKEOFF-28",
+  "run_id": "c92d44cc-5fa6-4f87-bf8f-87b524b89d01",
+  "instructions": "Review each line item below. Set action='edit' and change fields to correct them. Set action='delete' to remove an incorrect item. Add new items in the 'additions' list. Leave action='keep' for correct items.",
+  "line_items": [
+    {
+      "line_item_id": 1,
+      "action": "edit",
+      "description": "Wall-mounted exit sign, ADA-compliant, emergency illuminated",
+      "quantity": 12.0,
+      "unit": "EA",
+      "confidence": 0.3,
+      "source_reference": "Break Out _1- Public Corridor Drawings.pdf, Page 1/2, Construction Key Note 1; quantity not specified in this chunk",
+      "reviewer_note": "Quantity confirmed from floor plan keynote schedule - 12 locations"
+    },
+    {
+      "line_item_id": 2,
+      "action": "keep",
+      "description": "Luminii Kendo 45M LED light strip (coordinate with electrical drawings)",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.2,
+      "source_reference": "Break Out _1- Public Corridor Drawings.pdf, Page 2/2, Reflected Ceiling Plan Notes & Ceiling Detail W/ LED Light Tray detail; quantity/length not determinable from this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 3,
+      "action": "keep",
+      "description": "2x2 recessed light fixture (ACT ceiling areas)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Break Out _1- Public Corridor Drawings.pdf, Page 2/2, Reflected Ceiling Plan Legend - '2X2 RECESSED LIGHT FIXTURE'; count not determinable from this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 4,
+      "action": "keep",
+      "description": "2x4 recessed light fixture",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Break Out _1- Public Corridor Drawings.pdf, Page 2/2, Reflected Ceiling Plan Legend - '2X4 RECESSED LIGHT FIXTURE'; count not determinable from this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 5,
+      "action": "keep",
+      "description": "6-inch recessed can light fixture",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Break Out _1- Public Corridor Drawings.pdf, Page 2/2, Reflected Ceiling Plan Legend - '6\" RECESSED CAN LIGHT FIXTURE'; count not determinable from this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 6,
+      "action": "keep",
+      "description": "2x2 recessed can emergency light fixture",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Break Out _1- Public Corridor Drawings.pdf, Page 2/2, Reflected Ceiling Plan Legend - '2X2 RECESSED CAN EMERGENCY LIGHT FIXTURE'; count not determinable from this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 7,
+      "action": "keep",
+      "description": "Ceiling-mounted acuity screen (coordinate final placement with owner, coordinate with electrical)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Break Out _1- Public Corridor Drawings.pdf, Page 2/2, Reflected Ceiling Plan Legend - 'CEILING MOUNTED ACUITY SCREEN'; count not determinable from this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 8,
+      "action": "keep",
+      "description": "Branch circuit receptacle cover plate labels (1/2\" high, black letters on clear self-adhesive tape, identifying panel designation and breaker number)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "ADC - STANDARD Contractor Rules and Regulations, Page 6/10, Section III.K; quantity depends on total receptacle count not yet known",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 9,
+      "action": "keep",
+      "description": "Ceiling grid labels for above-ceiling HVAC/life safety equipment (FPBs, heat pumps, duct smoke detectors, etc.) - 1/2\" high black letters on clear self-adhesive tape",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "ADC - STANDARD Contractor Rules and Regulations, Page 6/10, Section III.L; quantity depends on equipment count not yet known",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 10,
+      "action": "keep",
+      "description": "Fire caulk at all electrical/mechanical penetrations through rated walls (3-M Fire Caulk or approved equal)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "ADC - STANDARD Contractor Rules and Regulations, Page 6/10, Section III.A; penetration count not determinable from this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 11,
+      "action": "keep",
+      "description": "Waterproof sealant at floor penetrations for electrical wiring (Tremco Dymonic or Vulkem 116 or approved equal)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "ADC - STANDARD Contractor Rules and Regulations, Page 6/10, Section III.B; penetration count not determinable from this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 12,
+      "action": "keep",
+      "description": "HVAC supply diffuser (2x2 lay-in, in ACT ceiling areas)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Break Out _1- Public Corridor Drawings.pdf, Page 2/2, Reflected Ceiling Plan Legend - 'SUPPLY DIFFUSER'; count not determinable from this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 13,
+      "action": "keep",
+      "description": "HVAC return air diffuser (2x2 lay-in, in ACT ceiling areas)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Break Out _1- Public Corridor Drawings.pdf, Page 2/2, Reflected Ceiling Plan Legend - 'RETURN DIFFUSER'; count not determinable from this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 14,
+      "action": "keep",
+      "description": "Exhaust fan",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Break Out _1- Public Corridor Drawings.pdf, Page 2/2, Reflected Ceiling Plan Legend - 'EXHAUST FAN'; count not determinable from this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 15,
+      "action": "keep",
+      "description": "HVAC air balance / TAB report (certified, industry-standard, using flow hood and VAV interface)",
+      "quantity": 1.0,
+      "unit": "LS",
+      "confidence": 0.7,
+      "source_reference": "ADC - STANDARD Contractor Rules and Regulations, Page 5/10, Section III.N; required for entire project",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 16,
+      "action": "keep",
+      "description": "MERV-8 rated filter media at all return air openings and return grilles during construction (temporary protection)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "ADC - STANDARD Contractor Rules and Regulations, Page 5/10, Section III.S-T; quantity depends on number of return openings not yet known",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 17,
+      "action": "keep",
+      "description": "HVAC control system modifications/updates by certified controls contractor (update building control graphics, VAV/thermostat locations)",
+      "quantity": 1.0,
+      "unit": "LS",
+      "confidence": 0.5,
+      "source_reference": "ADC - STANDARD Contractor Rules and Regulations, Page 5/10, Section III.M; scope of control work not fully defined in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 18,
+      "action": "keep",
+      "description": "Paint - exposed structural column (see Finish Legend, A-101)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.3,
+      "source_reference": "Break Out _1- Public Corridor Drawings.pdf, Page 2/2, Note on Reflected Ceiling Plan: 'PAINT EXPOSED COLUMN, TYP. SEE A-101 FINISH LEGEND'; column count not determinable from this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 19,
+      "action": "keep",
+      "description": "Paint - corridor-side of new partition walls, hang/finish/paint corridor side only (Break Out Pricing #01 - Public Corridor extension)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.3,
+      "source_reference": "Break Out _1- Public Corridor Drawings.pdf, Page 1/2, Break Out Note: 'HANG/FINISH/PAINT CORRIDOR SIDE ONLY'; area not calculable from this chunk alone",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 20,
+      "action": "keep",
+      "description": "Paint - yellow walls included in Break Out Pricing / future suite corridor walls",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.25,
+      "source_reference": "Break Out _1- Public Corridor Drawings.pdf, Page 1/2, Note: 'INCLUDE YELLOW WALLS IN BREAKOUT PRICING / FUTURE SUITE'; area not calculable from this chunk alone",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 21,
+      "action": "keep",
+      "description": "Low-VOC paint (all paints, sealants, adhesives to be low-VOC where available)",
+      "quantity": null,
+      "unit": "GAL",
+      "confidence": 0.2,
+      "source_reference": "ADC - STANDARD Contractor Rules and Regulations, Page 3/10, Section II.O; quantity not determinable from this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 22,
+      "action": "keep",
+      "description": "Epoxy-based painting (must be performed after hours per ADC rules)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.2,
+      "source_reference": "ADC - STANDARD Contractor Rules and Regulations, Page 3/10, Section II.M; applicability and quantity not determinable from this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 23,
+      "action": "keep",
+      "description": "Empty conduit with pull string stubbed to above ceiling for future powered door connection",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.4,
+      "source_reference": "Sheet E-201 \u2014 note referencing conduit/pullstring to above ceiling for future powered door; quantity inferred as single rough-in location based on limited context",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 24,
+      "action": "keep",
+      "description": "Exit Sign - Ceiling Mounted (with emergency power/battery backup)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "G-102 Life Safety Plan - Legend and Fire Department Notes; exact count not legible from text extraction of drawing",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 25,
+      "action": "keep",
+      "description": "Exit Sign - Wall Mounted (with emergency power/battery backup)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "G-102 Life Safety Plan - Legend and Fire Department Notes; exact count not legible from text extraction of drawing",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 26,
+      "action": "keep",
+      "description": "Horn/Strobe Alarm Device",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "G-102 Life Safety Plan - Legend; exact count not legible from text extraction of drawing",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 27,
+      "action": "keep",
+      "description": "Fire Alarm Pull Station",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "G-102 Life Safety Plan - Legend; exact count not legible from text extraction of drawing",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 28,
+      "action": "keep",
+      "description": "Light Fixture with Emergency Ballast",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "G-102 Life Safety Plan - Legend; exact count not legible from text extraction of drawing",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 29,
+      "action": "keep",
+      "description": "Fire Extinguisher Cabinet (FEC) - Class ABC MP10, mounted 4'-6\" AFF to top max per ADA",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "G-102 Life Safety Plan - Legend and FEC symbol shown on plan; G-002 General Notes item 40; exact count not legible",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 30,
+      "action": "keep",
+      "description": "Electrical - Coordinate power shutdowns with owner outside normal business hours (6:00PM - 8:00AM) - allowance/coordination item",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "G-001 Cover Sheet - Building Requirements item 8",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 31,
+      "action": "keep",
+      "description": "Fire Alarm Tie-In Work (preferred vendor: FIRELINE) - extend/modify existing fire/life safety system",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "G-001 Cover Sheet - Building Requirements item 6; G-102 Fire Department Notes item 10",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 32,
+      "action": "keep",
+      "description": "Emergency Lighting - minimum 1 foot-candle at floor level per code",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.15,
+      "source_reference": "G-102 Life Safety Plan - Fire Department Notes item 2; fixtures not individually counted in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 33,
+      "action": "keep",
+      "description": "Electrical - Conduit pipe sleeves at wall penetrations (length to match wall thickness, with insulated bushings, sealed to maintain fire rating)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.15,
+      "source_reference": "G-002 General Notes item 21; quantity depends on mechanical/electrical layout not yet reviewed",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 34,
+      "action": "keep",
+      "description": "Electrical - Firestopping/Sealant at all electrical conduit penetrations through rated walls, floors, and ceilings (Nelson Fire-Stop or equal)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "G-001 Note 11; G-002 General Notes items 18 and 42; quantity dependent on penetration count",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 35,
+      "action": "keep",
+      "description": "HVAC - Fire Dampers at duct penetrations through fire-rated walls/ceilings",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "G-102 Fire Department Notes item 8; G-001 Note 11; count not determinable from this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 36,
+      "action": "keep",
+      "description": "HVAC - Roof mechanical unit connections (refer to E-203 Roof Mechanical Connections Plan)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "G-001 Drawing Index - E-203 Roof Mechanical Connections Plan listed; drawing content not in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 37,
+      "action": "keep",
+      "description": "HVAC - First Floor Mechanical HVAC New Work (refer to M-201)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "G-001 Drawing Index - M-201 First Floor Mechanical HVAC Plan listed; drawing content not in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 38,
+      "action": "keep",
+      "description": "HVAC - Supply Air and Return Grilles, ceiling-mounted, centered on acoustical tiles (UON)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.15,
+      "source_reference": "G-002 General Notes item 20; count not determinable from this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 39,
+      "action": "keep",
+      "description": "HVAC - Refrigerant Recovery from existing equipment prior to demolition (no refrigerant release)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "G-002 Demolition Notes item 26",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 40,
+      "action": "keep",
+      "description": "Painting - All new structural steel members to receive one shop coat of paint (primer only)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.15,
+      "source_reference": "G-002 General Notes item 29; quantity dependent on structural steel scope not yet reviewed",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 41,
+      "action": "keep",
+      "description": "Painting - Bituminous paint at face of dissimilar metal connections",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "G-002 General Notes item 30; quantity not determinable from this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 42,
+      "action": "keep",
+      "description": "Electrical - ADA device mounting heights compliance - switches, outlets, card readers, push plates, thermostats at 48\" AFF max / 15\" min",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.15,
+      "source_reference": "G-203 Standard Details - Typical Device Mounting Height/Location; G-204 Accessibility Standards",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 43,
+      "action": "keep",
+      "description": "Electrical - ADA restroom signage mounting (per ANSI A117.1) - coordinate with electrical for illuminated/braille signage if required",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "G-204 Accessibility Standards - ADA Restroom Signage detail",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 44,
+      "action": "keep",
+      "description": "Paint - PNT-01 Sherwin-Williams Worldly Gray SW7043 Eggshell - Wall finish applied to majority of rooms per Room Finish Schedule",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.3,
+      "source_reference": "Sheet A-601, Room Finish Schedule Page 21/41 - PNT-01 applied to rooms 100-145 (nearly all rooms); SF quantity requires room-by-room wall area calculation from floor plan dimensions not fully extractable from this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 45,
+      "action": "keep",
+      "description": "Paint - PNT-02 Sherwin-Williams Sea Salt SW6204 Eggshell - Accent wall/color finish in lanes and select rooms",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.3,
+      "source_reference": "Sheet A-601, Room Finish Schedule Page 21/41 - PNT-02 listed as accent color for Rooms 101, 104, 108, 112-118, 120, 124-126, 128-142, etc.",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 46,
+      "action": "keep",
+      "description": "Paint - PNT-03 Sherwin-Williams Worldly Gray SW7043 Glossy - Exposed columns only",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.2,
+      "source_reference": "Sheet A-601, Interior Finish Legend Page 21/41 - PNT-03 for exposed columns only; column count/size not provided in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 47,
+      "action": "keep",
+      "description": "Paint - PNT-04 Sherwin-Williams Pure White SW7005 Eggshell - Public Corridors only (Rooms 001, 002)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.3,
+      "source_reference": "Sheet A-601, Room Finish Schedule Page 21/41 - Rooms 001 and 002 public corridors; corridor dimensions not provided in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 48,
+      "action": "keep",
+      "description": "Paint - Gypsum Wallboard Ceiling (CL-03) painted Sherwin-Williams Extra White SW7006 Flat - Toilet Rooms 109, 119 and Vestibule 100",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.3,
+      "source_reference": "Sheet A-601, Room Finish Schedule Page 21/41 - CL-03 GWB ceiling in Rooms 100, 109, 119; room areas not fully dimensioned in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 49,
+      "action": "keep",
+      "description": "Paint - Hollow metal doors and frames semi-gloss finish to match adjacent wall/ceiling per Finish Note 9D",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Sheet A-601, General Finish Note 9D, Page 21/41 - Door/frame count requires door schedule not present in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 50,
+      "action": "keep",
+      "description": "Paint - Electrical panel faces/access panel covers painted to match wall/ceiling surface",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Sheet A-601, General Finish Note 8, Page 21/41 - Panel count not determinable from this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 51,
+      "action": "keep",
+      "description": "Wallcovering - WC-01 Koroseal Arte Aspen 67267 - Below chair rail in rooms with chair rail (Rooms 101, 104, 108, 120, 126, 127, 142)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.3,
+      "source_reference": "Sheet A-601, Room Finish Schedule Page 21/41 - WC-01 listed for rooms with chair rail; wall areas below chair rail (42\" AFF) require room perimeter measurements not fully available in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 52,
+      "action": "keep",
+      "description": "Wall Tile WT-01 - Dal Tile Color Wheel Linear Matte Arctic White 0790, 4x16, Horizontal - Toilet Room 109 walls",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.3,
+      "source_reference": "Sheet A-601, Room Finish Schedule Page 21/41 - WT-01 in Rooms 109 and 119; room dimensions not provided in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 53,
+      "action": "keep",
+      "description": "Duplex Power Outlets - at Check-In desk millwork locations (graphical representation per note on A-503)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Sheet A-503 Pages 18-19/41 - Symbols 'P' (duplex) shown at desk elevations; note states 'FOR GRAPHICAL REPRESENTATION ONLY - SEE ELECTRICAL DRAWINGS FOR MORE INFORMATION'; exact count requires electrical drawings",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 54,
+      "action": "keep",
+      "description": "Quad Power Outlets - at Check-In/Check-Out desk millwork locations (graphical representation)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Sheet A-503 Pages 18-19/41 - Quad outlet symbol shown at desk elevations; see electrical drawings for authoritative count",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 55,
+      "action": "keep",
+      "description": "Data Ports - at Check-In/Check-Out and lane millwork locations (graphical representation)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Sheet A-503 Pages 18-19/41 - 'D' data port symbols shown at millwork elevations; see electrical drawings for authoritative count",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 56,
+      "action": "keep",
+      "description": "Duplex Power Outlets - at lane millwork elevations (A-503 Lane elevations, graphical representation)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Sheet A-503 Page 18-19/41, Lane elevations 14/15 - 'P' symbols shown; note references electrical drawings for authority",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 57,
+      "action": "keep",
+      "description": "Data Ports - at lane millwork elevations (A-503 Lane elevations, graphical representation)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Sheet A-503 Page 18-19/41, Lane elevations 14/15 - 'D' symbols shown; see electrical drawings",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 58,
+      "action": "keep",
+      "description": "Duplex/Quad Power Outlets - at millwork in Rooms 105, 106, 110, 111, 123, 135 and other rooms with millwork per A-504 elevations",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Sheet A-504 Pages 19-20/41 - 'P' and 'D' symbols shown at Testing 105, Copy/Supply 106, Break Room 110, Shared Office 111, Touchdown 123, Touchdown 135, Hallway 142, Small Procedure 137, Procedure 143 elevations; graphical only",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 59,
+      "action": "keep",
+      "description": "Electric Water Heater DWH-1 - AO Smith DEL-20, 20-gallon, 4.5 kW, 208V/1Ph/60Hz, located in IT Closet Room 122",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.85,
+      "source_reference": "Sheet P-001, Electric Water Heater Schedule Page 23/41 - DWH-1, Room 107 listed in schedule; fixture plan P-001 Page 24/41 shows DWH-1 in Copy/Supply area vicinity",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 60,
+      "action": "keep",
+      "description": "Disconnect Switch for Electric Water Heater DWH-1 (208V/1Ph)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.8,
+      "source_reference": "Sheet P-001, Electric Water Heater Schedule Note 3 Page 23/41 - 'Provide disconnect switch'",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 61,
+      "action": "keep",
+      "description": "Hot Water Recirculating Pump CP-1 - Bell & Gosset NBF-45, 115V/60Hz/1Ph, 2.30 FLA, with timeclock and aquastat control",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.85,
+      "source_reference": "Sheet P-001, Hot Water Recirculating Pump Schedule Page 23/41 - CP-1 with electrical connection requirements",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 62,
+      "action": "keep",
+      "description": "Timeclock and Aquastat Control for Recirculating Pump CP-1 (115V)",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.8,
+      "source_reference": "Sheet P-001, Hot Water Recirculating Pump Schedule remarks Page 23/41 - 'Provide timeclock and aquastat control of pump. Provide starters and disconnects'",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 63,
+      "action": "keep",
+      "description": "Starter and Disconnect for Recirculating Pump CP-1",
+      "quantity": 1.0,
+      "unit": "EA",
+      "confidence": 0.8,
+      "source_reference": "Sheet P-001, Hot Water Recirculating Pump Schedule remarks Page 23/41 - 'Provide starters and disconnects'",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 64,
+      "action": "keep",
+      "description": "HVAC - Adjust/modify existing sprinkler system to accommodate new fit-out partitions and ceilings (coordination item for HVAC/ductwork routing)",
+      "quantity": null,
+      "unit": "LS",
+      "confidence": 0.2,
+      "source_reference": "Sheet FP-101 Page 22-23/41 - Fire protection notes reference HVAC coordination; no HVAC-specific equipment schedules or duct drawings appear in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 65,
+      "action": "keep",
+      "description": "HVAC Ductwork coordination - route piping to avoid ductwork per fire protection general note 3",
+      "quantity": null,
+      "unit": "LS",
+      "confidence": 0.15,
+      "source_reference": "Sheet FP-001, Fire Protection General Note 3 Page 22/41 - References ductwork and mechanical shop drawings; no HVAC equipment or duct schedule present in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 66,
+      "action": "keep",
+      "description": "Paint - Window jambs and heads painted to match adjacent wall per Finish Note 9F",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.2,
+      "source_reference": "Sheet A-601, General Finish Note 9F Page 21/41 - Window count/size not determinable from this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 67,
+      "action": "keep",
+      "description": "Paint - Soffits, satin/eggshell finish to match adjacent wall color",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.2,
+      "source_reference": "Sheet A-601, General Finish Note 9A Page 21/41 - Soffit locations and areas not quantified in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 68,
+      "action": "keep",
+      "description": "Electrical Room Mounting Boards (communications and electrical room backing panels) - rough carpentry per Section 061053",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Maryland Vision Institute Specifications, Section 061053-1, Page 42/454 - quantity not specified in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 69,
+      "action": "keep",
+      "description": "Firestopping - Uninsulated Metallic Pipe, Conduit, and Tubing through concrete/masonry floors or walls (Hilti FS-ONE MAX Intumescent Firestop Sealant, UL System C-AJ-1226, 2-Hour) - Electrical conduit penetrations",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.25,
+      "source_reference": "Maryland Vision Institute Specifications, Section 078400-2, Page 51/454, Part 2.6.A.3",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 70,
+      "action": "keep",
+      "description": "Firestopping - Uninsulated Non-Metallic Pipe, Conduit, and Tubing through concrete/masonry (Hilti CP643N Firestop Collar, UL System C-BJ-2021, 2-Hour) - Electrical/HVAC conduit penetrations",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.25,
+      "source_reference": "Maryland Vision Institute Specifications, Section 078400-2, Page 51/454, Part 2.6.A.4",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 71,
+      "action": "keep",
+      "description": "Firestopping - HVAC Ducts Uninsulated through concrete/masonry floors or walls - fire rating assembly (product not specified in this chunk)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.15,
+      "source_reference": "Maryland Vision Institute Specifications, Section 078400-2, Page 51/454, Part 2.6.A.6 - product/system not listed in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 72,
+      "action": "keep",
+      "description": "Firestopping - Multiple Penetrations in Large Openings through concrete/masonry (SpecifiedTechnologies SSM Mortar, UL System C-AJ-8035, 2-Hour) - applicable to electrical/HVAC conduit bundles",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Maryland Vision Institute Specifications, Section 078400-2, Page 51/454, Part 2.6.A.1",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 73,
+      "action": "keep",
+      "description": "Firestopping - Insulated Pipes through concrete/masonry (Hilti FS-ONE MAX, CP606, CP601S, CP604, CFS-SSL GG, UL System C-AJ-5048, 2-Hour) - HVAC insulated pipe penetrations",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Maryland Vision Institute Specifications, Section 078400-2, Page 51/454, Part 2.6.A.5",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 74,
+      "action": "keep",
+      "description": "Firestopping - Head-of-Wall Joints at Gypsum Board Walls with movement capability (Hilti CP606, UL System WW-D-0067, 1-Hour) - applicable at HVAC/electrical penetration walls",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.15,
+      "source_reference": "Maryland Vision Institute Specifications, Section 078400-2, Page 51/454, Part 2.5.B.1",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 75,
+      "action": "keep",
+      "description": "Firestopping - Top of Wall Joints at underside of flat concrete, gypsum board walls (SpecifiedTechnologies ES Elastomeric Firestop Sealant, UL System HW-D-0079, 1-Hour)",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.15,
+      "source_reference": "Maryland Vision Institute Specifications, Section 078400-3, Page 51/454, Part 2.5.B.2",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 76,
+      "action": "keep",
+      "description": "Interior Joint Sealant - Mildew-Resistant Silicone Sealant at interior wet area joints (ASTM C920, Grade NS) - applicable to HVAC, plumbing, and electrical penetrations in wet areas",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.15,
+      "source_reference": "Maryland Vision Institute Specifications, Section 079200-2/3, Pages 55-56/454, Part 2.2.C, 2.4.D",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 77,
+      "action": "keep",
+      "description": "Interior Joint Sealant at sound-rated wall/ceiling assemblies - Acrylic Emulsion Latex Sealant at electrical outlets, wiring devices, piping and other openings (ASTM C920)",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.2,
+      "source_reference": "Maryland Vision Institute Specifications, Section 079200-2, Page 55/454, Part 2.2.A.2.b and 2.2.C.3",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 78,
+      "action": "keep",
+      "description": "Concrete Floor Patching for Utility Extensions (cast-in-place concrete, 4000 psi min, trowel finish) - associated with electrical/HVAC utility rough-in",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.2,
+      "source_reference": "Maryland Vision Institute Specifications, Section 033000-1, Page 32/454, Part 1.2.A.1; Section 033000-9, Page 40/454, Part 3.10",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 79,
+      "action": "keep",
+      "description": "Hollow Metal Doors - Interior Non-Fire-Rated, 16 gauge, Level 2 Heavy Duty, 1-3/4\" thick, factory primed and field finished (painting scope)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute_Specifications.pdf, Section 081113, Page 61/454 - quantity not indicated in this chunk; door schedule referenced but not present",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 80,
+      "action": "keep",
+      "description": "Hollow Metal Doors - Exterior, 16 gauge, Level 2 Heavy Duty, 1-3/4\" thick, factory primed and field finished (painting scope)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute_Specifications.pdf, Section 081113, Page 61/454 - quantity not indicated; door schedule not present in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 81,
+      "action": "keep",
+      "description": "Hollow Metal Doors - Fire-Rated, 16 gauge, 1-3/4\" thick, factory primed and field finished (painting scope)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute_Specifications.pdf, Section 081113, Page 61-62/454 - quantity not indicated; door schedule referenced but not present",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 82,
+      "action": "keep",
+      "description": "Hollow Metal Frames - Interior Non-Fire-Rated, 16 gauge, continuously welded, factory primed and field finished (painting scope)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute_Specifications.pdf, Section 081113, Page 62/454 - quantity not indicated in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 83,
+      "action": "keep",
+      "description": "Hollow Metal Frames - Exterior, 14 gauge face-welded, galvannealed, factory primed and field finished (painting scope)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute_Specifications.pdf, Section 081113, Page 62/454 - quantity not indicated in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 84,
+      "action": "keep",
+      "description": "Hollow Metal Frames - Fire-Rated, 16 gauge face-welded, factory primed and field finished (painting scope)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute_Specifications.pdf, Section 081113, Page 62/454 - quantity not indicated in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 85,
+      "action": "keep",
+      "description": "Field Painting - Hollow Metal Doors and Frames (field finish per Section 099000)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute_Specifications.pdf, Section 081113, Pages 60-62/454, related requirement Section 099000 Field Painting - quantities depend on door schedule not present in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 86,
+      "action": "keep",
+      "description": "Flush Wood Doors - Interior, 1-3/4\" thick, solid core, red oak veneer, transparent finish (field finishing per Section 099000) - painting scope",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute_Specifications.pdf, Section 081416, Pages 69-72/454 - quantity not indicated; door schedule not present in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 87,
+      "action": "keep",
+      "description": "Field Painting - Flush Wood Doors, transparent finish (System-2 Lacquer Precatalyzed, Flat sheen) per Section 099000",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute_Specifications.pdf, Section 081416, Page 70/454, Section 2.6 - field finishing referenced to Section 099000",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 88,
+      "action": "keep",
+      "description": "Field Painting - Flush Wood Doors, opaque finish (System-4 Latex Acrylic Water-based, Flat sheen, color by Architect) per Section 099000",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute_Specifications.pdf, Section 081416, Page 70/454, Section 2.6 - field finishing referenced to Section 099000",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 89,
+      "action": "keep",
+      "description": "Aluminum Doors - Glazed, 1-3/4\" thick, 4\" stile, Class I color anodized black finish, thermally broken (Kawneer 451T)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute_Specifications.pdf, Section 081116, Pages 64-65/454 - quantity not indicated; drawings not present in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 90,
+      "action": "keep",
+      "description": "Aluminum-Framed Storefront System - Kawneer Trifab 451UT, Class II natural anodized finish, with insulating glazing (1\" thick sealed units exterior, 1/4\" monolithic interior)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute_Specifications.pdf, Section 084313, Pages 73-76/454 - quantity not determinable from specifications alone; drawings required",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 91,
+      "action": "keep",
+      "description": "Door Hardware - Hinges (butt type, template, BHMA A156.1), quantity per door height per schedule",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute_Specifications.pdf, Section 087110, Pages 78-79/454 - door schedule not present in this chunk; electrical hardware sets to be coordinated",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 92,
+      "action": "keep",
+      "description": "Door Hardware - Electrified Door Hardware / Electronic Control Entry System (Schlage Sense Smart Deadbolt) - electrical scope",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute_Specifications.pdf, Section 087110, Page 80/454, Section 2.3 - quantities per door hardware schedule not present in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 93,
+      "action": "keep",
+      "description": "Door Hardware - Bored Locks and Latches, BHMA Grade 2, Series 4000, mechanical (Schlage)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute_Specifications.pdf, Section 087110, Page 80/454, Section 2.3 - quantities per door hardware schedule not present in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 94,
+      "action": "keep",
+      "description": "Door Hardware - Surface-Mounted Door Closers (Corbin Russwin DC6000, Norton 8501, or Sargent 1431 series)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute_Specifications.pdf, Section 087110, Page 82/454, Section 2.7 - quantities per door hardware schedule not present in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 95,
+      "action": "keep",
+      "description": "Door Hardware - Conventional Push Rail Exit Devices, Heavy Duty, ANSI/BHMA A156.3 Grade 1 (Corbin Russwin ED4000/ED5000, Sargent 80, or Von Duprin 35A/98/99XP)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute_Specifications.pdf, Section 087110, Page 81/454, Section 2.6 - quantities per door hardware schedule not present in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 96,
+      "action": "keep",
+      "description": "Door Hardware - Flush Bolts, manual, BHMA A156.16 (McKinney, Rockwood, or Trimco)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute_Specifications.pdf, Section 087110, Page 81/454, Section 2.4 - quantities per door hardware schedule not present in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 97,
+      "action": "keep",
+      "description": "Door Hardware - Cylinders and Keying (Grand Master Key System): Change Keys (3 per cylinder), Master Keys (5), Grand Master Keys (5)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute_Specifications.pdf, Section 087110, Page 81/454, Section 2.5 - quantities depend on total cylinder count from door schedule",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 98,
+      "action": "keep",
+      "description": "Door Hardware - Stainless Steel Kick/Protection Plates, 0.050\" thick, beveled top and 2 sides, size 2\" less than door width push side / 1\" less pull side",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute_Specifications.pdf, Section 087110, Page 82/454, Section 2.8 - quantities per door hardware schedule not present in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 99,
+      "action": "keep",
+      "description": "Door Hardware - Door Stops and Holders (BHMA A156.16)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute_Specifications.pdf, Section 087110, Pages 82/454, Section 2.9 - quantities per door hardware schedule not present",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 100,
+      "action": "keep",
+      "description": "Door Hardware - Silencers for Metal Door Frames, BHMA Grade 1, neoprene or rubber, drilled-in application (3 per single door strike side, 3 per pair center mullion, 2 per pair head without mullion)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute_Specifications.pdf, Section 081113, Page 62/454 and Section 087110, Page 82/454 - quantities depend on door schedule",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 101,
+      "action": "keep",
+      "description": "Joint Sealants - Acrylic Emulsion Latex (interior use, paintable, ASTM C834, color to match finishes) - painting scope coordination",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute_Specifications.pdf, Section 079200, Page 57/454, Section 2.4.J - quantities not determinable from specifications alone",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 102,
+      "action": "keep",
+      "description": "Joint Sealants - Acrylic-Urethane Sealant (paintable, ASTM C920, white, interior joints) - painting scope coordination",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute_Specifications.pdf, Section 079200, Page 57/454, Section 2.4.I - quantities not determinable from specifications alone",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 103,
+      "action": "keep",
+      "description": "Interior Painting - Drywall Walls and Ceilings, Eg-Shel High Performance Finish (3-coat system): 1st coat Sherwin-Williams ProMar 200 Zero VOC Interior Latex Primer B28W2600; 2nd & 3rd coat ProMar 200 HP Zero VOC Eg-Shel B20-1950 Series",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Specifications, Section 099000, Page 110/454 - quantity not provided in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 104,
+      "action": "keep",
+      "description": "Interior Painting - Ferrous Metal Semi-Gloss High Performance (3-coat system): 1st coat Sherwin-Williams Pro Industrial Pro-Cryl Universal Primer B66-1310; 2nd & 3rd coat Pro Industrial Acrylic Semi-Gloss B66-650 Series",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Specifications, Section 099000, Page 110/454 - quantity not provided in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 105,
+      "action": "keep",
+      "description": "Interior Painting - Wood Walls, Ceilings, Doors, and Trim, Semi-Gloss Latex Finish (3-coat system): 1st coat Sherwin-Williams Premium Wall and Wood Primer B28W8111; 2nd & 3rd coat ProClassic Waterborne Acrylic Semi-Gloss B31 Series",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Specifications, Section 099000, Page 110/454 - quantity not provided in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 106,
+      "action": "keep",
+      "description": "Interior Painting - Wood Stain and Varnish System, Satin Finish (3-coat system): 1st coat Sherwin-Williams Minwax Performance Series Tintable Wood Stain 250 VOC; 2nd & 3rd coat Minwax Waterbased Oil-Modified Polyurethane",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Specifications, Section 099000, Page 110/454 - quantity not provided in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 107,
+      "action": "keep",
+      "description": "Surface Preparation - Ferrous Metal: Solvent clean per SSPC-SP1, blast clean per SSPC-SP6, remove rust and mill scale prior to painting",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Specifications, Section 099000 Part 3.2, Page 110/454 - quantity not provided in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 108,
+      "action": "keep",
+      "description": "Surface Preparation - Concrete: Remove release agents, curing compounds, efflorescence; fill bug holes and air pockets with cement patching compound prior to painting",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Specifications, Section 099000 Part 3.2, Page 110/454 - quantity not provided in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 109,
+      "action": "keep",
+      "description": "Surface Preparation - Wood: Remove dust/grit, scrape, sand, spot prime knots and pitch streaks, fill nail holes with wood filler prior to painting",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Specifications, Section 099000 Part 3.2, Page 110/454 - quantity not provided in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 110,
+      "action": "keep",
+      "description": "Painting - Remove and separately paint unfinished louvers, grilles, covers, and access panels on mechanical and electrical components",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Specifications, Section 099000 Part 3.3A, Page 110/454 - quantity not determinable from this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 111,
+      "action": "keep",
+      "description": "Painting - Touch-up of damaged finishes after Substantial Completion",
+      "quantity": null,
+      "unit": "LS",
+      "confidence": 0.2,
+      "source_reference": "Maryland Vision Institute Specifications, Section 099000 Part 3.6B, Page 111/454",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 112,
+      "action": "keep",
+      "description": "Fire Extinguisher Cabinet - Larson Cameo Series Model C-2409-R, recessed and surface mounted, non-fire rated, tempered glass door, No. 4 brushed stainless steel exterior trim, white enamel interior - paint interior field finish per Section 099123",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Specifications, Section 104400, Pages 118-119/454 - quantity not provided; painting of cabinet interior referenced to Section 099123 Interior Painting",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 113,
+      "action": "keep",
+      "description": "Wet-Pipe Sprinkler System - Automatic sprinkler system piping, fittings, and specialties (scope initiation; full quantities on shop drawings)",
+      "quantity": null,
+      "unit": "LS",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Specifications, Section 211313 / Section 210500, Pages 126-135/454 - quantities not determinable from specifications alone; refer to drawings and contractor shop drawings",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 114,
+      "action": "keep",
+      "description": "Fire Suppression Piping - Galvanized steel pipe sleeves for pipes passing through concrete/masonry walls, gypsum-board partitions, and floor/roof slabs (pipes smaller than NPS 6: ASTM A53 Type E Grade B Sch. 40 galvanized)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Specifications, Section 210500 Part 2.05 / Part 3.03, Pages 129/132/454 - quantities not determinable from specs alone",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 115,
+      "action": "keep",
+      "description": "Fire Suppression Piping - Steel sheet sleeves for pipes NPS 6 and larger penetrating gypsum-board partitions",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Specifications, Section 210500 Part 3.03R, Page 132/454 - quantities not determinable from specs alone",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 116,
+      "action": "keep",
+      "description": "Escutcheons - One-piece forged/cast brass, polished chrome-plated finish, for new bare piping at wall and floor/ceiling penetrations in finished spaces",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Specifications, Section 210500 Part 2.06 / Part 3.03N, Pages 129/131/454 - quantities not determinable from specs alone",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 117,
+      "action": "keep",
+      "description": "Escutcheons - Split-casting cast-brass type, chrome-plated, for existing bare piping at wall/floor/ceiling penetrations in finished spaces",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Specifications, Section 210500 Part 3.03N, Page 131/454 - quantities not determinable from specs alone",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 118,
+      "action": "keep",
+      "description": "Escutcheons - One-piece galvanized cast-iron or malleable iron wall/ceiling plate for piping in unfinished service spaces and equipment rooms",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Specifications, Section 210500 Part 2.06 / Part 3.03N, Pages 129/131/454",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 119,
+      "action": "keep",
+      "description": "Chrome-plated rod buttons at suspended ceiling penetrations for threaded rod pipe hangers (injection molded plastic, 3/8\" ID x 1/2\" H x 1-3/4\" OD)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Specifications, Section 210500 Part 2.06H / Part 3.03N3 / Part 3.03U, Pages 129-133/454",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 120,
+      "action": "keep",
+      "description": "Mechanical sleeve seals - Modular EPDM interlocking link sealing units with stainless steel pressure plates for annular space sealing around fire suppression piping",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Specifications, Section 210500 Part 2.04, Page 128/454",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 121,
+      "action": "keep",
+      "description": "Firestop mortar - Lightweight portland cement based, UL Classified/FM Approved, ASTM E814 (UL1479) tested, for patching abandoned penetrations and fire-rated wall/floor/ceiling penetrations",
+      "quantity": null,
+      "unit": "GAL",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Specifications, Section 210500 Part 2.07 / Part 3.04, Pages 130/133/454",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 122,
+      "action": "keep",
+      "description": "Acoustical sealant - Non-flammable latex-based, paintable, UL Classification R9732 / UL 723, low VOC, for non-rated wall/partition/floor/ceiling penetrations in concealed locations",
+      "quantity": null,
+      "unit": "GAL",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Specifications, Section 210500 Part 2.08 / Part 3.03T, Page 130/454",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 123,
+      "action": "keep",
+      "description": "Nonshrink nonmetallic grout - ASTM C1107 Grade B, 5000 psi 28-day compressive strength, premixed, for fire suppression equipment base plates and anchors",
+      "quantity": null,
+      "unit": "GAL",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Specifications, Section 210500 Part 2.09 / Part 3.07, Pages 130/135/454",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 124,
+      "action": "keep",
+      "description": "Ceiling patching, finishing, and painting to match adjacent surface - at locations where suspended ceilings are cut for pipe hanger threaded rod hardware installation",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Specifications, Section 210500 Part 3.03U, Page 133/454 - quantity not determinable; painting scope relevant to Painting trade",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 125,
+      "action": "keep",
+      "description": "Fire suppression system demolition - Disconnect, remove, and cap existing fire suppression piping, equipment, and components indicated to be removed (no pipe to be abandoned in place)",
+      "quantity": null,
+      "unit": "LS",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Specifications, Section 210500 Part 3.02, Pages 130/454 - extent not determinable from this chunk alone",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 126,
+      "action": "keep",
+      "description": "Wet-pipe sprinkler system - Sprinklers (automatic, fusible link type), alarm devices, and pressure gauges",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Specifications, Section 211313 Part 1.02, Page 135/454 - quantities not determinable from spec text alone; refer to drawings",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 127,
+      "action": "keep",
+      "description": "Fire protection permits, government fees, plan review fees, and inspection fees (contractor-procured)",
+      "quantity": null,
+      "unit": "LS",
+      "confidence": 0.3,
+      "source_reference": "Maryland Vision Institute Specifications, Section 210500 Part 3.01A, Page 130/454",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 128,
+      "action": "keep",
+      "description": "Wet-pipe sprinkler system - automatic sprinklers (concealed type with cover plate, for rooms with suspended ceilings)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Specifications, Section 211313-10, Page 145/454 - Sprinkler Schedule 3.09.A.2; quantity not determinable from this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 129,
+      "action": "keep",
+      "description": "Wet-pipe sprinkler system - upright sprinklers (for rooms without ceilings)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Specifications, Section 211313-10, Page 145/454 - Sprinkler Schedule 3.09.A.1; quantity not determinable from this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 130,
+      "action": "keep",
+      "description": "Wet-pipe sprinkler system - sidewall sprinklers (wall mounting)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Specifications, Section 211313-10, Page 145/454 - Sprinkler Schedule 3.09.A.3; quantity not determinable from this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 131,
+      "action": "keep",
+      "description": "Sprinkler guards - for sprinklers installed less than 7 feet above floor and within electrical equipment rooms",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Specifications, Section 211313-11, Page 146/454 - Sprinkler Schedule 3.09.C; quantity not determinable from this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 132,
+      "action": "keep",
+      "description": "Spare sprinkler cabinet - finished, wall-mounted steel cabinet with hinged cover, minimum 6 spare sprinklers plus wrench (one per sprinkler type)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Maryland Vision Institute Specifications, Section 211313-4, Page 139/454 - Extra Materials 1.010.A.1; number of sprinkler types not stated in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 133,
+      "action": "keep",
+      "description": "Spare sprinklers - minimum 6 per type (at least 12 if over 300 sprinklers installed; at least 24 if over 1000 installed)",
+      "quantity": 6.0,
+      "unit": "EA",
+      "confidence": 0.3,
+      "source_reference": "Maryland Vision Institute Specifications, Section 211313-4, Page 139/454 - Extra Materials 1.010.A.2; minimum quantity noted; actual quantity depends on total sprinkler count",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 134,
+      "action": "keep",
+      "description": "Metal documents box (fire protection record documents box, painted red, custom labeled) - mounted adjacent to sprinkler riser",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Maryland Vision Institute Specifications, Section 211313-4, Page 139/454 - Closeout Submittals 1.06.C.4.c; number of risers not determined from this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 135,
+      "action": "keep",
+      "description": "Wet-pipe sprinkler piping - standard-weight black-steel pipe (threaded, grooved, or welded per schedule)",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Specifications, Section 211313-10, Page 145/454 - Piping Schedule 3.08.C; delegated design per 1.05.B; quantities to be determined by contractor",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 136,
+      "action": "keep",
+      "description": "Wet-pipe sprinkler piping - galvanized steel pipe (drain piping and exterior/exposed piping)",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Specifications, Section 211313-10, Page 145/454 - Piping Schedule 3.08.A-B; quantities not determinable from this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 137,
+      "action": "keep",
+      "description": "Grooved-joint couplings for steel sprinkler piping (rigid pattern, EPDM gasket)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Specifications, Section 211313-5, Page 140/454 - Steel Pipe and Fittings 2.02.K.3; quantity dependent on delegated design",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 138,
+      "action": "keep",
+      "description": "Branch outlet fittings - mechanical-T and cross, ductile-iron, grooved or threaded outlets",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Specifications, Section 211313-5, Page 140/454 - Sprinkler Specialty Pipe Fittings 2.03.A; quantity dependent on delegated design",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 139,
+      "action": "keep",
+      "description": "Adjustable drop nipples - steel pipe with EPDM O-ring seals, threaded, adjustable length",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Specifications, Section 211313-5, Page 140/454 - Sprinkler Specialty Pipe Fittings 2.03.B; quantity dependent on delegated design",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 140,
+      "action": "keep",
+      "description": "Flexible sprinkler hose fittings - braided, UL 2443 or FM approved, with ceiling grid bracket (if flex runouts required by calculations)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Specifications, Section 211313-5/6, Page 140-141/454 - Sprinkler Specialty Pipe Fittings 2.03.C; conditional item",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 141,
+      "action": "keep",
+      "description": "Pressure gauges for sprinkler system - UL 393 or FM approved, 3.5 to 4.5-inch dial, 0-250 psig range",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Specifications, Section 211313-6, Page 141/454 - Pressure Gages 2.06; quantity not determinable from this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 142,
+      "action": "keep",
+      "description": "Sprinkler pipe hangers and supports - listed, NFPA 13 compliant, with surge restraint hardware",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Specifications, Section 211313-6, Page 141/454 - Hangers and Support 2.05; quantity dependent on delegated design pipe routing",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 143,
+      "action": "keep",
+      "description": "Seismic restraints for sprinkler piping - per NFPA 13 and ASCE/SEI 7",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Specifications, Section 211313-7, Page 142/454 - Piping Installation 3.02.C; quantity dependent on delegated design",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 144,
+      "action": "keep",
+      "description": "Automatic air vents - ball valve isolation, drip pan under suspended ceiling, one per segregated subsystem high point",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Specifications, Section 211313-7, Page 142/454 - Piping Installation 3.02.E; number of subsystems not determinable from this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 145,
+      "action": "keep",
+      "description": "Exterior drain pipe termination - galvanized 45-degree turned-down elbow with mechanical wall seal, cast iron escutcheon, precast concrete splash block",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Specifications, Section 211313-7/8, Page 142-143/454 - Piping Installation 3.02.L; quantity not determinable from this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 146,
+      "action": "keep",
+      "description": "Exterior alkyd enamel paint (gloss) over anticorrosive metal primer - for exposed exterior sprinkler piping",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Specifications, Section 211313-10, Page 145/454 - Piping Schedule 3.08.B; painting trade item; quantity dependent on exterior pipe run lengths",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 147,
+      "action": "keep",
+      "description": "HVAC coordination - sprinkler layout coordination with HVAC hydronic piping, ductwork, air outlets/inlets per coordination drawings",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Maryland Vision Institute Specifications, Section 211313-2, Page 137/454 - Submittals 1.06.B.3.c; coordination drawing requirement for HVAC trades",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 148,
+      "action": "keep",
+      "description": "Electrical room sprinkler pipe routing - all pipes serving electrical/IT/data/telecom rooms to enter over entry door, dedicated piping only",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Maryland Vision Institute Specifications, Section 211313-7, Page 142/454 - Piping Installation 3.02.I; coordination requirement for electrical trade",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 149,
+      "action": "keep",
+      "description": "Sprinkler identification placard - weatherproof metal or rigid plastic, secured at alarm/riser check valve",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Maryland Vision Institute Specifications, Section 211313-9, Page 144/454 - Identification 3.04.A; number of risers not determinable from this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 150,
+      "action": "keep",
+      "description": "Low-Voltage Electrical Power Conductors and Cables - connection wiring for domestic water piping specialties per Section 260519",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.1,
+      "source_reference": "Section 221119, Page 211/454, Article 3.03.A",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 151,
+      "action": "keep",
+      "description": "Grounding and Bonding for Electrical Systems - ground equipment per Section 260526",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Section 221119, Page 211/454, Article 3.03.B",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 152,
+      "action": "keep",
+      "description": "Control-Voltage Electrical Power Cables - control wiring for domestic water piping specialties per Section 260523",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.1,
+      "source_reference": "Section 221119, Page 211/454, Article 3.04.A",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 153,
+      "action": "keep",
+      "description": "Electrical wiring and connections - natural gas piping electrical bonding per NFPA 70, continuous bonding to gas-appliance equipment grounding conductor",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Section 221120, Page 222/454, Article 3.08.B",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 154,
+      "action": "keep",
+      "description": "Electrical Components, Devices, and Accessories - listed and labeled per NFPA 70 for natural gas piping system",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Section 221120, Page 213/454, Article 2.02.B",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 155,
+      "action": "keep",
+      "description": "Inline Domestic Water Pump - in-line sealless centrifugal pump, factory-assembled and tested, canned-motor, 125 psig min working pressure, 220\u00b0F max operating temp, bronze casing",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Section 221123.21, Page 224/454, Article 2.01",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 156,
+      "action": "keep",
+      "description": "Domestic Water Pump Motor - NEMA rated, sized to driven load at service factor 1.0 or below",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Section 221123.21, Page 225/454, Article 2.02",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 157,
+      "action": "keep",
+      "description": "Hot Water Circulation Pump Timer Control - programmable 7-day clock, NEMA 250 Type 1 enclosure, 120V AC, wall-mounted with manual override",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Section 221123.21, Page 225/454, Article 2.03.A",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 158,
+      "action": "keep",
+      "description": "Control and electrical power wiring to field-mounted control devices for domestic water pump system",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.1,
+      "source_reference": "Section 221123.21, Page 226/454, Article 3.04.A",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 159,
+      "action": "keep",
+      "description": "Temperature controller wiring - control wiring between temperature controllers and devices for domestic water pump",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.1,
+      "source_reference": "Section 221123.21, Page 226/454, Article 3.04.B",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 160,
+      "action": "keep",
+      "description": "HVAC Pressure Gauge (upstream and downstream of each service regulator) - natural gas piping per Section 230500",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Section 221120, Page 219/454, Article 3.03.D",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 161,
+      "action": "keep",
+      "description": "HVAC Pipe Sleeves for natural gas piping penetrations of walls, ceilings, and floors per Section 230500",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Section 221120, Page 221/454, Article 3.04.W",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 162,
+      "action": "keep",
+      "description": "HVAC Sleeve Seals for natural gas piping penetrations of concrete walls and slabs per Section 230500",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Section 221120, Page 221/454, Article 3.04.X",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 163,
+      "action": "keep",
+      "description": "HVAC Vibration and Seismic Controls - seismic restraint devices for natural gas piping hangers and supports per Section 230548",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Section 221120, Page 222/454, Article 3.07.A",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 164,
+      "action": "keep",
+      "description": "HVAC Hangers and Supports for natural gas steel piping per Section 230529, MSS SP-58 compliant",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Section 221120, Page 222/454, Article 3.07.C",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 165,
+      "action": "keep",
+      "description": "HVAC Identification (labeling) for natural gas piping and equipment per Section 230553",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Section 221120, Page 222/454, Article 3.09.A",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 166,
+      "action": "keep",
+      "description": "Electric Domestic Water Heater - Commercial, Electric, Storage Type (UL 1453, Non-ASME, steel vertical, 150 psig, NSF 5 construction)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Maryland Vision Institute_Specifications.pdf, Section 223300, Page 241/454 - quantity not specified in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 167,
+      "action": "keep",
+      "description": "Domestic Water Expansion Tank - Steel, butyl-rubber diaphragm, factory air precharge",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Maryland Vision Institute_Specifications.pdf, Section 223300 Part 2.03A, Page 242/454 - quantity not specified in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 168,
+      "action": "keep",
+      "description": "Water Heater Drain Pan - Corrosion-resistant metal with raised edge, min NPS 3/4 drain outlet",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Maryland Vision Institute_Specifications.pdf, Section 223300 Part 2.03B, Page 242/454 - quantity not specified",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 169,
+      "action": "keep",
+      "description": "Combination Temperature-and-Pressure Relief Valve - ASME rated and stamped, for electric water heaters",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Maryland Vision Institute_Specifications.pdf, Section 223300 Part 2.03F, Page 242/454 - quantity not specified",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 170,
+      "action": "keep",
+      "description": "Pressure-Reducing Valve - ASSE 1003, set at 25 psig max outlet pressure",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Maryland Vision Institute_Specifications.pdf, Section 223300 Part 2.03E, Page 242/454 - quantity not specified",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 171,
+      "action": "keep",
+      "description": "Electric Water Heater Stand - Factory-fabricated steel, floor mounting, min 18 inches AFF",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.2,
+      "source_reference": "Maryland Vision Institute_Specifications.pdf, Section 223300 Part 2.03I, Page 242/454 - quantity not specified",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 172,
+      "action": "keep",
+      "description": "Electrical Power Circuit Wiring to Mechanical Equipment (HVAC/Water Heater) - by Electrical Contractor, including connections through disconnect switches, VFDs, motor starters to equipment terminals",
+      "quantity": null,
+      "unit": "LS",
+      "confidence": 0.2,
+      "source_reference": "Maryland Vision Institute_Specifications.pdf, Section 230000 Part 1.018A-D, Pages 258/454 - scope defined but quantities not provided in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 173,
+      "action": "keep",
+      "description": "VFDs (Variable Frequency Drives) for Mechanical Equipment - provided by Mechanical Contractor, rated 65kAIC",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.15,
+      "source_reference": "Maryland Vision Institute_Specifications.pdf, Section 230000 Part 1.018G-H, Page 258/454 - no count specified",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 174,
+      "action": "keep",
+      "description": "Disconnect Switches for Mechanical/HVAC Equipment - furnished and installed by respective (mechanical) contractor",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.15,
+      "source_reference": "Maryland Vision Institute_Specifications.pdf, Section 230000 Part 1.018B, Page 258/454 - no count specified",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 175,
+      "action": "keep",
+      "description": "Motor Starters and Controls for Mechanical Equipment - furnished and installed by mechanical contractor",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.15,
+      "source_reference": "Maryland Vision Institute_Specifications.pdf, Section 230000 Part 1.018C, Page 258/454 - no count specified",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 176,
+      "action": "keep",
+      "description": "Low Voltage Control Wiring for Mechanical/HVAC Equipment - furnished and installed by mechanical contractor",
+      "quantity": null,
+      "unit": "LS",
+      "confidence": 0.15,
+      "source_reference": "Maryland Vision Institute_Specifications.pdf, Section 230000 Part 1.018C, Page 258/454 - scope noted, no quantities",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 177,
+      "action": "keep",
+      "description": "HVAC Equipment Concrete Bases/Foundations/Piers/Pedestals - ready-mix concrete ASTM C-94, 4000 psi",
+      "quantity": null,
+      "unit": "CY",
+      "confidence": 0.15,
+      "source_reference": "Maryland Vision Institute_Specifications.pdf, Section 230000 Parts 1.021 and 1.04, Pages 259/454 and 241/454 - quantities not specified in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 178,
+      "action": "keep",
+      "description": "Painting of Exposed PVC Plumbing Vents - Two coats water-based latex paint (UV protection for exposed PVC)",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.2,
+      "source_reference": "Maryland Vision Institute_Specifications.pdf, Section 221316 Part 3.09D, Page 234/454 - extent of exposed PVC vent piping not quantified in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 179,
+      "action": "keep",
+      "description": "HVAC Pipe Label Installation - Refrigerant Piping (white letters on green background)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Spec Section 230553-3, Page 283/454 - quantity not determinable from spec text alone",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 180,
+      "action": "keep",
+      "description": "HVAC Pipe Label Installation - Condensate Piping (green letters on white background)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Spec Section 230553-3, Page 283/454 - quantity not determinable from spec text alone",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 181,
+      "action": "keep",
+      "description": "Duct Label - Self-adhesive, blue, for supply air ducts",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Spec Section 230553-3, Page 283/454, Section 3.05 - quantity not determinable without duct layout drawings",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 182,
+      "action": "keep",
+      "description": "Duct Label - Self-adhesive, green, for exhaust/outside/relief/return air ducts",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Spec Section 230553-3, Page 283/454, Section 3.05 - quantity not determinable without duct layout drawings",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 183,
+      "action": "keep",
+      "description": "Valve Tag - Refrigerant, 1-1/2 inch round",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Spec Section 230553-4, Page 284/454, Section 3.06 - quantity not determinable without valve schedule",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 184,
+      "action": "keep",
+      "description": "Valve Tag - Gas, 1-1/2 inch round",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Spec Section 230553-4, Page 284/454, Section 3.06 - quantity not determinable without valve schedule",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 185,
+      "action": "keep",
+      "description": "Equipment Label - Mechanical equipment identification labels (permanently fastened)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Spec Section 230553-3, Page 283/454, Section 3.03 - quantity not determinable without equipment schedule",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 186,
+      "action": "keep",
+      "description": "HVAC Testing, Adjusting, and Balancing (TAB) - Constant-volume air systems",
+      "quantity": null,
+      "unit": "LS",
+      "confidence": 0.2,
+      "source_reference": "Maryland Vision Institute Spec Section 230593, Pages 286-296/454 - scope defined but system quantities/sizes not available in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 187,
+      "action": "keep",
+      "description": "HVAC Testing, Adjusting, and Balancing (TAB) - Variable-air-volume systems",
+      "quantity": null,
+      "unit": "LS",
+      "confidence": 0.2,
+      "source_reference": "Maryland Vision Institute Spec Section 230593, Pages 286-296/454 - scope defined but system quantities/sizes not available in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 188,
+      "action": "keep",
+      "description": "TAB Certified Report Preparation (AABC/NEBB/TABB certified contractor)",
+      "quantity": 1.0,
+      "unit": "LS",
+      "confidence": 0.8,
+      "source_reference": "Maryland Vision Institute Spec Section 230593-1, Page 286/454, Section 1.04 and 3.09",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 189,
+      "action": "keep",
+      "description": "Instrument Calibration Reports for TAB",
+      "quantity": 1.0,
+      "unit": "LS",
+      "confidence": 0.8,
+      "source_reference": "Maryland Vision Institute Spec Section 230593-1, Page 286/454, Section 1.04E and 3.09J",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 190,
+      "action": "keep",
+      "description": "Duct Insulation - Flexible Elastomeric (ASTM C534 Type II) - Indoor concealed supply and outdoor air ducts",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Spec Section 230713-1, Pages 297-305/454 - insulation type specified but duct quantities not available in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 191,
+      "action": "keep",
+      "description": "Duct Insulation - Glass-Fiber Blanket with FSK jacket (ASTM C553 Type II) - Indoor concealed ducts",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Spec Section 230713-2, Pages 297-305/454 - insulation type specified but duct quantities not available in this chunk",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 192,
+      "action": "keep",
+      "description": "Duct Insulation - Glass-Fiber Board with FSK jacket (ASTM C612 Type IA or IB) - Duct and plenum applications",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Spec Section 230713-2, Pages 298/454 - insulation type specified but quantities not available",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 193,
+      "action": "keep",
+      "description": "Duct Insulation - Mineral Wool Blanket (ASTM C553) - Applicable duct services",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Spec Section 230713-2, Page 298/454 - insulation type specified but quantities not available",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 194,
+      "action": "keep",
+      "description": "Duct Insulation - Polyolefin (ASTM C1427) - Applicable duct services",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Spec Section 230713-2, Page 298/454 - insulation type specified but quantities not available",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 195,
+      "action": "keep",
+      "description": "Fire-Rated Duct Insulation Board - Calcium Silicate (ASTM C656 Type II Grade 6), 2-hour fire rating",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Spec Section 230713-3, Page 299/454, Section 2.03 - quantities not determinable without drawings",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 196,
+      "action": "keep",
+      "description": "FSK Tape for duct insulation joints and seams (ASTM C1136)",
+      "quantity": null,
+      "unit": "LF",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Spec Section 230713-4, Page 300/454, Section 2.08 - quantity dependent on duct insulation area",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 197,
+      "action": "keep",
+      "description": "Duct Insulation Adhesive - Flexible Elastomeric and Polyolefin (MIL-A-24179A Type II Class I), VOC \u226450 g/L",
+      "quantity": null,
+      "unit": "GAL",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Spec Section 230713-3, Page 299/454, Section 2.04B - quantity dependent on insulation area",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 198,
+      "action": "keep",
+      "description": "Duct Insulation Adhesive - Glass-Fiber and Mineral Wool (MIL-A-3316C Class 2 Grade A), VOC \u226480 g/L",
+      "quantity": null,
+      "unit": "GAL",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Spec Section 230713-3, Page 299/454, Section 2.04C - quantity dependent on insulation area",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 199,
+      "action": "keep",
+      "description": "Capacitor-Discharge-Weld Pins for duct insulation securement (0.106-inch diameter shank)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Spec Section 230713-5, Pages 301-302/454, Section 2.09B - quantity dependent on duct insulation area",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 200,
+      "action": "keep",
+      "description": "Insulation-Retaining Washers - self-locking, aluminum, min 1-1/2 inch diameter",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Spec Section 230713-5, Page 302/454, Section 2.09B.4 - quantity dependent on number of pins",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 201,
+      "action": "keep",
+      "description": "Duct Insulation - Outdoor exposed supply and return ducts with self-adhesive indoor/outdoor jacket (non-asphaltic, UV-resistant)",
+      "quantity": null,
+      "unit": "SF",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute Spec Section 230713-4, Page 300/454, Section 2.07C - quantities not determinable without drawings",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 202,
+      "action": "keep",
+      "description": "Piping color coding paint - per Section 099123 Interior Painting (HVAC piping)",
+      "quantity": null,
+      "unit": "LS",
+      "confidence": 0.15,
+      "source_reference": "Maryland Vision Institute Spec Section 230553-3, Page 283/454, Section 3.04A - painting of HVAC piping referenced to Section 099123; painting trade scope applies",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 203,
+      "action": "keep",
+      "description": "TAB Additional Seasonal Testing (near-peak summer and winter conditions, within 90 days of initial TAB)",
+      "quantity": 1.0,
+      "unit": "LS",
+      "confidence": 0.7,
+      "source_reference": "Maryland Vision Institute Spec Section 230593-11, Page 296/454, Section 3.011B",
+      "reviewer_note": ""
+    },
+    {
+      "line_item_id": 204,
+      "action": "keep",
+      "description": "Panelboards - general (specification section 262416 referenced; no schedule or quantities visible on this page)",
+      "quantity": null,
+      "unit": "EA",
+      "confidence": 0.1,
+      "source_reference": "Maryland Vision Institute_Specifications.pdf p422 - Section 262416 Panelboards, page 8 of section; page content is blank/unreadable",
+      "reviewer_note": ""
+    }
+  ],
+  "additions": [
+    {
+      "description": "Management & Supervision",
+      "quantity": 8.0,
+      "unit": "WK",
+      "confidence": 0.9,
+      "source_reference": "Scope of Work.pdf \u2014 project duration 8 weeks",
+      "reviewer_note": "Standard overhead item \u2014 missed by AI"
+    }
+  ]
+}
